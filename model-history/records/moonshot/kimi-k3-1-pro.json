@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "moonshot.kimi-k3-1-pro",
   "coverage": "full",
-  "lastReviewedAt": "2026-11-24",
+  "lastReviewedAt": "2026-11-29",
   "slug": "kimi-k3-1-pro",
   "name": "Kimi K3.1 Pro",
   "aliases": [
@@ -52,6 +52,10 @@
     },
     {
       "text": "kimi k3.1 pro goes",
+      "match": "never"
+    },
+    {
+      "text": "kimi k3.1 pro beats",
       "match": "never"
     }
   ],
