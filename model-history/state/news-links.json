@@ -2207,6 +2207,21 @@
       "firstSeenIn": "20eb6d2"
     },
     {
+      "modelId": "deepseek.deepseek-v4-1-flash",
+      "variantId": null,
+      "postId": "v14njni8oq",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBLeXNHUU5HeUJXcUNuOUl0UnlmSXg1ekJUbGF4TzA1SHN4RjY4eExtY1VKNk90VlJ4Vnd1UFNIN0k5Y0tNbGlrTzNiVENYM3FIWjUtejl1YlRFay1HWGZHMzBfZDAybWVlekpTVUs3UllkNHhzOVZz?oc=5",
+      "title": "OrcaCyber Flash 1.0 vs DeepSeek V4.1 Flash 1017 Uncensored: two builds",
+      "publishedAt": "2026-11-30T01:54:51Z",
+      "dateOnly": false,
+      "company": "DeepSeek",
+      "source": "OrcaRouter",
+      "method": "auto",
+      "alias": "deepseek v4.1 flash",
+      "firstSeenAt": "2026-11-30T08:39:21Z",
+      "firstSeenIn": "7d68e8b"
+    },
+    {
       "modelId": "deepseek.deepseek-v4-flash-vision-exp",
       "variantId": null,
       "postId": "2878bgrt01m",
@@ -5070,6 +5085,21 @@
       "alias": "kimi k3.1 pro",
       "firstSeenAt": "2026-11-02T23:31:50Z",
       "firstSeenIn": "5a6ccd8"
+    },
+    {
+      "modelId": "moonshot.kimi-k3-1-pro",
+      "variantId": null,
+      "postId": "248z52gkgnn",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMDJsX2E2LWVldzJaUDY0eUVRQk9YdUV6bE1ac2xJZVZ1aXFpYWNNYjM1bklPb3ozZWkwbDltdUpjbFItbHNLYjNUZzF1YnRKM1hlV0RsdndTMlJFR3RST1dLVEwzMC1vRDRwTEhBcTNwWlpsQUVpeXBaX1RGMV9MaW9iOHFDbUg1VktITEtfeGlaVkhuSUx1R29TRVhZVklhdFNWVzNXYmdtMy1PWFJoYUFIdmg1NnlxcWNKdg?oc=5",
+      "title": "Moonshot publishes Kimi K3.1 Pro weights, opening a self-hosted route for coding agents",
+      "publishedAt": "2026-11-04T08:00:00Z",
+      "dateOnly": false,
+      "company": "Moonshot AI (Kimi)",
+      "source": "Superpower Daily",
+      "method": "auto",
+      "alias": "kimi k3.1 pro",
+      "firstSeenAt": "2026-11-30T08:39:21Z",
+      "firstSeenIn": "7d68e8b"
     },
     {
       "modelId": "moonshot.kimi-k3-1-pro",
