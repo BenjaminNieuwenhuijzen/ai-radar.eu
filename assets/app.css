@@ -90,6 +90,14 @@ img, svg { display: block; }
 :root[data-motion="on"] .radar-hand { animation: radar-sweep 6s linear infinite; }   /* 60°/s */
 @keyframes radar-sweep { to { transform: rotate(360deg); } }
 
+/* Dashboard | Model History: the two sections of the site, right next to the logo and the
+   same on every page (pages.css has the same rules). The current section is raised, like the
+   By company | Timeline control. */
+.section-switch { display: flex; flex: none; padding: 3px; border-radius: 8px; background: var(--soft); font: 500 13px var(--font-sans); line-height: normal; }
+.section-switch a { border-radius: 6px; padding: 5px 12px; color: var(--muted); text-decoration: none; white-space: nowrap; text-align: center; }
+.section-switch a:hover { color: var(--ink); }
+.section-switch a[aria-current="page"], .section-switch a[aria-current="true"] { background: var(--panel); color: var(--ink); box-shadow: inset 0 0 0 1px var(--line-strong); }
+
 .status {
   display: flex; align-items: center; gap: 16px; min-width: 0;
   font: 400 12px var(--font-mono);
@@ -426,19 +434,23 @@ img, svg { display: block; }
 .footer-links { display: flex; gap: 18px; flex-wrap: wrap; }
 
 /* ---------- Desktop, narrower than the 1280px design ---------- */
+@media (min-width: 1024px) and (max-width: 1439.98px) {
+  .status-sources { display: none; }            /* first thing to go when the header gets tight */
+}
 @media (min-width: 1024px) and (max-width: 1279.98px) {
   .hero-inner { grid-template-columns: minmax(0, 1fr) 300px; gap: 32px; }
-}
-@media (min-width: 1024px) and (max-width: 1199.98px) {
-  .status-sources { display: none; }            /* first thing to go when the header gets tight */
-  .header-actions { gap: 16px; }
+  /* Logo, sections and links on the first row, the live status on its own row below. */
+  .header-inner { flex-wrap: wrap; height: auto; row-gap: 8px; padding-block: 12px 10px; }
+  .status { order: 3; flex-basis: 100%; }
+  .header-actions { gap: 18px; }
 }
 
 /* ---------- Tablet ---------- */
 @media (min-width: 768px) and (max-width: 1023.98px) {
   .header-inner { flex-wrap: wrap; height: auto; row-gap: 8px; padding-block: 14px 12px; }
   .header-actions { order: 2; gap: 18px; }
-  .status { order: 3; flex-basis: 100%; }
+  .section-switch { order: 3; }                 /* second row: sections, then the live status */
+  .status { order: 4; flex: 1 1 auto; }
   .hero-inner { grid-template-columns: minmax(0, 1fr); gap: 28px; }
   .company-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
@@ -452,9 +464,12 @@ img, svg { display: block; }
   .radar-hand { width: 7px; }
   .header-actions { order: 2; gap: 8px; }
   .hide-mobile { display: none; }
+  /* The sections get a row of their own, full width, so they stay reachable on a phone. */
+  .section-switch { order: 3; flex-basis: 100%; display: grid; grid-template-columns: 1fr 1fr; }
+  .section-switch a { padding: 8px; }
   .hbtn { padding: 8px 10px; }
   /* Wraps rather than clipping the countdown (e.g. "Offline" at 320px, or larger text spacing). */
-  .status { order: 3; flex-basis: 100%; flex-wrap: wrap; gap: 2px 6px; font-size: 11px; }
+  .status { order: 4; flex-basis: 100%; flex-wrap: wrap; gap: 2px 6px; font-size: 11px; }
   /* The "·" belongs to the item after it, so a wrapped item takes it along and no line
      ends in a separator. Empty alt text: screen readers skip it. */
   .status > * + *::before { content: "·"; content: "·" / ""; margin-right: 6px; }

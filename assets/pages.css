@@ -115,6 +115,15 @@ a { color: inherit; }
   :root:not([data-motion="on"]) .radar-hand { animation: none; }
 }
 
+/* Dashboard | Model History: the two sections of the site, right next to the logo and the
+   same on every page (pages.css has the same rules). The current section is raised, like the
+   By company | Timeline control. */
+.section-switch { display: flex; flex: none; padding: 3px; border-radius: 8px; background: var(--soft); font: 500 13px var(--font-sans); line-height: normal; }
+.section-switch a { border-radius: 6px; padding: 5px 12px; color: var(--muted); text-decoration: none; white-space: nowrap; text-align: center; }
+.section-switch a:hover { color: var(--ink); }
+.section-switch a[aria-current="page"], .section-switch a[aria-current="true"] { background: var(--panel); color: var(--ink); box-shadow: inset 0 0 0 1px var(--line-strong); }
+.section-switch { margin-left: 28px; margin-right: auto; }
+
 .site-nav {
   display: flex;
   align-items: center;
@@ -288,16 +297,25 @@ a { color: inherit; }
 
 /* .98: fractional viewport widths (Windows scaling, zoom) must not fall
    between the mobile and desktop rules. */
+/* Tablet: the sections move to a second row, as on the dashboard, so the links still fit. */
+@media (min-width: 768px) and (max-width: 1023.98px) {
+  .site-header .container { flex-wrap: wrap; height: auto; row-gap: 8px; padding-block: 14px 12px; }
+  .section-switch { order: 3; margin-left: 0; }
+}
 @media (max-width: 767.98px) {
   .brand { gap: 8px; font-size: 17px; }
   .radar { width: 18px; height: 18px; }
   .radar-hand { width: 7px; }
 
-  /* Logo, name, motion and theme buttons only, with the dashboard's mobile
-     gaps; the links (RSS included) are in the footer. The 4px top padding
-     centres the row at y=32 like the dashboard's mobile header (16px padding
-     + 32px buttons), so nothing jumps when moving between the pages. */
-  .site-header .container { gap: 12px; padding-top: 4px; }
+  /* First row: logo, name, motion and theme buttons, with the dashboard's mobile gaps; About
+     and RSS are in the footer. Second row: Dashboard | Model History. The 16px top padding
+     centres the first row at y=32 like the dashboard's mobile header, so nothing jumps when
+     moving between the pages. */
+  .site-header .container { gap: 12px; flex-wrap: wrap; height: auto; row-gap: 10px; padding-block: 16px 12px; }
+  .site-nav { margin-left: auto; }
+  /* The sections get a row of their own, full width, as on the dashboard. */
+  .section-switch { order: 3; flex-basis: 100%; margin: 0; display: grid; grid-template-columns: 1fr 1fr; }
+  .section-switch a { padding: 8px; }
   .site-nav { gap: 8px; }
   .nav-link, .subscribe-btn { display: none; }
   .theme-btn, .motion-btn { padding: 8px 10px; }
@@ -320,9 +338,11 @@ a { color: inherit; }
 /* Text links: taller tap targets; the negative margin keeps the layout. */
 @media (pointer: coarse) {
   .nav-link, .footer-links a { padding-block: 8px; margin-block: -8px; }
+  .section-switch a { position: relative; }
+  .section-switch a::after { content: ""; position: absolute; inset: -6px 0; }
 }
 
 @media print {
-  .skip-link, .site-nav { display: none; }
+  .skip-link, .site-nav, .section-switch { display: none; }
   .lead, .email-card { border-color: #ccc; }
 }

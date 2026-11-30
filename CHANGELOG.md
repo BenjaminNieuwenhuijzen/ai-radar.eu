@@ -9,6 +9,21 @@ can see exactly what changed between any two versions.
 
 ## [Unreleased]
 
+### Changed
+- **Search and filters first.** The view switch, search, Saved and the category chips now sit right
+  under the header. The carousel and Latest come below them and step aside while a search or
+  filter is on, so the newest model releases are one click away and right under the bar.
+- **Dashboard | Model History** is a switch next to the logo, the same on every page and on
+  phones too (before, the homepage had no Dashboard link and phones showed neither).
+- **Model releases means releases.** The chip and the carousel's model-first rule used to take
+  any post that named a model, so customer stories (Clay, Richpanel), comparisons, leaks, delays
+  and benchmark tests showed up under it. A post now needs a model and a release in its title.
+- **Top stories are real updates.** The auto-selected carousel takes only posts from the
+  companies' own feeds: model releases first, then research posts and product announcements. A
+  celebrity event or a conference teaser is no longer the first story.
+- **Latest shows one headline per story**, at most two per company, instead of five outlets on
+  the same DeepSeek news.
+
 ### Added
 - **Moonshot AI (Kimi)** as the 13th tracked company. It publishes no RSS feed, so its card
   is fed by a Google News query on "Moonshot AI" and the versioned Kimi models (bare "Kimi"

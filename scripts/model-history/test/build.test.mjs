@@ -152,9 +152,10 @@ test("the page shell follows about.html: head order, header, footer, Model Histo
   for (const s of order) { const k = html.indexOf(s); assert.ok(k > last, `${s} out of order`); last = k; }
   assert.match(html, /<html lang="en">/);
   assert.match(html, /<a class="skip-link" href="#main">Skip to content<\/a>/);
-  assert.match(html, /<a class="nav-link" href="\/models\/" aria-current="true">Model History<\/a>/);
-  assert.match(page("index.html"), /<a class="nav-link" href="\/models\/" aria-current="page">Model History<\/a>/);
-  assert.match(html, /<a class="nav-link" href="\/">Dashboard<\/a>/);
+  // The Dashboard | Model History switch next to the logo, the same on every page of the site.
+  assert.match(html, /<nav class="section-switch" aria-label="Sections">\s*<a href="\/">Dashboard<\/a>\s*<a href="\/models\/" aria-current="true">Model History<\/a>\s*<\/nav>/);
+  assert.match(page("index.html"), /<nav class="section-switch" aria-label="Sections">\s*<a href="\/">Dashboard<\/a>\s*<a href="\/models\/" aria-current="page">Model History<\/a>/);
+  assert.ok(!/class="nav-link" href="\/(models\/)?"/.test(html), "not twice: the section links left the main nav");
   assert.match(html, /<footer class="site-footer">[\s\S]*?<a href="\/models\/" aria-current="true">Model History<\/a>/, "also in the footer: the header links are hidden on phones");
   assert.match(html, /<title>Orbit 2 · Example Lab · Model History · AI Radar<\/title>/);
   assert.match(page("example-lab/index.html"), /<title>Example Lab models · Model History · AI Radar<\/title>/);
