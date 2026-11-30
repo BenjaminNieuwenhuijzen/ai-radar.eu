@@ -35,6 +35,13 @@ can see exactly what changed between any two versions.
 - The last 14 sources with an unknown status were checked by hand and are active.
 
 ### Fixed
+- **False `new-model` issues.** In Title Case headlines every word is capitalised, so the
+  "word after a known model name" rule opened issues for "Kimi K3 Broke", "DeepSeek V3
+  Picked", "Kimi K3.1 Pro Ranks" and about sixty more, and the routine, which handles three
+  issues per run, spent its runs on them. The extra word may no longer be a function word or
+  look like a verb form or plural, and a name needs evidence: a title from a company's own
+  feed, or at least two titles. A single Google News or Across AI headline (a leak, a
+  rumour, a comparison) no longer opens an issue.
 - The Model History build failed when a feed item had no source (the xAI feed): a news
   snapshot now names the link's host instead.
 
