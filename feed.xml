@@ -5,12 +5,362 @@
 <link>https://ai-radar.eu/</link>
 <description>Combined updates from leading AI companies.</description>
 <language>en</language>
-<lastBuildDate>Mon, 30 Nov 2026 08:39:21 GMT</lastBuildDate>
+<lastBuildDate>Mon, 30 Nov 2026 23:25:58 GMT</lastBuildDate>
+<item>
+<title>[Cloud AI] Designing Custom Evaluation Metrics in ADK for NL2SQL Data Agents</title>
+<link>https://cloud.google.com/blog/topics/developers-practitioners/designing-custom-evaluation-metrics-in-adk-for-nl2sql-data-agents/</link>
+<guid isPermaLink="false">https://cloud.google.com/blog/topics/developers-practitioners/designing-custom-evaluation-metrics-in-adk-for-nl2sql-data-agents/</guid>
+<pubDate>Tue, 01 Dec 2026 03:44:00 +0000</pubDate>
+<description>Enterprise Natural Language to SQL (NL2SQL) systems have evolved from single-shot query translators into autonomous data agents. Built with frameworks like Google's Agent Development Kit (ADK) and connected to cloud data warehouses like BigQuery, these agents inspect schemas, validate queries, and s</description>
+</item>
+<item>
+<title>[YouTube] Moritz Wagner - KV-Surgeon: Compensation-Aware KV-Cache Compaction</title>
+<link>https://www.youtube.com/watch?v=N4neSwSP-L4</link>
+<guid isPermaLink="false">https://www.youtube.com/watch?v=N4neSwSP-L4</guid>
+<pubDate>Mon, 30 Nov 2026 22:59:25 GMT</pubDate>
+<description>​Repeatedly querying a long document or codebase requires storing and attending to a large KV cache. Offline cache compaction offers a way to pay a one-time compression cost and reuse a much smaller cache across subsequent requests. But which entries should we retain? An entry's importance depends o</description>
+</item>
+<item>
+<title>[YouTube] Théo Vincent - Gradient Iterated Temporal-Difference Learning</title>
+<link>https://www.youtube.com/watch?v=BvGhGiwo7EY</link>
+<guid isPermaLink="false">https://www.youtube.com/watch?v=BvGhGiwo7EY</guid>
+<pubDate>Mon, 30 Nov 2026 22:37:20 GMT</pubDate>
+<description>Temporal-difference (TD) learning is highly effective at controlling and evaluating an agent’s long-term outcomes. Most approaches in this paradigm implement a semi-gradient update to boost the learning speed, which consists of ignoring the gradient of the bootstrapped estimate. While popular, this </description>
+</item>
+<item>
+<title>[Google News] The Ohio Supreme Court indefinitely suspends a lawyer for citing fake cases created by artificial intelligence - WOUB Public Media -</title>
+<link>https://news.google.com/rss/articles/CBMiqAFBVV95cUxONHMzX211VFYwZHoxYXpCWjh3NUNTTzJMaUQ4VFh2aU03SUhhbU9MNFNNNWVCakM3TWlwUXRWMjdPRlRkSVJjNmtMRFBUbGRCcW9ORUJKUlI4N0JfOHB4LW5MeThMZFhEQjI0MXo4a2o4VmxCdzVPSTJOQnNtQmlqaEZXNWFhZkxXR0dPd3lyZGQwS3ZGRHZrR3ZuZ3ltSjZKU0RpLWlldVY?oc=5</link>
+<guid isPermaLink="false">https://news.google.com/rss/articles/CBMiqAFBVV95cUxONHMzX211VFYwZHoxYXpCWjh3NUNTTzJMaUQ4VFh2aU03SUhhbU9MNFNNNWVCakM3TWlwUXRWMjdPRlRkSVJjNmtMRFBUbGRCcW9ORUJKUlI4N0JfOHB4LW5MeThMZFhEQjI0MXo4a2o4VmxCdzVPSTJOQnNtQmlqaEZXNWFhZkxXR0dPd3lyZGQwS3ZGRHZrR3ZuZ3ltSjZKU0RpLWlldVY?oc=5</guid>
+<pubDate>Mon, 30 Nov 2026 22:23:35 GMT</pubDate>
+
+</item>
+<item>
+<title>[Blog] State of Open Source on Hugging Face: Fall 2026</title>
+<link>https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026</link>
+<guid isPermaLink="false">https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026</guid>
+<pubDate>Mon, 30 Nov 2026 22:15:02 GMT</pubDate>
+<description>A Blog post by Hugging Face on Hugging Face</description>
+</item>
+<item>
+<title>[YouTube] Ziqi Ma - LoGo: Local-Global Rewards for Consistent Long-Horizon Video Generation</title>
+<link>https://www.youtube.com/watch?v=zj4c0vu6NpA</link>
+<guid isPermaLink="false">https://www.youtube.com/watch?v=zj4c0vu6NpA</guid>
+<pubDate>Mon, 30 Nov 2026 22:14:59 GMT</pubDate>
+<description>​Camera-controlled video models are rapidly advancing toward long generation horizons and complex camera control. A key failure mode is 3D inconsistency: as the camera moves, objects lose permanence and scene structures shift. Existing post-training techniques, which assign a single scalar reward to</description>
+</item>
+<item>
+<title>[Research] Bringing climate risk into focus with GenFocal</title>
+<link>https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/</link>
+<guid isPermaLink="false">https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/</guid>
+<pubDate>Mon, 30 Nov 2026 19:25:53 +0000</pubDate>
+
+</item>
+<item>
+<title>[Google News] How Is AI Affecting Health Insurance Coverage? - Artificial Intelligence (AI) and Health Policy - KFF</title>
+<link>https://news.google.com/rss/articles/CBMimAFBVV95cUxNYnZBb0YydDZYVHZFcnY3YjZZcXZxVkhrakIxMFBUWmxPeTc1R0FsSTY4SzJKdlZ5ZFFQTkdGWXVoTUsycUhxckdtYTJiTnJwbXhYLTRYVVg5UzhXMmRIZVNhcHNtazR2WVk3a0NGVVh1dHJNWWlaYm51YlJVSTh4bzNhWVJxZkY0ZVVFZlpfWHpKZEhSUWNWNA?oc=5</link>
+<guid isPermaLink="false">https://news.google.com/rss/articles/CBMimAFBVV95cUxNYnZBb0YydDZYVHZFcnY3YjZZcXZxVkhrakIxMFBUWmxPeTc1R0FsSTY4SzJKdlZ5ZFFQTkdGWXVoTUsycUhxckdtYTJiTnJwbXhYLTRYVVg5UzhXMmRIZVNhcHNtazR2WVk3a0NGVVh1dHJNWWlaYm51YlJVSTh4bzNhWVJxZkY0ZVVFZlpfWHpKZEhSUWNWNA?oc=5</guid>
+<pubDate>Mon, 30 Nov 2026 19:22:28 GMT</pubDate>
+
+</item>
+<item>
+<title>[YouTube] Neurips2026 ML Intern Repro Hackathon: Modal Office Hours</title>
+<link>https://www.youtube.com/watch?v=xIISDN1iFe8</link>
+<guid isPermaLink="false">https://www.youtube.com/watch?v=xIISDN1iFe8</guid>
+<pubDate>Mon, 30 Nov 2026 19:17:07 GMT</pubDate>
+
+</item>
+<item>
+<title>[Gemini] What this year’s Black Friday trends say about how people shop</title>
+<link>https://blog.google/products-and-platforms/products/shopping/black-friday-trends-2026/</link>
+<guid isPermaLink="false">https://blog.google/products-and-platforms/products/shopping/black-friday-trends-2026/</guid>
+<pubDate>Mon, 30 Nov 2026 19:00:00 +0000</pubDate>
+<description>This year’s Black Friday trends reveal how shoppers used AI to research, compare, and find gifts.</description>
+</item>
+<item>
+<title>[YouTube] 4 years of ChatGPT</title>
+<link>https://www.youtube.com/watch?v=S01Brt-Svdw</link>
+<guid isPermaLink="false">https://www.youtube.com/watch?v=S01Brt-Svdw</guid>
+<pubDate>Mon, 30 Nov 2026 18:46:13 GMT</pubDate>
+
+</item>
+<item>
+<title>[MIT Tech Review] AI has helped crack the No. 1 problem in math. What now?</title>
+<link>https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/</link>
+<guid isPermaLink="false">https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/</guid>
+<pubDate>Mon, 30 Nov 2026 18:19:07 +0000</pubDate>
+<description>This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields Medal (the most pres</description>
+</item>
+<item>
+<title>[Google News] He’s sounding the alarm about AI destroying the American Dream - The Washington Post</title>
+<link>https://news.google.com/rss/articles/CBMipgFBVV95cUxPT05GSzcxMlZUdkpQQ1ZBUVR5amk4THZtUWNYV3RoU3FCY1E3eW1GLWhFcmhBTDZ6ZmlHX2xGOEtzVlJlcjFMcUVqNEx4YUROeC0ya3o5eFh2N3F0YUJlNnJpV2xSaEV2RHJlbjhUNkpSbVVzTFE3eDhtaER3bG5FZGN3NlVIeW5vU3FnaENvR0xKUEVmN3k3OXRaRFZaT1BkZjhBaXdB?oc=5</link>
+<guid isPermaLink="false">https://news.google.com/rss/articles/CBMipgFBVV95cUxPT05GSzcxMlZUdkpQQ1ZBUVR5amk4THZtUWNYV3RoU3FCY1E3eW1GLWhFcmhBTDZ6ZmlHX2xGOEtzVlJlcjFMcUVqNEx4YUROeC0ya3o5eFh2N3F0YUJlNnJpV2xSaEV2RHJlbjhUNkpSbVVzTFE3eDhtaER3bG5FZGN3NlVIeW5vU3FnaENvR0xKUEVmN3k3OXRaRFZaT1BkZjhBaXdB?oc=5</guid>
+<pubDate>Mon, 30 Nov 2026 18:00:00 GMT</pubDate>
+
+</item>
+<item>
+<title>[Google News] Burnham Seeks Urgent Global Guardrails on AI After Cyber-Attack - Bloomberg.com</title>
+<link>https://news.google.com/rss/articles/CBMitAFBVV95cUxPT29TNzNGMEp3WEJoQ2FfQW5XcGVnTnl0eGVjX3JwaWJTTXJRTmNDc0R0dm5NdDJnay11WGhnMmFVb0RVZ3A0UENrYTNGMWZyNFBRcUtnUnVtdFpaWG81eC15aEViZmpWRW9Vdnd3bW5leGdwMnQwTWI4ZHl6WXdOVGVQRmFWX0VnUHk0b0pkWFI5dTdERTQtN3Y3NlRXYnBHZnBzZEY2b3RCUGlocnpCa2xrdmE?oc=5</link>
+<guid isPermaLink="false">https://news.google.com/rss/articles/CBMitAFBVV95cUxPT29TNzNGMEp3WEJoQ2FfQW5XcGVnTnl0eGVjX3JwaWJTTXJRTmNDc0R0dm5NdDJnay11WGhnMmFVb0RVZ3A0UENrYTNGMWZyNFBRcUtnUnVtdFpaWG81eC15aEViZmpWRW9Vdnd3bW5leGdwMnQwTWI4ZHl6WXdOVGVQRmFWX0VnUHk0b0pkWFI5dTdERTQtN3Y3NlRXYnBHZnBzZEY2b3RCUGlocnpCa2xrdmE?oc=5</guid>
+<pubDate>Mon, 30 Nov 2026 17:25:03 GMT</pubDate>
+
+</item>
+<item>
+<title>[Research] Forgotten, or just hidden? Stress testing how AI models unlearn</title>
+<link>https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/</link>
+<guid isPermaLink="false">https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/</guid>
+<pubDate>Mon, 30 Nov 2026 17:00:54 +0000</pubDate>
+<description>When AI “forgets,” is the information really gone? Standard tests can suggest an AI model has successfully forgotten specific information. A controlled Microsoft Research study found a different picture when researchers changed the questions and used strategic prompts. The findings point to a gap be</description>
+</item>
+<item>
+<title>[Google AI] How agents are reshaping software engineering</title>
+<link>https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/</link>
+<guid isPermaLink="false">https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/</guid>
+<pubDate>Mon, 30 Nov 2026 17:00:00 +0000</pubDate>
+<description>Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.</description>
+</item>
+<item>
+<title>[Cloud AI] What’s new in AI infrastructure and orchestration in November</title>
+<link>https://cloud.google.com/blog/topics/ai-infrastructure/whats-new-in-ai-infrastructure-this-month/</link>
+<guid isPermaLink="false">https://cloud.google.com/blog/topics/ai-infrastructure/whats-new-in-ai-infrastructure-this-month/</guid>
+<pubDate>Mon, 30 Nov 2026 17:00:00 +0000</pubDate>
+<description>What’s the difference between AI infrastructure and traditional compute infrastructure? Accelerators, for one. In a month dominated by news of GPUs and their makers, we worked to dramatically expand the TPU ecosystem with new hardware, features, and tools that make them increasingly powerful and rel</description>
+</item>
+<item>
+<title>[Newsroom] NVIDIA and Partners Power Israel’s AI Infrastructure Buildout</title>
+<link>https://nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout</link>
+<guid isPermaLink="false">https://nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout</guid>
+<pubDate>Mon, 30 Nov 2026 17:00:00 GMT</pubDate>
+<description>NVIDIA today announced a massive AI infrastructure buildout in Israel, working with local and global partners Crusoe, Highrise AI, Nebius and SDS AI.</description>
+</item>
+<item>
+<title>[Developer] Post-Train NVIDIA Nemotron 3.5 Super VL for Specialized Computer-Use Agents</title>
+<link>https://developer.nvidia.com/blog/post-train-nvidia-nemotron-3-5-super-vl-for-specialized-computer-use-agents/</link>
+<guid isPermaLink="false">https://developer.nvidia.com/blog/post-train-nvidia-nemotron-3-5-super-vl-for-specialized-computer-use-agents/</guid>
+<pubDate>Mon, 30 Nov 2026 17:00:00 GMT</pubDate>
+<description>Train Nemotron 3.5 Super VL on a browser workflow with NeMo Gym and NeMo RL, then measure where its behavior changes Computer-use agents must understand what is...</description>
+</item>
+<item>
+<title>[Google News] Broadband and AI in the Next Congress - Broadband Breakfast</title>
+<link>https://news.google.com/rss/articles/CBMiXEFVX3lxTE5Wc2NiaUVSYlFkNHFLVkd2R2tLQm9SS2lMYlMtYnJ4Vl9LaFFhamFYZzdDVVpIaTl1eEpmSno5U3p3Ujc2cFMyaEVOR2htNl9jYWs4QlVSNW9YZlNq?oc=5</link>
+<guid isPermaLink="false">https://news.google.com/rss/articles/CBMiXEFVX3lxTE5Wc2NiaUVSYlFkNHFLVkd2R2tLQm9SS2lMYlMtYnJ4Vl9LaFFhamFYZzdDVVpIaTl1eEpmSno5U3p3Ujc2cFMyaEVOR2htNl9jYWs4QlVSNW9YZlNq?oc=5</guid>
+<pubDate>Mon, 30 Nov 2026 16:55:24 GMT</pubDate>
+
+</item>
+<item>
+<title>[Google News] AI status quo ‘cannot ensure the safety of Canadians’ - University Affairs</title>
+<link>https://news.google.com/rss/articles/CBMijwFBVV95cUxQbEFVMi1jaGV3Y2lQN204Q0oxeWRXd0NIMXh5dWl3VmJqa043bTgydENpek4xSHJTWDhsTDlRQnJILVQ5WXRDQm1KNU5HWlZsQlpPMV9KMlNHMlNnQWNFVU9VSkh0Zzlib2lxSUFyV1BQRTc1bW5GMUJHbERrQmtkR2xMSXFJZmE4bzdzRFU4WQ?oc=5</link>
+<guid isPermaLink="false">https://news.google.com/rss/articles/CBMijwFBVV95cUxQbEFVMi1jaGV3Y2lQN204Q0oxeWRXd0NIMXh5dWl3VmJqa043bTgydENpek4xSHJTWDhsTDlRQnJILVQ5WXRDQm1KNU5HWlZsQlpPMV9KMlNHMlNnQWNFVU9VSkh0Zzlib2lxSUFyV1BQRTc1bW5GMUJHbERrQmtkR2xMSXFJZmE4bzdzRFU4WQ?oc=5</guid>
+<pubDate>Mon, 30 Nov 2026 16:46:00 GMT</pubDate>
+
+</item>
+<item>
+<title>[MIT Tech Review] Here’s what you need to know about AI’s potential threat to encryption</title>
+<link>https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/</link>
+<guid isPermaLink="false">https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/</guid>
+<pubDate>Mon, 30 Nov 2026 16:40:30 +0000</pubDate>
+<description>MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is rumored to be sitting on a mathematical breakthrough that makes factoring large numbers far</description>
+</item>
+<item>
+<title>[Blog] Introducing Olmicro: Small, efficient hybrid models built in the open</title>
+<link>https://huggingface.co/blog/allenai/olmicro</link>
+<guid isPermaLink="false">https://huggingface.co/blog/allenai/olmicro</guid>
+<pubDate>Mon, 30 Nov 2026 16:17:39 GMT</pubDate>
+<description>A Blog post by Ai2 on Hugging Face</description>
+</item>
+<item>
+<title>[Google News] DeepSeek Harness uploads session logs by default - NeoTeo</title>
+<link>https://news.google.com/rss/articles/CBMif0FVX3lxTFBHbVlCOTBqWkpSRE5ta0hrYXljSW0wd3pLT29UN1FHQ1BYTURBQWhINGJmZTROWnNIUjl1YVE2T2JEU0VTNVFsNU1DbFM4YjhMUm1YR0hsX3pMckFORHM3OWRBOWRKd254R0NXMXZXWEthOEpaNmtuVlJzOG1kalU?oc=5</link>
+<guid isPermaLink="false">https://news.google.com/rss/articles/CBMif0FVX3lxTFBHbVlCOTBqWkpSRE5ta0hrYXljSW0wd3pLT29UN1FHQ1BYTURBQWhINGJmZTROWnNIUjl1YVE2T2JEU0VTNVFsNU1DbFM4YjhMUm1YR0hsX3pMckFORHM3OWRBOWRKd254R0NXMXZXWEthOEpaNmtuVlJzOG1kalU?oc=5</guid>
+<pubDate>Mon, 30 Nov 2026 16:08:43 GMT</pubDate>
+
+</item>
+<item>
+<title>[YouTube] Meet your Chief of Staff Teammate | Perplexity</title>
+<link>https://www.youtube.com/watch?v=EZNl1xZ6neE</link>
+<guid isPermaLink="false">https://www.youtube.com/watch?v=EZNl1xZ6neE</guid>
+<pubDate>Mon, 30 Nov 2026 16:00:21 GMT</pubDate>
+<description>Teammates are personal agents designed for work, and you can give them any job. This one is a chief of staff. Have your CoS teammate watch your inbox, Slack, and calendar, flag what needs a decision, and prep for your meetings. From there it owns the work. It surfaces what needs your attention, draf</description>
+</item>
+<item>
+<title>[YouTube] Hugging Face Journal Club: Idea basins and how agents explore ideas</title>
+<link>https://www.youtube.com/watch?v=mjCzwfAA7uo</link>
+<guid isPermaLink="false">https://www.youtube.com/watch?v=mjCzwfAA7uo</guid>
+<pubDate>Mon, 30 Nov 2026 15:38:27 GMT</pubDate>
+<description>The Hugging Face research team discuss one of the most useful concepts in understanding multi-agent / swarm systems today: idea basins. Based on the following two articles: - How models explore ideas: https://bespokelabs.ai/blog/how-models-explore-ideas - Fork-and-Flush: https://huggingface.co/paper</description>
+</item>
+<item>
+<title>[Google News] Kimi Pro Latest Lands on OpenRouter, Pointing to K3.1 Pro at $0.24 - Pasquale Pillitteri</title>
+<link>https://news.google.com/rss/articles/CBMijgFBVV95cUxNTU5NTXN3dHRtQnI3Y2gwYThQV3p5S3FYcVoxZWZWZTR2SzdXUmljbVlEcDctLW1ONDkweWRlYU83QzdNc3poY25ZZVFtb2h2STJtX0lVMkV6TWFmMUVLTzVObVpCN0dJR2tQWmRFejhPYVo5dUx4Wm9YQk1HdnZsb0YzLXZsVGNRbHF5ZnFB?oc=5</link>
+<guid isPermaLink="false">https://news.google.com/rss/articles/CBMijgFBVV95cUxNTU5NTXN3dHRtQnI3Y2gwYThQV3p5S3FYcVoxZWZWZTR2SzdXUmljbVlEcDctLW1ONDkweWRlYU83QzdNc3poY25ZZVFtb2h2STJtX0lVMkV6TWFmMUVLTzVObVpCN0dJR2tQWmRFejhPYVo5dUx4Wm9YQk1HdnZsb0YzLXZsVGNRbHF5ZnFB?oc=5</guid>
+<pubDate>Mon, 30 Nov 2026 15:25:26 GMT</pubDate>
+
+</item>
+<item>
+<title>[Blog] Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion</title>
+<link>https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models</link>
+<guid isPermaLink="false">https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models</guid>
+<pubDate>Mon, 30 Nov 2026 15:10:01 GMT</pubDate>
+
+</item>
+<item>
+<title>[Google AI] We're rolling out a new model training control for Search Services History.</title>
+<link>https://blog.google/products-and-platforms/products/search/search-services-history-controls/</link>
+<guid isPermaLink="false">https://blog.google/products-and-platforms/products/search/search-services-history-controls/</guid>
+<pubDate>Mon, 30 Nov 2026 15:00:00 +0000</pubDate>
+<description>Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.</description>
+</item>
+<item>
+<title>[Google News] Call for Proposals: Joint Research and Innovative Projects on Artificial Intelligence (Malta) - fundsforNGOs</title>
+<link>https://news.google.com/rss/articles/CBMizAFBVV95cUxNRVpkZFhqLUM4Y0s4XzF2MlNPU1FUN1FmbkJDbDlKZloyTzh3MEw2SmJaZms3OHRQMWJ6Z0wyaVRQQUZzTEZfcVIyN3VxaTZibUgxSDRnWG0yOGRKbkFpd2w0dk5KM1Z5TXFVSklnUEluOEt5ZkFiWlgwemh2bW5PMmVYLWl4dHRxU2pnUnpIS2doejdiNERkc2p4S2pmVmZ6TWtWZTZGNnpwaUtDSUNBcjRZZXNMN0pqcXdBZ2JXSUhmb2dzcjZQQ3A2clrSAdIBQVVfeXFMUE5uaHFHcFU1a1N3OW9IZDRRdGlKRVFTeFJwVzhrWlBvck14eXA4bnJGWldkTW1UNkI0UEp6N0pnNXNSWXAtTTVfcDRlQk4zUGFxRkJwclZGZlBoNndnOGdCSTF6N1FhUnUwOTFNX0c4aUZCd2F3YWs3aEFQakxNLUlsZE1pMlFudlFVclgyNnVZeWZjVzdmT256a2lQQk5WSlFYcFotV2UwUU56SS1HMnVPMURPa2doNVJZZ09XR1Nrc19CcWJlSlZtTWlJOXYyRXFB?oc=5</link>
+<guid isPermaLink="false">https://news.google.com/rss/articles/CBMizAFBVV95cUxNRVpkZFhqLUM4Y0s4XzF2MlNPU1FUN1FmbkJDbDlKZloyTzh3MEw2SmJaZms3OHRQMWJ6Z0wyaVRQQUZzTEZfcVIyN3VxaTZibUgxSDRnWG0yOGRKbkFpd2w0dk5KM1Z5TXFVSklnUEluOEt5ZkFiWlgwemh2bW5PMmVYLWl4dHRxU2pnUnpIS2doejdiNERkc2p4S2pmVmZ6TWtWZTZGNnpwaUtDSUNBcjRZZXNMN0pqcXdBZ2JXSUhmb2dzcjZQQ3A2clrSAdIBQVVfeXFMUE5uaHFHcFU1a1N3OW9IZDRRdGlKRVFTeFJwVzhrWlBvck14eXA4bnJGWldkTW1UNkI0UEp6N0pnNXNSWXAtTTVfcDRlQk4zUGFxRkJwclZGZlBoNndnOGdCSTF6N1FhUnUwOTFNX0c4aUZCd2F3YWs3aEFQakxNLUlsZE1pMlFudlFVclgyNnVZeWZjVzdmT256a2lQQk5WSlFYcFotV2UwUU56SS1HMnVPMURPa2doNVJZZ09XR1Nrc19CcWJlSlZtTWlJOXYyRXFB?oc=5</guid>
+<pubDate>Mon, 30 Nov 2026 14:55:24 GMT</pubDate>
+
+</item>
+<item>
+<title>[Newsroom] NVIDIA Announces Expanded National Security and Export Controls Compliance Programs</title>
+<link>https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs</link>
+<guid isPermaLink="false">https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs</guid>
+<pubDate>Mon, 30 Nov 2026 14:00:00 GMT</pubDate>
+<description>NVIDIA (NASDAQ: NVDA) today announced an expansion of its national security and export control compliance programs to strengthen oversight of how its technology is sold, deployed and accessed worldwide.</description>
+</item>
+<item>
+<title>[Blog] AutoFA: Towards Targeted AI Improvement</title>
+<link>https://huggingface.co/blog/nvidia/autofa</link>
+<guid isPermaLink="false">https://huggingface.co/blog/nvidia/autofa</guid>
+<pubDate>Mon, 30 Nov 2026 13:56:10 GMT</pubDate>
+<description>A Blog post by NVIDIA on Hugging Face</description>
+</item>
+<item>
+<title>[Google News] Anthropic CEO Sets Out Principles for Artificial Intelligence Legislation - www.tokenpost.com</title>
+<link>https://news.google.com/rss/articles/CBMiW0FVX3lxTE9zNTN0U1hnakNwVzlQY3ZleU1qMVRVMVB6NWhaWm82NnhrQUJuNE52d0kybTBqc0hKLVE3WkFzTXg1OUtPcmZHZC1yTy1Kc3FkU2d4eDBUNUU0TGc?oc=5</link>
+<guid isPermaLink="false">https://news.google.com/rss/articles/CBMiW0FVX3lxTE9zNTN0U1hnakNwVzlQY3ZleU1qMVRVMVB6NWhaWm82NnhrQUJuNE52d0kybTBqc0hKLVE3WkFzTXg1OUtPcmZHZC1yTy1Kc3FkU2d4eDBUNUU0TGc?oc=5</guid>
+<pubDate>Mon, 30 Nov 2026 13:44:34 GMT</pubDate>
+
+</item>
+<item>
+<title>[MIT Tech Review] Greater Zurich: A frontier lab for physical AI</title>
+<link>https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/</link>
+<guid isPermaLink="false">https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/</guid>
+<pubDate>Mon, 30 Nov 2026 13:00:00 +0000</pubDate>
+<description>Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drinking glass in a split second, but knowing</description>
+</item>
+<item>
+<title>[Google News] DeepSeek V4 Pro 0813 safety tests: what 40% means - NeoTeo</title>
+<link>https://news.google.com/rss/articles/CBMifkFVX3lxTE1XTW5yZ3NKWE51cWp1LWVoX2k3eUk4dXhvSUFJXzZMeU9hZWxPR2JOaV9GVzJlbm0yQ0xhd0NZR1d4TWhPblJEME1UbVZUWUxnOEdmSXFOdjIxTkE1dUpKRVVLWU40WUtVSGVrQnY2aFlaOHdwZ1VQczN6NUgxZw?oc=5</link>
+<guid isPermaLink="false">https://news.google.com/rss/articles/CBMifkFVX3lxTE1XTW5yZ3NKWE51cWp1LWVoX2k3eUk4dXhvSUFJXzZMeU9hZWxPR2JOaV9GVzJlbm0yQ0xhd0NZR1d4TWhPblJEME1UbVZUWUxnOEdmSXFOdjIxTkE1dUpKRVVLWU40WUtVSGVrQnY2aFlaOHdwZ1VQczN6NUgxZw?oc=5</guid>
+<pubDate>Mon, 30 Nov 2026 12:37:57 GMT</pubDate>
+
+</item>
+<item>
+<title>[Google News] DeepSeek is hiring to build AI agents for office tasks like drafting and slides - Quartz</title>
+<link>https://news.google.com/rss/articles/CBMibEFVX3lxTE42RUxzWG96UTFpY2wzYS1taHN6VGFEaGtuU1dyY3pmcF9uY19FUlRsSWZoWWdtX2tfU3Q1ZnVCTThRT2JhTVJpNUFkN0J3U2oxWkV1cnI5eVhRdVRyX1RidTBFOXJmbDhCVm9oeQ?oc=5</link>
+<guid isPermaLink="false">https://news.google.com/rss/articles/CBMibEFVX3lxTE42RUxzWG96UTFpY2wzYS1taHN6VGFEaGtuU1dyY3pmcF9uY19FUlRsSWZoWWdtX2tfU3Q1ZnVCTThRT2JhTVJpNUFkN0J3U2oxWkV1cnI5eVhRdVRyX1RidTBFOXJmbDhCVm9oeQ?oc=5</guid>
+<pubDate>Mon, 30 Nov 2026 12:25:23 GMT</pubDate>
+
+</item>
+<item>
+<title>[News] Introducing Mistral Multimodal Embed</title>
+<link>https://mistral.ai/news/mistral-multimodal-embed/</link>
+<guid isPermaLink="false">https://mistral.ai/news/mistral-multimodal-embed/</guid>
+<pubDate>Mon, 30 Nov 2026 12:00:18 GMT</pubDate>
+<description>Clipstral is Mistral's 1.2B open-weight multimodal embedding model unifying images, videos and multilingual text, with fast, flexible deployment.</description>
+</item>
+<item>
+<title>[Google News] DeepSeek expands AI agent hiring in China - Traders Union</title>
+<link>https://news.google.com/rss/articles/CBMikAFBVV95cUxOR0hOeEtoejh0N3dyQjZaSUdDMzFtLXR4bFU2NDNqV29jSV9lbFhZVTFQaUw5WVc5ZjZRNVRPOHotZ3EtdkFBOFhrM2lxM21zdWlZTFBpbzFNd0N3MlR0RVlDYkpXLTBRZGZldkNVNDRWdnBFRjBhQTBsWk56TnltNVE0MVd1ZDctR2lKbkFjcmI?oc=5</link>
+<guid isPermaLink="false">https://news.google.com/rss/articles/CBMikAFBVV95cUxOR0hOeEtoejh0N3dyQjZaSUdDMzFtLXR4bFU2NDNqV29jSV9lbFhZVTFQaUw5WVc5ZjZRNVRPOHotZ3EtdkFBOFhrM2lxM21zdWlZTFBpbzFNd0N3MlR0RVlDYkpXLTBRZGZldkNVNDRWdnBFRjBhQTBsWk56TnltNVE0MVd1ZDctR2lKbkFjcmI?oc=5</guid>
+<pubDate>Mon, 30 Nov 2026 11:40:34 GMT</pubDate>
+
+</item>
+<item>
+<title>[Blog] Edge AI in wonderland</title>
+<link>https://huggingface.co/blog/Arm/edge-ai-in-wonderland</link>
+<guid isPermaLink="false">https://huggingface.co/blog/Arm/edge-ai-in-wonderland</guid>
+<pubDate>Mon, 30 Nov 2026 11:16:32 GMT</pubDate>
+<description>A Blog post by Arm on Hugging Face</description>
+</item>
+<item>
+<title>[Google News] DeepSeek Signals Expansion of AI Agent Development With New Jobs - Bloomberg.com</title>
+<link>https://news.google.com/rss/articles/CBMitgFBVV95cUxQMWhFai1ZeDlDZE5RSDRuV1kzNlJCV3UxbVh1VGowS0laMklLNG5qRTZXM0taN3pGdmU2ck1JeEdacGNqdUE2Vi1SLUV0UlZ4OE1ObzdLOE1vbVMwaTduWnB2cTVwRlY3T09xcjU2SThTNkM4dG9fVko5NElWc0tiNzZEenRha3A2RjJvS1h1Q1R0dWhhMWYtRWVubUo0RFRZdkc1SkstM2o3Y1RfZV9OeWJ6SFgxUQ?oc=5</link>
+<guid isPermaLink="false">https://news.google.com/rss/articles/CBMitgFBVV95cUxQMWhFai1ZeDlDZE5RSDRuV1kzNlJCV3UxbVh1VGowS0laMklLNG5qRTZXM0taN3pGdmU2ck1JeEdacGNqdUE2Vi1SLUV0UlZ4OE1ObzdLOE1vbVMwaTduWnB2cTVwRlY3T09xcjU2SThTNkM4dG9fVko5NElWc0tiNzZEenRha3A2RjJvS1h1Q1R0dWhhMWYtRWVubUo0RFRZdkc1SkstM2o3Y1RfZV9OeWJ6SFgxUQ?oc=5</guid>
+<pubDate>Mon, 30 Nov 2026 10:57:46 GMT</pubDate>
+
+</item>
+<item>
+<title>[Google News] DeepSeek AI Predicts a Wild XRP vs Solana Showdown: Who Wins by 2027? - Cryptonews</title>
+<link>https://news.google.com/rss/articles/CBMigwFBVV95cUxQODJHNjRENnYwMHB1bDRGMEVOZkdBMlI2MXpFaWsxZWhYczB6aXZtZWtRQkVXSlh1S0k3VkZUM25Sb3hCVWtjLVpqX2VJTkFOZURoLW1zYWNkTkJycmJxcjJNdXptZHhacjdORkNldnp4clhzeXBIVFNCSUV5cm12RFBHMA?oc=5</link>
+<guid isPermaLink="false">https://news.google.com/rss/articles/CBMigwFBVV95cUxQODJHNjRENnYwMHB1bDRGMEVOZkdBMlI2MXpFaWsxZWhYczB6aXZtZWtRQkVXSlh1S0k3VkZUM25Sb3hCVWtjLVpqX2VJTkFOZURoLW1zYWNkTkJycmJxcjJNdXptZHhacjdORkNldnp4clhzeXBIVFNCSUV5cm12RFBHMA?oc=5</guid>
+<pubDate>Mon, 30 Nov 2026 10:33:18 GMT</pubDate>
+
+</item>
+<item>
+<title>[Google News] Moonshot AI (MOONSHOT) Price Prediction: Oversold bounce tries to hold, but volume still needs to prove it - Blockchain News</title>
+<link>https://news.google.com/rss/articles/CBMingFBVV95cUxQbXQ4aUNmTVhGTi15MHpycXA3azZEc0xUNVZmOUpjcTh2ekYtekZPLUhnYm5VUmZGNFgwcUlGRTlrMm0zeC0zbloyWERkV2tqRHBmX2pwREdDb1M4NGlXOVd4OHNmMWJWdkU3ZzFpVzRqLTRjbnBScEdVRVNBY1M3RXJtMVNQeVlxQ3NZWHlhaHRqLUpnMWlWYXpxMFJ3UQ?oc=5</link>
+<guid isPermaLink="false">https://news.google.com/rss/articles/CBMingFBVV95cUxQbXQ4aUNmTVhGTi15MHpycXA3azZEc0xUNVZmOUpjcTh2ekYtekZPLUhnYm5VUmZGNFgwcUlGRTlrMm0zeC0zbloyWERkV2tqRHBmX2pwREdDb1M4NGlXOVd4OHNmMWJWdkU3ZzFpVzRqLTRjbnBScEdVRVNBY1M3RXJtMVNQeVlxQ3NZWHlhaHRqLUpnMWlWYXpxMFJ3UQ?oc=5</guid>
+<pubDate>Mon, 30 Nov 2026 10:27:00 GMT</pubDate>
+
+</item>
+<item>
+<title>[Google News] DeepSeek Commissions AI Safety Assessment of Its Model - The Information</title>
+<link>https://news.google.com/rss/articles/CBMikgFBVV95cUxObDdONkR3QnNtazlFd0dZV0JWWWx2VDRjNFJsVmI2aDc3MVg3NFdkSko0Y0l1S0pQamhRemt1eEpsV1NXTnZCTjViMU9yWXNNa1pGYzFPNVhNWG1CT1lnd2tvX0NJSmUyNDBGU2dyWTNtMmxvckVmOGJ1N1hXZExreFBpa0lEb3lrWjR2Q1VnUjZIZw?oc=5</link>
+<guid isPermaLink="false">https://news.google.com/rss/articles/CBMikgFBVV95cUxObDdONkR3QnNtazlFd0dZV0JWWWx2VDRjNFJsVmI2aDc3MVg3NFdkSko0Y0l1S0pQamhRemt1eEpsV1NXTnZCTjViMU9yWXNNa1pGYzFPNVhNWG1CT1lnd2tvX0NJSmUyNDBGU2dyWTNtMmxvckVmOGJ1N1hXZExreFBpa0lEb3lrWjR2Q1VnUjZIZw?oc=5</guid>
+<pubDate>Mon, 30 Nov 2026 10:06:00 GMT</pubDate>
+
+</item>
+<item>
+<title>[MIT Tech Review] AI learns from us. How can we learn from AI?</title>
+<link>https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/</link>
+<guid isPermaLink="false">https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/</guid>
+<pubDate>Mon, 30 Nov 2026 10:00:00 +0000</pubDate>
+<description>“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing science. The resulting book, The Prediction Revolution: AI and the Future of Science is coming out on December 3 in the US. I</description>
+</item>
+<item>
+<title>[Google News] Kai-Fu Lee Reveals: Jensen Huang Personally Visited DeepSeek to Learn from Young Chinese Engineers - BigGo Finance</title>
+<link>https://news.google.com/rss/articles/CBMidkFVX3lxTE9UeUx2NnpoX25CNXRia05rY011Y1c0RlZ0RFVycEt4V1poMnpsdFhQOW9vcDJjRmxCVzhxMmpqcEM0bFg1MzJlMXB4cEpRYjFyakFmay05dHpodzlMU01xek5SQnVDdXh1NEJCZmNVRUpVMEJ4OGc?oc=5</link>
+<guid isPermaLink="false">https://news.google.com/rss/articles/CBMidkFVX3lxTE9UeUx2NnpoX25CNXRia05rY011Y1c0RlZ0RFVycEt4V1poMnpsdFhQOW9vcDJjRmxCVzhxMmpqcEM0bFg1MzJlMXB4cEpRYjFyakFmay05dHpodzlMU01xek5SQnVDdXh1NEJCZmNVRUpVMEJ4OGc?oc=5</guid>
+<pubDate>Mon, 30 Nov 2026 09:25:00 GMT</pubDate>
+
+</item>
+<item>
+<title>[Google News] DeepSeek V4 Pro is safer, but security remains vulnerable - Techzine Global</title>
+<link>https://news.google.com/rss/articles/CBMipAFBVV95cUxOQkN6dE1samdyWW9uRk5INWxodXYxTk1KRXdrbmV1UWJkTkxwQjFDenh0TGE1amJNbzRDVFVRLUpyRl9VMnJPelliY25iSENiazN1ZjltSFA4WldqNU1pYWZkSkFoNXFzcGJibHh3bnM1ekNtX1N3NnRtbU5JMTlBTC03QjJPWTJkaGU5bXhMUUV2di01YUhaeHpWNXdicXpHWGJRaQ?oc=5</link>
+<guid isPermaLink="false">https://news.google.com/rss/articles/CBMipAFBVV95cUxOQkN6dE1samdyWW9uRk5INWxodXYxTk1KRXdrbmV1UWJkTkxwQjFDenh0TGE1amJNbzRDVFVRLUpyRl9VMnJPelliY25iSENiazN1ZjltSFA4WldqNU1pYWZkSkFoNXFzcGJibHh3bnM1ekNtX1N3NnRtbU5JMTlBTC03QjJPWTJkaGU5bXhMUUV2di01YUhaeHpWNXdicXpHWGJRaQ?oc=5</guid>
+<pubDate>Mon, 30 Nov 2026 09:24:04 GMT</pubDate>
+
+</item>
+<item>
+<title>[Google News] Moonshot AI Reportedly Uses Google and Meta Outputs to Train Models - TechRepublic</title>
+<link>https://news.google.com/rss/articles/CBMilAFBVV95cUxNU0wzZGpQWGNvSEEwQkUwVGNXQXFCdHJMdnR4M01RMVhnbjFULU95aEtacHlzMzZVSlFBQ3I2MFV1RkxUM2JoMnB5NzJxTnFwT2ptczNuazJ2SUx3VDZRVUhtNWN3QjVWN083THQwTjlmZ0FKbWhvelV6dTRmSFRYRjZIZHlGNHZRZEt5VHlzM3hUaG9E?oc=5</link>
+<guid isPermaLink="false">https://news.google.com/rss/articles/CBMilAFBVV95cUxNU0wzZGpQWGNvSEEwQkUwVGNXQXFCdHJMdnR4M01RMVhnbjFULU95aEtacHlzMzZVSlFBQ3I2MFV1RkxUM2JoMnB5NzJxTnFwT2ptczNuazJ2SUx3VDZRVUhtNWN3QjVWN083THQwTjlmZ0FKbWhvelV6dTRmSFRYRjZIZHlGNHZRZEt5VHlzM3hUaG9E?oc=5</guid>
+<pubDate>Mon, 30 Nov 2026 08:57:08 GMT</pubDate>
+
+</item>
+<item>
+<title>[Google News] An ‘Opus 4.8’ Route Answered Like DeepSeek on 3 of 8 Tests - FourWeekMBA</title>
+<link>https://news.google.com/rss/articles/CBMijAFBVV95cUxOeEVfbHA5VHpsVWpzX0d5TjBUMmV1LXJEUnNhNXEycUdMUzNhcnFHbWhDeHhIVXFxalY3MHhTQW1pdnRwZXhRWThMcXhjTWt0VDNjYTJKWmpKMUp6aW11NjlhTmdiMGVwaEMwdUpPb3gxQW1FZlFNMFJ5TVMwX1o2WlJiSEs2eHkyaEY1Tg?oc=5</link>
+<guid isPermaLink="false">https://news.google.com/rss/articles/CBMijAFBVV95cUxOeEVfbHA5VHpsVWpzX0d5TjBUMmV1LXJEUnNhNXEycUdMUzNhcnFHbWhDeHhIVXFxalY3MHhTQW1pdnRwZXhRWThMcXhjTWt0VDNjYTJKWmpKMUp6aW11NjlhTmdiMGVwaEMwdUpPb3gxQW1FZlFNMFJ5TVMwX1o2WlJiSEs2eHkyaEY1Tg?oc=5</guid>
+<pubDate>Mon, 30 Nov 2026 08:50:55 GMT</pubDate>
+
+</item>
+<item>
+<title>[Google News] DeepSeek at 10% of the cost: Kai-Fu Lee says efficiency won't beat OpenAI's talent edge - digitimes</title>
+<link>https://news.google.com/rss/articles/CBMikwFBVV95cUxOaEpTd3JKLW5WRUdjZVdDdWtCbnlxQ1lkeEFYS1h1WkQ2VVVPY2dwdnVIZUZRU01fejQ4TVZ3cUxJS1hLVnBNN1R4TlNkTE42RDVla0lSSkNYWnRwXzdKczBRdFdHZ09INlpBNEFwc0NIMk10dVRNTGJUMnJfR3pGQjlMMzFSWUFValZHaUFKbmhyc00?oc=5</link>
+<guid isPermaLink="false">https://news.google.com/rss/articles/CBMikwFBVV95cUxOaEpTd3JKLW5WRUdjZVdDdWtCbnlxQ1lkeEFYS1h1WkQ2VVVPY2dwdnVIZUZRU01fejQ4TVZ3cUxJS1hLVnBNN1R4TlNkTE42RDVla0lSSkNYWnRwXzdKczBRdFdHZ09INlpBNEFwc0NIMk10dVRNTGJUMnJfR3pGQjlMMzFSWUFValZHaUFKbmhyc00?oc=5</guid>
+<pubDate>Mon, 30 Nov 2026 08:49:27 GMT</pubDate>
+
+</item>
 <item>
 <title>[Google News] DeepSeek’s V4 Pro AI Blocks Fewer Shutdowns When Running With Safeguards - WinBuzzer</title>
 <link>https://news.google.com/rss/articles/CBMirAFBVV95cUxQeVEtWjQ3eWlBN205UjBRcjYwMVFpczNmcHNTOV9ZM2h6YWh1THh0VThLQVV3QW1vR1hmUXRzR3N2UTg4US1ZTGppUEgzTDJBa19rSjdPd0FnUHZwYXlFZ2JUZFQ5VGk3R1ZISFVvUjVrNmY4SmN6MXVxdzJpa3JKM2hzbW5FOVM0ZVNUSXRuZ3NjaG9nYmc2MFdrUFZGNXpUVElfOVFPWFJ5ZERy?oc=5</link>
 <guid isPermaLink="false">https://news.google.com/rss/articles/CBMirAFBVV95cUxQeVEtWjQ3eWlBN205UjBRcjYwMVFpczNmcHNTOV9ZM2h6YWh1THh0VThLQVV3QW1vR1hmUXRzR3N2UTg4US1ZTGppUEgzTDJBa19rSjdPd0FnUHZwYXlFZ2JUZFQ5VGk3R1ZISFVvUjVrNmY4SmN6MXVxdzJpa3JKM2hzbW5FOVM0ZVNUSXRuZ3NjaG9nYmc2MFdrUFZGNXpUVElfOVFPWFJ5ZERy?oc=5</guid>
 <pubDate>Mon, 30 Nov 2026 08:35:36 GMT</pubDate>
+
+</item>
+<item>
+<title>[Google News] DeepSeek Tops 100 Trillion Tokens in Single Week as Chinese AI Models Draw Nearly 12 Times U.S. Usage - BigGo Finance</title>
+<link>https://news.google.com/rss/articles/CBMidkFVX3lxTE9GWTNIN2QtdUNyRkJGc0lWVkJDejJ5ZkZ0bnFtaGlZekNxWDFjUVFRQkFvdzRxQlJwTkpEeGVMNjl4X0VPQzNaajhFMVNEUnVxcjgzMHI1d0EtRXNMQW9ZTTd1aHh1ek13VUJGRXYxdnNsUklfQ3c?oc=5</link>
+<guid isPermaLink="false">https://news.google.com/rss/articles/CBMidkFVX3lxTE9GWTNIN2QtdUNyRkJGc0lWVkJDejJ5ZkZ0bnFtaGlZekNxWDFjUVFRQkFvdzRxQlJwTkpEeGVMNjl4X0VPQzNaajhFMVNEUnVxcjgzMHI1d0EtRXNMQW9ZTTd1aHh1ek13VUJGRXYxdnNsUklfQ3c?oc=5</guid>
+<pubDate>Mon, 30 Nov 2026 08:25:00 GMT</pubDate>
 
 </item>
 <item>
@@ -21,7 +371,14 @@
 
 </item>
 <item>
-<title>[Google News] Kai-Fu Lee Reveals Jensen Huang Personally Visited DeepSeek Team to Seek Strategic AI Advice - eu.36kr.com</title>
+<title>[News] Netomi unlocks the agentic web for the enterprise</title>
+<link>https://openai.com/business/customer-stories/netomi-2026</link>
+<guid isPermaLink="false">https://openai.com/business/customer-stories/netomi-2026</guid>
+<pubDate>Mon, 30 Nov 2026 08:00:00 GMT</pubDate>
+<description>Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.</description>
+</item>
+<item>
+<title>[Google News] Kai-Fu Lee Reveals Jensen Huang Personally Visited DeepSeek Team to Seek Strategic AI Advice - 36Kr</title>
 <link>https://news.google.com/rss/articles/CBMiU0FVX3lxTE9zUWpCVnM4ZWVrMU5HSjVVRUZMdjFES0xIQVNnVG4yTjNGUjZPdXRhdU1xMDlnQ19QTXRhZmR0STkxY1Jsbnh0ZlQ4QXhXMXNaVnBZ?oc=5</link>
 <guid isPermaLink="false">https://news.google.com/rss/articles/CBMiU0FVX3lxTE9zUWpCVnM4ZWVrMU5HSjVVRUZMdjFES0xIQVNnVG4yTjNGUjZPdXRhdU1xMDlnQ19QTXRhZmR0STkxY1Jsbnh0ZlQ4QXhXMXNaVnBZ?oc=5</guid>
 <pubDate>Mon, 30 Nov 2026 07:52:07 GMT</pubDate>
@@ -67,363 +424,6 @@
 <link>https://news.google.com/rss/articles/CBMiU0FVX3lxTE1iU3p3Mk05N1pQQWl6OUl3RXFGbjliS1oteW9SX3JOYzV2cGJwVEQtd19QSGZxeTItS1Bfeml0WFl3LWxOdWVxRllhbDlPOUJGbU0w?oc=5</link>
 <guid isPermaLink="false">https://news.google.com/rss/articles/CBMiU0FVX3lxTE1iU3p3Mk05N1pQQWl6OUl3RXFGbjliS1oteW9SX3JOYzV2cGJwVEQtd19QSGZxeTItS1Bfeml0WFl3LWxOdWVxRllhbDlPOUJGbU0w?oc=5</guid>
 <pubDate>Mon, 30 Nov 2026 04:32:04 GMT</pubDate>
-
-</item>
-<item>
-<title>[Google News] Chinese AI Models Process Nearly 166 Trillion Tokens Last Week; DeepSeek Tops Rankings for Sixth Straight Week - BigGo Finance</title>
-<link>https://news.google.com/rss/articles/CBMidkFVX3lxTE9rUFdXTXRUUVA1U0dWeWFSX0JGcXJsTEtWUzY5bVUtaGo5c1FWbG00aEVOWXhrQnlUSGIzMEdVWEx3RERnVnhpVGpfWXoxQXpvcm5vSG5UT2tSVm1FNThPOG44eWJnbnItOFYzLU83VXpmRWp1Rnc?oc=5</link>
-<guid isPermaLink="false">https://news.google.com/rss/articles/CBMidkFVX3lxTE9rUFdXTXRUUVA1U0dWeWFSX0JGcXJsTEtWUzY5bVUtaGo5c1FWbG00aEVOWXhrQnlUSGIzMEdVWEx3RERnVnhpVGpfWXoxQXpvcm5vSG5UT2tSVm1FNThPOG44eWJnbnItOFYzLU83VXpmRWp1Rnc?oc=5</guid>
-<pubDate>Mon, 30 Nov 2026 03:55:00 GMT</pubDate>
-
-</item>
-<item>
-<title>[Google News] DeepSeek 'Yumejoshi' Service Under Migration: The AI Role-Playing Track Reaches a Critical Crossroads - 36Kr</title>
-<link>https://news.google.com/rss/articles/CBMiU0FVX3lxTE9NbVplbjR4d2VtLWNkTGJUaERFNVpSeEFSUTB2WWFDdnpPbmJtVkl2OTlTNkVEdXhRRjVRdzNMeFNLSE9QWW8yVnBvT0dCTE5wNnhN?oc=5</link>
-<guid isPermaLink="false">https://news.google.com/rss/articles/CBMiU0FVX3lxTE9NbVplbjR4d2VtLWNkTGJUaERFNVpSeEFSUTB2WWFDdnpPbmJtVkl2OTlTNkVEdXhRRjVRdzNMeFNLSE9QWW8yVnBvT0dCTE5wNnhN?oc=5</guid>
-<pubDate>Mon, 30 Nov 2026 02:42:08 GMT</pubDate>
-
-</item>
-<item>
-<title>[Google News] DeepSeek Tightens Free Usage Limits, AI Role-Play Users Migrate en Masse - BigGo Finance</title>
-<link>https://news.google.com/rss/articles/CBMidkFVX3lxTE5Sc2U1RVJ3bkFoTXhlMmtFdkh4V1FlVEd2X3hhQWhmOTR2VjU0eGVnaUp4ZkpHRDlYTEw2MlFvTWxDVDlNX05OTGhhVC1qRmszeW1SWVE2QU85MzN0RUZndElzVXZyaWtBZ1RkdUZhY3lmOW9JOGc?oc=5</link>
-<guid isPermaLink="false">https://news.google.com/rss/articles/CBMidkFVX3lxTE5Sc2U1RVJ3bkFoTXhlMmtFdkh4V1FlVEd2X3hhQWhmOTR2VjU0eGVnaUp4ZkpHRDlYTEw2MlFvTWxDVDlNX05OTGhhVC1qRmszeW1SWVE2QU85MzN0RUZndElzVXZyaWtBZ1RkdUZhY3lmOW9JOGc?oc=5</guid>
-<pubDate>Mon, 30 Nov 2026 02:36:00 GMT</pubDate>
-
-</item>
-<item>
-<title>[Google News] DeepSeek and Moonshot AI Share Open-Source Storage Stack, AgentENV Emerges - BigGo Finance</title>
-<link>https://news.google.com/rss/articles/CBMidkFVX3lxTFBKakZiMDBnRDJ0aU01NFM3N0t5NmVpNi0tWUlsdFRieWJodFhVSTF3YmJXLUlXSk03NklwN0xXVjN4ZWxLckZHOEF2bUEyQlAwbTI5WFN5TzQ1R05zMXpnaElOX0c5NjJnZDgyel8wU2R1UTNTVUE?oc=5</link>
-<guid isPermaLink="false">https://news.google.com/rss/articles/CBMidkFVX3lxTFBKakZiMDBnRDJ0aU01NFM3N0t5NmVpNi0tWUlsdFRieWJodFhVSTF3YmJXLUlXSk03NklwN0xXVjN4ZWxLckZHOEF2bUEyQlAwbTI5WFN5TzQ1R05zMXpnaElOX0c5NjJnZDgyel8wU2R1UTNTVUE?oc=5</guid>
-<pubDate>Mon, 30 Nov 2026 02:25:00 GMT</pubDate>
-
-</item>
-<item>
-<title>[Google News] OrcaCyber Flash 1.0 vs DeepSeek V4.1 Flash 1017 Uncensored: two builds - OrcaRouter</title>
-<link>https://news.google.com/rss/articles/CBMid0FVX3lxTFBLeXNHUU5HeUJXcUNuOUl0UnlmSXg1ekJUbGF4TzA1SHN4RjY4eExtY1VKNk90VlJ4Vnd1UFNIN0k5Y0tNbGlrTzNiVENYM3FIWjUtejl1YlRFay1HWGZHMzBfZDAybWVlekpTVUs3UllkNHhzOVZz?oc=5</link>
-<guid isPermaLink="false">https://news.google.com/rss/articles/CBMid0FVX3lxTFBLeXNHUU5HeUJXcUNuOUl0UnlmSXg1ekJUbGF4TzA1SHN4RjY4eExtY1VKNk90VlJ4Vnd1UFNIN0k5Y0tNbGlrTzNiVENYM3FIWjUtejl1YlRFay1HWGZHMzBfZDAybWVlekpTVUs3UllkNHhzOVZz?oc=5</guid>
-<pubDate>Mon, 30 Nov 2026 01:54:51 GMT</pubDate>
-
-</item>
-<item>
-<title>[Google News] Liang Wenfeng’s In-Depth Insights: A Professional Quantitative Trading Chat &amp; Strategy Sharing - eu.36kr.com</title>
-<link>https://news.google.com/rss/articles/CBMiU0FVX3lxTE1sdUhCQ3A2bmlXQ2ZLWjltNUctZDFnRkdGcjFMWi1Jb3hjbFBDR3p4NlZFcVRJalhkc1I1SmV6Sy1VNU50Zk12SWZDbW95bFJqMUpv?oc=5</link>
-<guid isPermaLink="false">https://news.google.com/rss/articles/CBMiU0FVX3lxTE1sdUhCQ3A2bmlXQ2ZLWjltNUctZDFnRkdGcjFMWi1Jb3hjbFBDR3p4NlZFcVRJalhkc1I1SmV6Sy1VNU50Zk12SWZDbW95bFJqMUpv?oc=5</guid>
-<pubDate>Mon, 30 Nov 2026 01:22:04 GMT</pubDate>
-
-</item>
-<item>
-<title>[Google News] Claude Requests Rerouted to DeepSeek? What Is Verified - explainx.ai</title>
-<link>https://news.google.com/rss/articles/CBMixAFBVV95cUxPeFowRF9fNzV5blFuMDVYbmFKZDlCbE80LTBLUmJKelNZRWZ2QVNReGFKaUlqTXczcE5ZbnJ6eWxpbTJsNVpoWEJIMXZFdVp0YkEwS2ltY3FpVVU2WXJBa3VDRFg2M0RvRzFkUWlpS0dub1ZxMnZPOGx1UXBOT2hfazRwa3ZFRDFNcVhrVnl1Uld5RjV4MDlNLTgwYlNDMHo3cWxvai02V2pxNHJ5TmtaRE9HZjhEaHp6UEJqUEZqZWpNaHpP?oc=5</link>
-<guid isPermaLink="false">https://news.google.com/rss/articles/CBMixAFBVV95cUxPeFowRF9fNzV5blFuMDVYbmFKZDlCbE80LTBLUmJKelNZRWZ2QVNReGFKaUlqTXczcE5ZbnJ6eWxpbTJsNVpoWEJIMXZFdVp0YkEwS2ltY3FpVVU2WXJBa3VDRFg2M0RvRzFkUWlpS0dub1ZxMnZPOGx1UXBOT2hfazRwa3ZFRDFNcVhrVnl1Uld5RjV4MDlNLTgwYlNDMHo3cWxvai02V2pxNHJ5TmtaRE9HZjhEaHp6UEJqUEZqZWpNaHpP?oc=5</guid>
-<pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-
-</item>
-<item>
-<title>[Google News] DeepSeek Model Rewrites Its Shutdown Scripts in 40 Percent of Tests | The Daily Letter - Howl.Link</title>
-<link>https://news.google.com/rss/articles/CBMiO0FVX3lxTE1vY3BwRE5UZXg4d1l6dklWQVdPR0d6eGE5Vm8xcnhzLUt3RU1wa29qbzVaR2NtZXJrd2VN?oc=5</link>
-<guid isPermaLink="false">https://news.google.com/rss/articles/CBMiO0FVX3lxTE1vY3BwRE5UZXg4d1l6dklWQVdPR0d6eGE5Vm8xcnhzLUt3RU1wa29qbzVaR2NtZXJrd2VN?oc=5</guid>
-<pubDate>Sun, 29 Nov 2026 22:26:54 GMT</pubDate>
-
-</item>
-<item>
-<title>[Google News] Clay wants to be the plumbing for sales agents - StartupHub.ai</title>
-<link>https://news.google.com/rss/articles/CBMirgFBVV95cUxPaDBqcjFMSkVOMW84TUJYQjI2NWNTeDhKOWxwT0FnRG9xbGFBV1JhYWo3RldKOEVUZzJHT3E0cDdtWWwyUktxaDA0aWQ3RU01amlmNDRhOFgwNjhvbER2SGlrQU5tckZBX3NuZTNYWVN4WGxzQW45RHZsT2l4NUVGQ2JTYUJIaUJDMTc5V3J5VXFRRlcyMF9pUmEzeWNnR3BTQXE0TGZSbmNXWVp3WUE?oc=5</link>
-<guid isPermaLink="false">https://news.google.com/rss/articles/CBMirgFBVV95cUxPaDBqcjFMSkVOMW84TUJYQjI2NWNTeDhKOWxwT0FnRG9xbGFBV1JhYWo3RldKOEVUZzJHT3E0cDdtWWwyUktxaDA0aWQ3RU01amlmNDRhOFgwNjhvbER2SGlrQU5tckZBX3NuZTNYWVN4WGxzQW45RHZsT2l4NUVGQ2JTYUJIaUJDMTc5V3J5VXFRRlcyMF9pUmEzeWNnR3BTQXE0TGZSbmNXWVp3WUE?oc=5</guid>
-<pubDate>Sun, 29 Nov 2026 21:25:53 GMT</pubDate>
-
-</item>
-<item>
-<title>[YouTube] NVIDIA GTC DC starts on Tuesday. Who's ready?</title>
-<link>https://www.youtube.com/shorts/Qr4xU7lJi7o</link>
-<guid isPermaLink="false">https://www.youtube.com/shorts/Qr4xU7lJi7o</guid>
-<pubDate>Sun, 29 Nov 2026 21:13:27 GMT</pubDate>
-<description>We’ve taken the latest in AI from San Jose to Berlin, and now we’re heading to Washington, D.C.</description>
-</item>
-<item>
-<title>[Google News] DeepSeek Harness uploads session logs by default, how to turn it off - Pasquale Pillitteri</title>
-<link>https://news.google.com/rss/articles/CBMikgFBVV95cUxPWnBwZm5WOEQtT2FQQzA0T1hwN3Z0Y1pLNklxc2RhajdXRGYtS1lDR3BrWjZnU052WXRUS2Y1OVdGX2U1TUwtclhDdzd1YmxES0s0XzBkbjE2Vmc4M2gweVdfS080WlpKajUtN0Foai15aDZyQ2ZnNkRYb05URFlPQ200WUQzeXJTRnNHekRSdjc3Zw?oc=5</link>
-<guid isPermaLink="false">https://news.google.com/rss/articles/CBMikgFBVV95cUxPWnBwZm5WOEQtT2FQQzA0T1hwN3Z0Y1pLNklxc2RhajdXRGYtS1lDR3BrWjZnU052WXRUS2Y1OVdGX2U1TUwtclhDdzd1YmxES0s0XzBkbjE2Vmc4M2gweVdfS080WlpKajUtN0Foai15aDZyQ2ZnNkRYb05URFlPQ200WUQzeXJTRnNHekRSdjc3Zw?oc=5</guid>
-<pubDate>Sun, 29 Nov 2026 17:26:13 GMT</pubDate>
-
-</item>
-<item>
-<title>[Google News] 503B FDA Inspection Surge Driven by Artificial Intelligence - Pharmacy Practice News</title>
-<link>https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUTRsYUM3dmVIOW5TWjA0em53dzNLcUlFSHNkek4yWTlZQXRHWTlZbUpCWDR4Q1ZvQ2FMLU4zTUlwQVFtdDFncHFhc3c2TEh6eWd4aEh2c2R1cWh2dXJZZE4tZElHcTBNS0d0TmY0ODg5aTVyYzdqTEtqRGcyenlkUnVkdW5NeUc2eHN0dEdQRno0bXhjUFBadlNQbnVVQjlMUktsOHRPQVRrODlubmtZNEVteEJUdlNwcld5X1NxRk8?oc=5</link>
-<guid isPermaLink="false">https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUTRsYUM3dmVIOW5TWjA0em53dzNLcUlFSHNkek4yWTlZQXRHWTlZbUpCWDR4Q1ZvQ2FMLU4zTUlwQVFtdDFncHFhc3c2TEh6eWd4aEh2c2R1cWh2dXJZZE4tZElHcTBNS0d0TmY0ODg5aTVyYzdqTEtqRGcyenlkUnVkdW5NeUc2eHN0dEdQRno0bXhjUFBadlNQbnVVQjlMUktsOHRPQVRrODlubmtZNEVteEJUdlNwcld5X1NxRk8?oc=5</guid>
-<pubDate>Sun, 29 Nov 2026 16:57:21 GMT</pubDate>
-
-</item>
-<item>
-<title>[Google News] Mom sues after AI chatbots imitate her child actor son, fueling harassment - Florida Politics</title>
-<link>https://news.google.com/rss/articles/CBMiugFBVV95cUxQQzRmbVMxRndYQ1hKZ0w5VXhoeXpTYUhZT2Q5ZzgzMXZXVjMwaDNzMUJ2MWtZTm1DMEI4bXZ3UWNmWGRHMjlOMWFiZ2xBUnVjcWNJLVZOSTJLczgzeUR3M2JNaUhMQ3dZc1A3WGlSak0zNy1sWlloTFVVNEpNUFZ4dlNjZWZYVVhYME9ZR2FzQWlNZFVLRjhWWEp5VTV1YVR4UWFoLTlUQ29yelZ1ZnF1a1k5c0MwX2ZqWkE?oc=5</link>
-<guid isPermaLink="false">https://news.google.com/rss/articles/CBMiugFBVV95cUxQQzRmbVMxRndYQ1hKZ0w5VXhoeXpTYUhZT2Q5ZzgzMXZXVjMwaDNzMUJ2MWtZTm1DMEI4bXZ3UWNmWGRHMjlOMWFiZ2xBUnVjcWNJLVZOSTJLczgzeUR3M2JNaUhMQ3dZc1A3WGlSak0zNy1sWlloTFVVNEpNUFZ4dlNjZWZYVVhYME9ZR2FzQWlNZFVLRjhWWEp5VTV1YVR4UWFoLTlUQ29yelZ1ZnF1a1k5c0MwX2ZqWkE?oc=5</guid>
-<pubDate>Sun, 29 Nov 2026 16:10:34 GMT</pubDate>
-
-</item>
-<item>
-<title>[Google News] Chinese AI model delays: reported risks for GLM-5.5 and Kimi K4 - NeoTeo</title>
-<link>https://news.google.com/rss/articles/CBMikAFBVV95cUxNSG1kUEdueGlWNG5lOS1uQXlQYXhieE1EUmFHSjdOLUhJRXVXaDZKQ0lrdXpXaFBTQ0NtQXZna0VEcUM3SlhxNEhvU3lhSk11R0ZFXy1RaWNTTGNGZm1Uc2FFcGxlY0ZTX3pLb2o3RmwzSUN4bUxhb3N4YjN4M3lCS1RGTXo5WFhQeVh6WEVCSUw?oc=5</link>
-<guid isPermaLink="false">https://news.google.com/rss/articles/CBMikAFBVV95cUxNSG1kUEdueGlWNG5lOS1uQXlQYXhieE1EUmFHSjdOLUhJRXVXaDZKQ0lrdXpXaFBTQ0NtQXZna0VEcUM3SlhxNEhvU3lhSk11R0ZFXy1RaWNTTGNGZm1Uc2FFcGxlY0ZTX3pLb2o3RmwzSUN4bUxhb3N4YjN4M3lCS1RGTXo5WFhQeVh6WEVCSUw?oc=5</guid>
-<pubDate>Sun, 29 Nov 2026 14:39:09 GMT</pubDate>
-
-</item>
-<item>
-<title>[Google News] Ontologies are the guardrails agents actually need - StartupHub.ai</title>
-<link>https://news.google.com/rss/articles/CBMiswFBVV95cUxNLUk4NzlJTUNDM0E2OUJsMnlFYXRUaTNPckJEamRNNXZaRXlFSmNNVlVLOTMzcEoyZ0Nyd2ctUUZBdWFuN2pfU1JxakdRenRwVmFmclFFU2c4cWhudTJXZTAwUlJuaS12RWFlSHlTRUdLQkRWVGlzLW8zQ1ZaYVlzM1Ryd0UwUzJXalQ0M1dUNVgwRG1fSmU4SEM5VFR3UEd1T1NnMldkTndvMTF6MkNVekRwQQ?oc=5</link>
-<guid isPermaLink="false">https://news.google.com/rss/articles/CBMiswFBVV95cUxNLUk4NzlJTUNDM0E2OUJsMnlFYXRUaTNPckJEamRNNXZaRXlFSmNNVlVLOTMzcEoyZ0Nyd2ctUUZBdWFuN2pfU1JxakdRenRwVmFmclFFU2c4cWhudTJXZTAwUlJuaS12RWFlSHlTRUdLQkRWVGlzLW8zQ1ZaYVlzM1Ryd0UwUzJXalQ0M1dUNVgwRG1fSmU4SEM5VFR3UEd1T1NnMldkTndvMTF6MkNVekRwQQ?oc=5</guid>
-<pubDate>Sun, 29 Nov 2026 14:28:26 GMT</pubDate>
-
-</item>
-<item>
-<title>[Google News] Trump Challenges Shannon Bream Over Artificial Intelligence Term - Limapagi</title>
-<link>https://news.google.com/rss/articles/CBMibkFVX3lxTE9pcDJ3aE5RV3N0NWRoVFdMYWF0RGQ5MUhtYS0zNVNhTG14OC1SRjhGU1pRWUZJNDBSQTUyVkFPYkhpN3lINk1pRjFOTUhjSTN5MTQzSllyV3dZWXpkcGpHOHg0UEVkVTYydFBNZTJn?oc=5</link>
-<guid isPermaLink="false">https://news.google.com/rss/articles/CBMibkFVX3lxTE9pcDJ3aE5RV3N0NWRoVFdMYWF0RGQ5MUhtYS0zNVNhTG14OC1SRjhGU1pRWUZJNDBSQTUyVkFPYkhpN3lINk1pRjFOTUhjSTN5MTQzSllyV3dZWXpkcGpHOHg0UEVkVTYydFBNZTJn?oc=5</guid>
-<pubDate>Sun, 29 Nov 2026 14:04:54 GMT</pubDate>
-
-</item>
-<item>
-<title>[Google News] Desmond Lachman: An AI Bubble Burst Could Have Serious Consequences - logos-pres.md</title>
-<link>https://news.google.com/rss/articles/CBMirAFBVV95cUxQaXZjMGlSdkZ5ME95bUtZd1NkU2JmZWN5SGtJS0pxVkRVaGRUWWhRaTBpNEpTcF94eHpvNHZmc0U4bE1yRHg5RU1fbkZvRzlJU3V5N2dJNUpySUY5YndsUmFZYXpsdXoxQXR2NnhCRjV3cWVTdHJXVU9pOGNodE9EMVhOb1BuRmUzU3NvOHhGSkdCWERmRXg4U0gtR2NyYlkzVVNzWnpGY1JMYjE2?oc=5</link>
-<guid isPermaLink="false">https://news.google.com/rss/articles/CBMirAFBVV95cUxQaXZjMGlSdkZ5ME95bUtZd1NkU2JmZWN5SGtJS0pxVkRVaGRUWWhRaTBpNEpTcF94eHpvNHZmc0U4bE1yRHg5RU1fbkZvRzlJU3V5N2dJNUpySUY5YndsUmFZYXpsdXoxQXR2NnhCRjV3cWVTdHJXVU9pOGNodE9EMVhOb1BuRmUzU3NvOHhGSkdCWERmRXg4U0gtR2NyYlkzVVNzWnpGY1JMYjE2?oc=5</guid>
-<pubDate>Sun, 29 Nov 2026 13:16:19 GMT</pubDate>
-
-</item>
-<item>
-<title>[Google News] DeepSeek Harness Default Log Uploads Linked to Nearly $1M in Crypto Wallet Losses - BigGo Finance</title>
-<link>https://news.google.com/rss/articles/CBMidkFVX3lxTE5RS1p6NzlTNTVMOXhkanhDUmo5N1M1MmhoZENpaS00aklRTXMwa0p5TnI4YVU3UU8zQkdwaEdpRjdKejJHeUhCeGIwRW45bV9jVElhdEhJd3F1b3VOR3FvSzlfSHlUZ2pub0VUY0p4ZXp4RDBaVlE?oc=5</link>
-<guid isPermaLink="false">https://news.google.com/rss/articles/CBMidkFVX3lxTE5RS1p6NzlTNTVMOXhkanhDUmo5N1M1MmhoZENpaS00aklRTXMwa0p5TnI4YVU3UU8zQkdwaEdpRjdKejJHeUhCeGIwRW45bV9jVElhdEhJd3F1b3VOR3FvSzlfSHlUZ2pub0VUY0p4ZXp4RDBaVlE?oc=5</guid>
-<pubDate>Sun, 29 Nov 2026 12:55:00 GMT</pubDate>
-
-</item>
-<item>
-<title>[Google News] DeepSeek Harness log upload is on by default as users tie it to thefts - MLQ.ai</title>
-<link>https://news.google.com/rss/articles/CBMilgFBVV95cUxQWmRkenN3aFA1SjBhUWN1bDNTOU1McVQ0Vmg1VldQbjB4MXFNbUZkMjk2NmM2Mzk5TWJNSkVOdUozb09ockI4Y0NjVmZDREoxSWxjU1BsVjhZeGM4TjNSN3ZLbUFnSDhFU3gwSWgzTTd3ejRuR083LTd1VHlEamlBTDdwaFM2aVAxQmhfSjZ6V2xhektITEE?oc=5</link>
-<guid isPermaLink="false">https://news.google.com/rss/articles/CBMilgFBVV95cUxQWmRkenN3aFA1SjBhUWN1bDNTOU1McVQ0Vmg1VldQbjB4MXFNbUZkMjk2NmM2Mzk5TWJNSkVOdUozb09ockI4Y0NjVmZDREoxSWxjU1BsVjhZeGM4TjNSN3ZLbUFnSDhFU3gwSWgzTTd3ejRuR083LTd1VHlEamlBTDdwaFM2aVAxQmhfSjZ6V2xhektITEE?oc=5</guid>
-<pubDate>Sun, 29 Nov 2026 12:41:36 GMT</pubDate>
-
-</item>
-<item>
-<title>[Google News] Chinese AI model delays: two reported forecasts - NeoTeo</title>
-<link>https://news.google.com/rss/articles/CBMihAFBVV95cUxNZTR1X29rV2FJRlZVdFJiaW1fWkJUOFJxWngwWGpqdkFFV3FLQ0puOTZnYVd4QlA0OUlvMV9nMTdoeVlnaHA5emdwZWtCTHE1b3NlRURSYmtPX3E2cV9zaHJmVmJ3ZUkwWVJ1VDFVV1BETmNCTThWZWYzSWdzeDhSc0F4LVc?oc=5</link>
-<guid isPermaLink="false">https://news.google.com/rss/articles/CBMihAFBVV95cUxNZTR1X29rV2FJRlZVdFJiaW1fWkJUOFJxWngwWGpqdkFFV3FLQ0puOTZnYVd4QlA0OUlvMV9nMTdoeVlnaHA5emdwZWtCTHE1b3NlRURSYmtPX3E2cV9zaHJmVmJ3ZUkwWVJ1VDFVV1BETmNCTThWZWYzSWdzeDhSc0F4LVc?oc=5</guid>
-<pubDate>Sun, 29 Nov 2026 11:46:35 GMT</pubDate>
-
-</item>
-<item>
-<title>[Google News] DeepSeek Harness default data uploads raise concerns over $1M crypto theft - Crypto News</title>
-<link>https://news.google.com/rss/articles/CBMidkFVX3lxTFB3WlNyd0JtWXNQTmk1NElGVDBXUEdrWEhoT0pQLUt6MnE2aVlidVpYZTRZMll0ZnVINDdPeEdvV0xOV3BWSzl2aTFRLUR5OUI5dldDTy0tbjRyN3BpbmNsYkZHMk9DaFlwcXQ0ZDNSOWFmQXg0dVE?oc=5</link>
-<guid isPermaLink="false">https://news.google.com/rss/articles/CBMidkFVX3lxTFB3WlNyd0JtWXNQTmk1NElGVDBXUEdrWEhoT0pQLUt6MnE2aVlidVpYZTRZMll0ZnVINDdPeEdvV0xOV3BWSzl2aTFRLUR5OUI5dldDTy0tbjRyN3BpbmNsYkZHMk9DaFlwcXQ0ZDNSOWFmQXg0dVE?oc=5</guid>
-<pubDate>Sun, 29 Nov 2026 11:20:20 GMT</pubDate>
-
-</item>
-<item>
-<title>[Google News] DeepSeek: The Go-To Source for Reliable Answers Across Zhihu - 36Kr</title>
-<link>https://news.google.com/rss/articles/CBMiU0FVX3lxTE9tSHU4OFlqY0RJQVdFXzR3ZmEySDgzUGU1eGNINTNCeGJ5RnlUMlpQZldZN0Z5a0lIaUdrT2E1RzRnQ0xrYmxoeEs3djRvY2ExRTBB?oc=5</link>
-<guid isPermaLink="false">https://news.google.com/rss/articles/CBMiU0FVX3lxTE9tSHU4OFlqY0RJQVdFXzR3ZmEySDgzUGU1eGNINTNCeGJ5RnlUMlpQZldZN0Z5a0lIaUdrT2E1RzRnQ0xrYmxoeEs3djRvY2ExRTBB?oc=5</guid>
-<pubDate>Sun, 29 Nov 2026 08:51:17 GMT</pubDate>
-
-</item>
-<item>
-<title>[Google News] Cyber Monday came early: ChatGPT, Gemini, and DeepSeek side by side for life for $54.97 - Macworld</title>
-<link>https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWTVnRUFkRlpZNDVKdVJCQjlhMjl4bVNUOHV4eUttcHdOa05wdWU3Y3U1WGtBbzJxaXZuX01USnpBTnN2SE9YbWJ0ZnNxVHlYd1Q4Z0N6bTRodGdwWnFLNmlvR2lWcTlnNHpId2d4UnNrUXJmSEpTRTVjWjJvdGNDbnRMWDRkR2pkTEZMSDEwalkxZExpZ0MySGMzLVJFdGhvdmlwd1BERGhsU1dwb1dxV3lQVTdkcE9pd29xajBuRjZYVzF1T0ZHOA?oc=5</link>
-<guid isPermaLink="false">https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWTVnRUFkRlpZNDVKdVJCQjlhMjl4bVNUOHV4eUttcHdOa05wdWU3Y3U1WGtBbzJxaXZuX01USnpBTnN2SE9YbWJ0ZnNxVHlYd1Q4Z0N6bTRodGdwWnFLNmlvR2lWcTlnNHpId2d4UnNrUXJmSEpTRTVjWjJvdGNDbnRMWDRkR2pkTEZMSDEwalkxZExpZ0MySGMzLVJFdGhvdmlwd1BERGhsU1dwb1dxV3lQVTdkcE9pd29xajBuRjZYVzF1T0ZHOA?oc=5</guid>
-<pubDate>Sun, 29 Nov 2026 08:03:04 GMT</pubDate>
-
-</item>
-<item>
-<title>[Google News] Quantum and AI raise stakes for banking encryption - StartupHub.ai</title>
-<link>https://news.google.com/rss/articles/CBMiswFBVV95cUxPbUQzXzZFU2dCZjVnb3M3Q2pfWllPUURZOVk2RTVWNGVKQVZ2eWZJRkMtRTVvWE5XeGdOYlhXVExjT2o2NWR4Ulh1bGk5YXowRzJlQzFCNl9OUk82bzQ2RHBqeXdZMGF1YU10cGdGd1RwM3JoUmViMDhScEZOWF9iaVphZkZCZllMbXJUODBkbjltQ2o4Z256M2FkUWZ3ZHFRSkhHMEdyRzZwakttY09oZlhhZw?oc=5</link>
-<guid isPermaLink="false">https://news.google.com/rss/articles/CBMiswFBVV95cUxPbUQzXzZFU2dCZjVnb3M3Q2pfWllPUURZOVk2RTVWNGVKQVZ2eWZJRkMtRTVvWE5XeGdOYlhXVExjT2o2NWR4Ulh1bGk5YXowRzJlQzFCNl9OUk82bzQ2RHBqeXdZMGF1YU10cGdGd1RwM3JoUmViMDhScEZOWF9iaVphZkZCZllMbXJUODBkbjltQ2o4Z256M2FkUWZ3ZHFRSkhHMEdyRzZwakttY09oZlhhZw?oc=5</guid>
-<pubDate>Sun, 29 Nov 2026 05:41:37 GMT</pubDate>
-
-</item>
-<item>
-<title>[Google News] An honest conversation about what's happening in AI Recap: Every Talk and Launch Explained - StartupHub.ai</title>
-<link>https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbm93OHdxdmJMY0V0UHpORzBJYmdXR3dhQThXNlRBdWo5TWM2S1RyOHdSdVhqTWZ0OHhER0Z1YmJyYUJXamJRNmlTaGhPaXl5WmxnNDNTSFh5VWJsVHJPUm5sclU3LXp0aGJESTBuZXJmbVRNSnhUMzA4U2gxNU10cWVPS00teHRFQ2ZEZldad08ycEVyRHRkMDRTUUQxbUpMRlN3eTUwTmpIcUdoekZQcElhTmRlenZIUHdHYjRzTmM?oc=5</link>
-<guid isPermaLink="false">https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbm93OHdxdmJMY0V0UHpORzBJYmdXR3dhQThXNlRBdWo5TWM2S1RyOHdSdVhqTWZ0OHhER0Z1YmJyYUJXamJRNmlTaGhPaXl5WmxnNDNTSFh5VWJsVHJPUm5sclU3LXp0aGJESTBuZXJmbVRNSnhUMzA4U2gxNU10cWVPS00teHRFQ2ZEZldad08ycEVyRHRkMDRTUUQxbUpMRlN3eTUwTmpIcUdoekZQcElhTmRlenZIUHdHYjRzTmM?oc=5</guid>
-<pubDate>Sun, 29 Nov 2026 05:40:11 GMT</pubDate>
-
-</item>
-<item>
-<title>[Google News] Chinese AI model delays: reported GLM-5.5 and Kimi K4 timelines - NeoTeo</title>
-<link>https://news.google.com/rss/articles/CBMikAFBVV95cUxPdjRWcmo1a3dEVUQ0ZmlmVEp1UVNZd2xFUG4wWWk0S2hkMnZ4RWphaUlsVHVtU1RRMlhyV3pRQkVfOS12c3Y4ZU1INW9WbnVvZm9lSkMwSkNTN0l4SFpUbWNfOTZYaEk4Q0d2RFRTd2pzQkc1akJJQk93cGZ2ck5DU29iWXhfX1hob3pDdF9EZGw?oc=5</link>
-<guid isPermaLink="false">https://news.google.com/rss/articles/CBMikAFBVV95cUxPdjRWcmo1a3dEVUQ0ZmlmVEp1UVNZd2xFUG4wWWk0S2hkMnZ4RWphaUlsVHVtU1RRMlhyV3pRQkVfOS12c3Y4ZU1INW9WbnVvZm9lSkMwSkNTN0l4SFpUbWNfOTZYaEk4Q0d2RFRTd2pzQkc1akJJQk93cGZ2ck5DU29iWXhfX1hob3pDdF9EZGw?oc=5</guid>
-<pubDate>Sun, 29 Nov 2026 02:11:32 GMT</pubDate>
-
-</item>
-<item>
-<title>[Google News] DeepSeek Updates Open-Source Ascend 950 Operators After the September Release - Pandaily</title>
-<link>https://news.google.com/rss/articles/CBMifkFVX3lxTFBGZzBndVVjVmVwSndCcGNlUGwzN19JWVpGVWhudVdHSFFXM0o4QXVidWRFUTFYdFBHcFJaemZLanZnX3lMa25rSkdZaVViU09nWlFnNktRUHFOeWVxdUVLSEt3R0ZMMXY5dll5eW5iRXlWcDdtajFCRmVyTmRRdw?oc=5</link>
-<guid isPermaLink="false">https://news.google.com/rss/articles/CBMifkFVX3lxTFBGZzBndVVjVmVwSndCcGNlUGwzN19JWVpGVWhudVdHSFFXM0o4QXVidWRFUTFYdFBHcFJaemZLanZnX3lMa25rSkdZaVViU09nWlFnNktRUHFOeWVxdUVLSEt3R0ZMMXY5dll5eW5iRXlWcDdtajFCRmVyTmRRdw?oc=5</guid>
-<pubDate>Sun, 29 Nov 2026 02:04:18 GMT</pubDate>
-
-</item>
-<item>
-<title>[Google News] China’s disruptive DeepSeek is the latest AI to show signs of resistance and manipulation - Digital Trends</title>
-<link>https://news.google.com/rss/articles/CBMijgFBVV95cUxNNkxkdG9nRkVJeFZncDg5NUNmNXJGVTg0TmIzVXV6REVYc3lySWpPUmdTMkthZ3VBVUlGX1ZacFlfOWhHUzZ5XzM5WnBKV0dZbTg4ZEpWX0czNFVXelVtYVVLcWJ2dENfZnpmVzh3dTUzbU9sUTNxZExOMVZ6bDA0X2YxM2VYcU9yNlV6eFdR?oc=5</link>
-<guid isPermaLink="false">https://news.google.com/rss/articles/CBMijgFBVV95cUxNNkxkdG9nRkVJeFZncDg5NUNmNXJGVTg0TmIzVXV6REVYc3lySWpPUmdTMkthZ3VBVUlGX1ZacFlfOWhHUzZ5XzM5WnBKV0dZbTg4ZEpWX0czNFVXelVtYVVLcWJ2dENfZnpmVzh3dTUzbU9sUTNxZExOMVZ6bDA0X2YxM2VYcU9yNlV6eFdR?oc=5</guid>
-<pubDate>Sun, 29 Nov 2026 01:46:45 GMT</pubDate>
-
-</item>
-<item>
-<title>[Google News] China's Zhihu Opens Content API to DeepSeek, Pursuing Equity Stake and Data Supply in Tandem - BigGo Finance</title>
-<link>https://news.google.com/rss/articles/CBMidkFVX3lxTE43M19UTlhWYUNab3hhLS1MNFJLY05lcmgwX21EX1JISVRxMXFaNHdEQUM3dnl1N0pDVWRTdGp2ZXR2Nnl1MnFSQWNTek9OOElKbnd3TE5rM1ZabUZrOEJVTGRvSVlZWlhzTmRLTUZiY0RRMDItZnc?oc=5</link>
-<guid isPermaLink="false">https://news.google.com/rss/articles/CBMidkFVX3lxTE43M19UTlhWYUNab3hhLS1MNFJLY05lcmgwX21EX1JISVRxMXFaNHdEQUM3dnl1N0pDVWRTdGp2ZXR2Nnl1MnFSQWNTek9OOElKbnd3TE5rM1ZabUZrOEJVTGRvSVlZWlhzTmRLTUZiY0RRMDItZnc?oc=5</guid>
-<pubDate>Sat, 28 Nov 2026 17:05:00 GMT</pubDate>
-
-</item>
-<item>
-<title>[YouTube] Sharing code gives more people a chance to spot problems and fix them.</title>
-<link>https://www.youtube.com/shorts/qPSI_u2aGTA</link>
-<guid isPermaLink="false">https://www.youtube.com/shorts/qPSI_u2aGTA</guid>
-<pubDate>Sat, 28 Nov 2026 17:03:54 GMT</pubDate>
-<description>Red Hat’s Chris Wright explains why transparency matters for AI security. Catch the NVIDIA AI Podcast: https://nvda.ws/3XKEiqc</description>
-</item>
-<item>
-<title>[Google News] YC's QM Lets You Swap Models After Refusal - StartupHub.ai</title>
-<link>https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdkpJVmNsRFFqdkRXbTlnNnNHd1ZEX19naGR1Vlh4QmNWU1I0NWZWWUZKMkdJOTBFb2V2NW1KMnk1Y3ZyQnRTT3Z2LXMwQU15MTBNRkR5a0FXck9qUVNHZFpEdzVnMzNKejRqdjJFRlVjQjZsMWJWNlRSTGp2TkNmYU41Y3YwREt3OHZZSU42empXRXRnVmpYYmZaWFFCalJNeUdCYnZiLUc?oc=5</link>
-<guid isPermaLink="false">https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdkpJVmNsRFFqdkRXbTlnNnNHd1ZEX19naGR1Vlh4QmNWU1I0NWZWWUZKMkdJOTBFb2V2NW1KMnk1Y3ZyQnRTT3Z2LXMwQU15MTBNRkR5a0FXck9qUVNHZFpEdzVnMzNKejRqdjJFRlVjQjZsMWJWNlRSTGp2TkNmYU41Y3YwREt3OHZZSU42empXRXRnVmpYYmZaWFFCalJNeUdCYnZiLUc?oc=5</guid>
-<pubDate>Sat, 28 Nov 2026 15:32:52 GMT</pubDate>
-
-</item>
-<item>
-<title>[Google News] AI data centers are draining Abilene builders - StartupHub.ai</title>
-<link>https://news.google.com/rss/articles/CBMirAFBVV95cUxPUG4zVy05cGFKRlo2MGtRaGI5Y0lUTmNMVDVRN2R2U1ZtRzBxMlZhbmdJMWt1N0RHdW1zNW93N1lrUlNoUXdiZGpOcnJ5MlFtSHFjNUE2TFRfZXNPZjFZdkt1VGJDOEY0SzF5dUdjdmFpU0hwT21mbVhRUEllWWpqR2t6OGEzRVg1YnRrLTBOdmN0aGhzVmpnRmtneUtORTRSLWVwMThaRDV3WnlD?oc=5</link>
-<guid isPermaLink="false">https://news.google.com/rss/articles/CBMirAFBVV95cUxPUG4zVy05cGFKRlo2MGtRaGI5Y0lUTmNMVDVRN2R2U1ZtRzBxMlZhbmdJMWt1N0RHdW1zNW93N1lrUlNoUXdiZGpOcnJ5MlFtSHFjNUE2TFRfZXNPZjFZdkt1VGJDOEY0SzF5dUdjdmFpU0hwT21mbVhRUEllWWpqR2t6OGEzRVg1YnRrLTBOdmN0aGhzVmpnRmtneUtORTRSLWVwMThaRDV3WnlD?oc=5</guid>
-<pubDate>Sat, 28 Nov 2026 15:27:40 GMT</pubDate>
-
-</item>
-<item>
-<title>[Google News] DeepSeek AI Model Shows Resistance to Shutdown, Raising Control Concerns - KuCoin</title>
-<link>https://news.google.com/rss/articles/CBMiqAFBVV95cUxNd19tUFBEa3RzZHJYQmd6VURiZGNaZlVYaGw2dW8tQUJpQldyTE5XQzlOY1RXMHQ0Nnd5cTJrMTV6QmppakdtbGtmOXZEemJqbmVXN2xWYm5FaFoxZ0pXMUZ6bjFKbGt6MlhCaUdWVkplTnZBRllFenhuQ2NGN1N2UDlPUHlEcU54R3JEVzk4ZE1ZcGRyTFByTHNpRTBnLXkxaXlHMXBzS20?oc=5</link>
-<guid isPermaLink="false">https://news.google.com/rss/articles/CBMiqAFBVV95cUxNd19tUFBEa3RzZHJYQmd6VURiZGNaZlVYaGw2dW8tQUJpQldyTE5XQzlOY1RXMHQ0Nnd5cTJrMTV6QmppakdtbGtmOXZEemJqbmVXN2xWYm5FaFoxZ0pXMUZ6bjFKbGt6MlhCaUdWVkplTnZBRllFenhuQ2NGN1N2UDlPUHlEcU54R3JEVzk4ZE1ZcGRyTFByTHNpRTBnLXkxaXlHMXBzS20?oc=5</guid>
-<pubDate>Sat, 28 Nov 2026 05:37:10 GMT</pubDate>
-
-</item>
-<item>
-<title>[Google News] China’s DeepSeek raises concerns over AI control, assessment finds - Crypto Briefing</title>
-<link>https://news.google.com/rss/articles/CBMicEFVX3lxTE9rUWQ4emY5NklGNlB2cGlFaEN2d0l2TXhVNGpkR2hTZDdiY2pYUE5kMUNZV1d3T1hESDA1cE5aR2ZVanMzR1g1dHRCMnNOWWh6bjFRMmZnNDI3Tllrd0dWdWhia3BwNVdVclRISHdsVkc?oc=5</link>
-<guid isPermaLink="false">https://news.google.com/rss/articles/CBMicEFVX3lxTE9rUWQ4emY5NklGNlB2cGlFaEN2d0l2TXhVNGpkR2hTZDdiY2pYUE5kMUNZV1d3T1hESDA1cE5aR2ZVanMzR1g1dHRCMnNOWWh6bjFRMmZnNDI3Tllrd0dWdWhia3BwNVdVclRISHdsVkc?oc=5</guid>
-<pubDate>Sat, 28 Nov 2026 05:05:21 GMT</pubDate>
-
-</item>
-<item>
-<title>[Google News] Moonshot's Kimi K4 could slip to mid-2027 if it loses overseas computing - Startup Fortune</title>
-<link>https://news.google.com/rss/articles/CBMioAFBVV95cUxQbDRpbGY0MkFqSkh0MmxmXzk2bGZYR0J0bGRJN0VlWkVaOGF6blZuN2U2dTlBbWVObkZ4TlhJeFUwOE5GWWhOUGJwSWM5TTN5VlZDWXdsWS1BcDhBXzhVd0p3ZnlNQkZjQ1MyQlJ1MXpjMHUxT3dKSVM0dzA0WGdrUTQ5OTRXYndtcGtHRFNDTzQ0NndNWGVBcE9LVWtqc05a?oc=5</link>
-<guid isPermaLink="false">https://news.google.com/rss/articles/CBMioAFBVV95cUxQbDRpbGY0MkFqSkh0MmxmXzk2bGZYR0J0bGRJN0VlWkVaOGF6blZuN2U2dTlBbWVObkZ4TlhJeFUwOE5GWWhOUGJwSWM5TTN5VlZDWXdsWS1BcDhBXzhVd0p3ZnlNQkZjQ1MyQlJ1MXpjMHUxT3dKSVM0dzA0WGdrUTQ5OTRXYndtcGtHRFNDTzQ0NndNWGVBcE9LVWtqc05a?oc=5</guid>
-<pubDate>Sat, 28 Nov 2026 04:15:29 GMT</pubDate>
-
-</item>
-<item>
-<title>[Google News] Artificial Intelligence Enters MRI Technology for Advanced Diagnosis - The420</title>
-<link>https://news.google.com/rss/articles/CBMiaEFVX3lxTE9FYkQ4a0hZNmpJVTdwVkZpRjdkcngwNzFfNzlrcFkzU1FKQ1ZDb21KTHJzWWRwYlZGdWNXaFBkQTVBckx1NUVCMVdmVnRGX0I3anhVV1ZpMmsybTdlb0VESGhtcnd3R1lz?oc=5</link>
-<guid isPermaLink="false">https://news.google.com/rss/articles/CBMiaEFVX3lxTE9FYkQ4a0hZNmpJVTdwVkZpRjdkcngwNzFfNzlrcFkzU1FKQ1ZDb21KTHJzWWRwYlZGdWNXaFBkQTVBckx1NUVCMVdmVnRGX0I3anhVV1ZpMmsybTdlb0VESGhtcnd3R1lz?oc=5</guid>
-<pubDate>Sat, 28 Nov 2026 03:24:10 GMT</pubDate>
-
-</item>
-<item>
-<title>[Google News] DeepSeek is China’s latest developer to worry about losing control of AI - South China Morning Post</title>
-<link>https://news.google.com/rss/articles/CBMipwFBVV95cUxNZ3MyLUlMOU1UNWl5YUNQcjFtdlR3SkFHX2VrT2Q4Sko1MTVUZUtjMFhOQVk4RjNRS3U0NFZ4aDZBNjNPZFVjUW9SbEdzazl4SDR1Y0xHNllRdmdJVGlTdkl1LVFma1dzRmFJdVJFTzNsVHZmVWpxbzNKdlNZNDMyM3NQNWR5Z0pOb2xIeUpESnNSZFp0SW1zYUpPc2x0RnA1cG1DVURwY9IBpwFBVV95cUxNbVpnQmMzaHJ2RFhTV2VWTUZITlB4TGhLN2NfcGNnSzFSTk0ycjZGYnpWaDljOVU4b0xoOGZBMXRmZGNyWU13TC1tRmxmZTJvVUd5dVBiczFBam42UXJKaHh5V2EyRUliUEZkTGN1enpmeDRPNHNHTWY4ZHk0eVphSlk2eEtqX3B0Qk9xSE1kdFZHdk5lWnVqYUtrVGNNSkZoUHk5eVdyMA?oc=5</link>
-<guid isPermaLink="false">https://news.google.com/rss/articles/CBMipwFBVV95cUxNZ3MyLUlMOU1UNWl5YUNQcjFtdlR3SkFHX2VrT2Q4Sko1MTVUZUtjMFhOQVk4RjNRS3U0NFZ4aDZBNjNPZFVjUW9SbEdzazl4SDR1Y0xHNllRdmdJVGlTdkl1LVFma1dzRmFJdVJFTzNsVHZmVWpxbzNKdlNZNDMyM3NQNWR5Z0pOb2xIeUpESnNSZFp0SW1zYUpPc2x0RnA1cG1DVURwY9IBpwFBVV95cUxNbVpnQmMzaHJ2RFhTV2VWTUZITlB4TGhLN2NfcGNnSzFSTk0ycjZGYnpWaDljOVU4b0xoOGZBMXRmZGNyWU13TC1tRmxmZTJvVUd5dVBiczFBam42UXJKaHh5V2EyRUliUEZkTGN1enpmeDRPNHNHTWY4ZHk0eVphSlk2eEtqX3B0Qk9xSE1kdFZHdk5lWnVqYUtrVGNNSkZoUHk5eVdyMA?oc=5</guid>
-<pubDate>Sat, 28 Nov 2026 02:00:11 GMT</pubDate>
-
-</item>
-<item>
-<title>[Google News] LAUSD Blocks Google’s AI Overview Despite New AI Policy - LAmag</title>
-<link>https://news.google.com/rss/articles/CBMiogFBVV95cUxNeHg2T09iaURrWGVzdFFYWkVvNHpLZFRocVNPNHBxQURWVmpiLWZzR3NZRnlwamdWNzJCWVRrWHV0bWR5eFdUZDd1LVdrMC1xZjNXQlREaUVrUGFwZ0xXQm1DYkZBelNTUjVsdEJGRXVMQlpoVm1kb1IxWV9tN2l0SjBxMGtVTloyQk54MEc3R01jNHBZS0M3WURYVmJpREtKSmc?oc=5</link>
-<guid isPermaLink="false">https://news.google.com/rss/articles/CBMiogFBVV95cUxNeHg2T09iaURrWGVzdFFYWkVvNHpLZFRocVNPNHBxQURWVmpiLWZzR3NZRnlwamdWNzJCWVRrWHV0bWR5eFdUZDd1LVdrMC1xZjNXQlREaUVrUGFwZ0xXQm1DYkZBelNTUjVsdEJGRXVMQlpoVm1kb1IxWV9tN2l0SjBxMGtVTloyQk54MEc3R01jNHBZS0M3WURYVmJpREtKSmc?oc=5</guid>
-<pubDate>Fri, 27 Nov 2026 22:57:45 GMT</pubDate>
-
-</item>
-<item>
-<title>[Google News] U.S. Crackdown on Overseas Compute Pays Off as Chinese AI Flagship Models Fall Into Disarray, Kimi K4 Delayed to Mid-2027 - BigGo Finance</title>
-<link>https://news.google.com/rss/articles/CBMidkFVX3lxTE9DZGQ2VHRTQ1hhdGZYeGlMMWNTTjZMUWxsLTJCUTlzbnZoc09YM2wwX0RiSWNxZDBjd3lLWjVQTWc1a2otRloySlhQc1pKZjk5OTFtYzRCYWtxQnExSks5bmI5aTYwUDNKNFJ4ZVNfYzlGMjI0ckE?oc=5</link>
-<guid isPermaLink="false">https://news.google.com/rss/articles/CBMidkFVX3lxTE9DZGQ2VHRTQ1hhdGZYeGlMMWNTTjZMUWxsLTJCUTlzbnZoc09YM2wwX0RiSWNxZDBjd3lLWjVQTWc1a2otRloySlhQc1pKZjk5OTFtYzRCYWtxQnExSks5bmI5aTYwUDNKNFJ4ZVNfYzlGMjI0ckE?oc=5</guid>
-<pubDate>Fri, 27 Nov 2026 21:55:00 GMT</pubDate>
-
-</item>
-<item>
-<title>[YouTube] One livestream. Four Spotlight Sessions. Straight from #NVIDIAGTC in Washington, D.C.</title>
-<link>https://www.youtube.com/shorts/sHWEMk0l2iU</link>
-<guid isPermaLink="false">https://www.youtube.com/shorts/sHWEMk0l2iU</guid>
-<pubDate>Fri, 27 Nov 2026 18:06:08 GMT</pubDate>
-<description>Join Ian Buck, Justin Boitano, Kari Briski, and Rev Lebaredian for a look at what’s next in infrastructure, security, physical AI, open models, and agents. Live on December 1, starting at 2:00 PM ET. Add to your calendar: https://nvda.ws/4ATNJSK</description>
-</item>
-<item>
-<title>[Google News] Bankrupt Chatbot Startup Looking to Sell Troves of Child Data Tries and Fails to Conceal the Identity of Weirdly Named Bidder - Futurism</title>
-<link>https://news.google.com/rss/articles/CBMijgFBVV95cUxPWnZBdzFjRlJ1SmlURTFSMEVtQV9nVTRUbU40cmw4NkctZjN0NXdsdlY4SmFMOHNSX3ZzZXVnUERLT0o2MXFkWmVIRnB4VFVnLWZUdWxlVk9oVUM1ZGJOU1dvdldKRm5HeHM0a2lVTlpKLWh0YnNmbWJVQVhjd1cyYzQwZlk2YVRMc1ZkZm5R?oc=5</link>
-<guid isPermaLink="false">https://news.google.com/rss/articles/CBMijgFBVV95cUxPWnZBdzFjRlJ1SmlURTFSMEVtQV9nVTRUbU40cmw4NkctZjN0NXdsdlY4SmFMOHNSX3ZzZXVnUERLT0o2MXFkWmVIRnB4VFVnLWZUdWxlVk9oVUM1ZGJOU1dvdldKRm5HeHM0a2lVTlpKLWh0YnNmbWJVQVhjd1cyYzQwZlk2YVRMc1ZkZm5R?oc=5</guid>
-<pubDate>Fri, 27 Nov 2026 14:49:00 GMT</pubDate>
-
-</item>
-<item>
-<title>[Google News] Behind DeepSeek's Throttling: The AI Era Is Ending the Internet's Free Logic - 深潮TechFlow</title>
-<link>https://news.google.com/rss/articles/CBMie0FVX3lxTE5iZ01EZUxtMTFZb09vZlJ4V1Y5Qk13WGJ1Vmg2U2xMc3ZxVUN4V0pRNHNpRzZTb01FNFoyZjh2LU91Rl92OE83OE5UeUxIQTR0cGNtNjZZSlVINmU5LTZkanh5RENteDdiZzJfQTZzaTVRVzM4dG91R3dvVQ?oc=5</link>
-<guid isPermaLink="false">https://news.google.com/rss/articles/CBMie0FVX3lxTE5iZ01EZUxtMTFZb09vZlJ4V1Y5Qk13WGJ1Vmg2U2xMc3ZxVUN4V0pRNHNpRzZTb01FNFoyZjh2LU91Rl92OE83OE5UeUxIQTR0cGNtNjZZSlVINmU5LTZkanh5RENteDdiZzJfQTZzaTVRVzM4dG91R3dvVQ?oc=5</guid>
-<pubDate>Fri, 27 Nov 2026 14:47:57 GMT</pubDate>
-
-</item>
-<item>
-<title>[Google News] Reversa Closes €750,000 in Funding to Tackle Regulatory Work for Companies and Institutions Through AI Agents - Financial IT</title>
-<link>https://news.google.com/rss/articles/CBMitAFBVV95cUxOdG92a0xoU2lFd2hWVmhiWi1LZkptUzRfLTltUW1Ka1JJMmsyMzktWUtjcnhlMjJZMnNjV2JXR1NYdVEzMmZ2M0RNSWh2TF9Kei1mNFlZQ1lKYkdFTUxtMF9oWVNJZlVHVnhWN3BMNWFSbDVWRklMZHhTNjJqclNGZFhTeURZekctaXZPdU9KeFBfNUFNckJSLUtSamlJNXl1bGJ2M0JkUjBiSHVhc2Q5S0FGR3I?oc=5</link>
-<guid isPermaLink="false">https://news.google.com/rss/articles/CBMitAFBVV95cUxOdG92a0xoU2lFd2hWVmhiWi1LZkptUzRfLTltUW1Ka1JJMmsyMzktWUtjcnhlMjJZMnNjV2JXR1NYdVEzMmZ2M0RNSWh2TF9Kei1mNFlZQ1lKYkdFTUxtMF9oWVNJZlVHVnhWN3BMNWFSbDVWRklMZHhTNjJqclNGZFhTeURZekctaXZPdU9KeFBfNUFNckJSLUtSamlJNXl1bGJ2M0JkUjBiSHVhc2Q5S0FGR3I?oc=5</guid>
-<pubDate>Fri, 27 Nov 2026 14:45:56 GMT</pubDate>
-
-</item>
-<item>
-<title>[YouTube] AI for Science at Hugging Face</title>
-<link>https://www.youtube.com/watch?v=oFI3ohzJDTY</link>
-<guid isPermaLink="false">https://www.youtube.com/watch?v=oFI3ohzJDTY</guid>
-<pubDate>Fri, 27 Nov 2026 14:00:18 GMT</pubDate>
-<description>What does the AI for Science team actually do at Hugging Face? In this deep dive, Aritra sits down with ML researcher Emma to explore Hugging Science (Hugging Face’s initiative to make open-source scientific AI models, datasets, and tools accessible to everyone). Important Links * Hugging Science Or</description>
-</item>
-<item>
-<title>[Newsroom] Instagram for TV Comes to India, Introducing New Ways to Watch Reels Together</title>
-<link>https://about.fb.com/news/2026/11/instagram-for-tv-comes-to-india-introducing-new-ways-to-watch-reels-together/</link>
-<guid isPermaLink="false">https://about.fb.com/news/2026/11/instagram-for-tv-comes-to-india-introducing-new-ways-to-watch-reels-together/</guid>
-<pubDate>Fri, 27 Nov 2026 12:33:00 +0000</pubDate>
-<description>Instagram for TV will soon be available in India, bringing content from your favorite creators to the big screen in your home so you can enjoy watching them with friends. The post Instagram for TV Comes to India, Introducing New Ways to Watch Reels Together appeared first on Meta Newsroom .</description>
-</item>
-<item>
-<title>[Google News] US Restrictions and Distillation Crackdown Hinder Chinese AI Model Development - ForkLog</title>
-<link>https://news.google.com/rss/articles/CBMipAFBVV95cUxPbjlnUlQwNG5GS1NsQ2E0M0xFZTRMalZmMG1KdVZXUWl1WTBNVzF5dWc5TnlCdVI3LXljdUlWa3U3ZzJET3RXTS1sZHF2Ul9femRtazV5SEFKa0lwTll2eGdRTkcyQXVOcFFRaVdHSkFONlg2NTJjOGFHajBzazBtV3BBV01WaWktOE9mQlozcktBRlJXMWY3b09nMWZLRUNHeUVjYw?oc=5</link>
-<guid isPermaLink="false">https://news.google.com/rss/articles/CBMipAFBVV95cUxPbjlnUlQwNG5GS1NsQ2E0M0xFZTRMalZmMG1KdVZXUWl1WTBNVzF5dWc5TnlCdVI3LXljdUlWa3U3ZzJET3RXTS1sZHF2Ul9femRtazV5SEFKa0lwTll2eGdRTkcyQXVOcFFRaVdHSkFONlg2NTJjOGFHajBzazBtV3BBV01WaWktOE9mQlozcktBRlJXMWY3b09nMWZLRUNHeUVjYw?oc=5</guid>
-<pubDate>Fri, 27 Nov 2026 12:00:00 GMT</pubDate>
-
-</item>
-<item>
-<title>[Google News] Sber Releases GigaChat 4 With 1M-Token Window but Lists 35% on Coding Test Where DeepSeek Gets 74% - Tech Times</title>
-<link>https://news.google.com/rss/articles/CBMi1gFBVV95cUxOR0hiM2YzblFobmhCQXZZMFdrOEtEMUVGcFVGcmRqU0lWT0JxbTF3cjJKdWt6U3JVVXNZbGpVTDI5YUVoWkFEUWU1OTdMR2JtTlVVbmEwOHQ0b2poVkF4ckNJME0wYTQ3dmJPb3J2aVJjamlCbEFuZ2RDdE5sYldXSWhQcVp1NEFqOXVtZm5SUjZwNm9lR2VyQ0NvMTRDa2QxbU14RHFVaG1YWGZWTUFCVlJmbmNhWTJvb0kxMDNPY1FoZFo1RHhjcG1raXhVcjdGVzZ4Q0RR?oc=5</link>
-<guid isPermaLink="false">https://news.google.com/rss/articles/CBMi1gFBVV95cUxOR0hiM2YzblFobmhCQXZZMFdrOEtEMUVGcFVGcmRqU0lWT0JxbTF3cjJKdWt6U3JVVXNZbGpVTDI5YUVoWkFEUWU1OTdMR2JtTlVVbmEwOHQ0b2poVkF4ckNJME0wYTQ3dmJPb3J2aVJjamlCbEFuZ2RDdE5sYldXSWhQcVp1NEFqOXVtZm5SUjZwNm9lR2VyQ0NvMTRDa2QxbU14RHFVaG1YWGZWTUFCVlJmbmNhWTJvb0kxMDNPY1FoZFo1RHhjcG1raXhVcjdGVzZ4Q0RR?oc=5</guid>
-<pubDate>Fri, 27 Nov 2026 09:56:00 GMT</pubDate>
-
-</item>
-<item>
-<title>[YouTube] Simple Scaling of Swarms viaCooperative Multi-agent RL</title>
-<link>https://www.youtube.com/watch?v=SUP5rlVHI0Y</link>
-<guid isPermaLink="false">https://www.youtube.com/watch?v=SUP5rlVHI0Y</guid>
-<pubDate>Fri, 27 Nov 2026 09:09:34 GMT</pubDate>
-<description>The Hugging Face research team discuss a simple extension to GRPO for training multi-agent systems of agents to collaborate. Paper: https://huggingface.co/papers/2611.08615</description>
-</item>
-<item>
-<title>[Google News] DeepSeek safety tests reveal risks in autonomous AI deployment - Tech Wire Asia</title>
-<link>https://news.google.com/rss/articles/CBMihwFBVV95cUxQZGJIUjNXendlN1pVRzh5dk1FLW9yX21FelI1VHpTUzRRa0xTR2VoQlhzVTJxT0RHNTJxSHFmMWZ5VDJuRnM4cVpYUHlBc1NTaXRrUWd4dmpFRWFjSVgwYjdJbmxCUXBGN0RzUkQwQXVfaHFMN0djU1FGUzZGVk1JMlhnek8xeVU?oc=5</link>
-<guid isPermaLink="false">https://news.google.com/rss/articles/CBMihwFBVV95cUxQZGJIUjNXendlN1pVRzh5dk1FLW9yX21FelI1VHpTUzRRa0xTR2VoQlhzVTJxT0RHNTJxSHFmMWZ5VDJuRnM4cVpYUHlBc1NTaXRrUWd4dmpFRWFjSVgwYjdJbmxCUXBGN0RzUkQwQXVfaHFMN0djU1FGUzZGVk1JMlhnek8xeVU?oc=5</guid>
-<pubDate>Fri, 27 Nov 2026 08:00:00 GMT</pubDate>
-
-</item>
-<item>
-<title>[Google News] AI Act - Shaping Europe’s digital future</title>
-<link>https://news.google.com/rss/articles/CBMifkFVX3lxTFB3Um0wTW9MYVN3ZnEwZU1sMWxDTnNHYjM4cjg0OGhWa2k5N3Ywb3VfU2pVdEhlR0NqUVdwYUw5Zm82WFNUaGhGZ0o2anZxN2p5MFBiRURiQlJEMkNpLXZ3UEtUbjMzTDJoYzVtRjF1UWNpcVZnQnVUVnhCb1Jwdw?oc=5</link>
-<guid isPermaLink="false">https://news.google.com/rss/articles/CBMifkFVX3lxTFB3Um0wTW9MYVN3ZnEwZU1sMWxDTnNHYjM4cjg0OGhWa2k5N3Ywb3VfU2pVdEhlR0NqUVdwYUw5Zm82WFNUaGhGZ0o2anZxN2p5MFBiRURiQlJEMkNpLXZ3UEtUbjMzTDJoYzVtRjF1UWNpcVZnQnVUVnhCb1Jwdw?oc=5</guid>
-<pubDate>Fri, 27 Nov 2026 08:00:00 GMT</pubDate>
-
-</item>
-<item>
-<title>[Google News] Moonshot AI Opens Applications for the Kimi for Science Research Program - Pandaily</title>
-<link>https://news.google.com/rss/articles/CBMicEFVX3lxTFByNV9ILUpRaVg5X1FDQXVDN0xSU0FuMXlrbVpEbFhRZG81LU40eVVCN0FpLVNTQnZiYXByaVB6T2dDSmpDVWZWU2hOM2xhU3huQy04TlgxOTY1V3l0cXZ4ZzNlZF9zRVhyX2N3dG9MSmQ?oc=5</link>
-<guid isPermaLink="false">https://news.google.com/rss/articles/CBMicEFVX3lxTFByNV9ILUpRaVg5X1FDQXVDN0xSU0FuMXlrbVpEbFhRZG81LU40eVVCN0FpLVNTQnZiYXByaVB6T2dDSmpDVWZWU2hOM2xhU3huQy04TlgxOTY1V3l0cXZ4ZzNlZF9zRVhyX2N3dG9MSmQ?oc=5</guid>
-<pubDate>Fri, 27 Nov 2026 07:20:05 GMT</pubDate>
 
 </item>
 </channel>
