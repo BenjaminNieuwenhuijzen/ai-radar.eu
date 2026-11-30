@@ -175,17 +175,62 @@ function fmtCountdown(sec) {
 }
 const $ = id => document.getElementById(id);
 
-/* ---------- Taxonomy (unchanged from the previous dashboard) ---------- */
-/* Heuristic: flag posts that seem to be about a new or updated AI model.
-   Signals: a model name with a version number, a known model name, or a
-   model word combined with a release word. Not foolproof. */
-const VERSION_PAT = /\b(gpt|claude|gemini|gemma|llama|grok|mistral|codex|sonar|veo|imagen|sora|deepseek|qwen|kimi[ -]?k|opus|sonnet|haiku|fable|mythos)[ -]?v?\d+(\.\d+)?\b/i;
-const NAMED_MODEL = /\b(voxtral|magistral|sam[ -]?\d|glm-?\d|olmo\w*|diffusiongemma|gpt-image|seamless interaction|dinov?\d|granite[ -]?\d|molmo\w*|phi-?\d|qwen|paddleocr|speciesnet|weathernext|alphafold|alphago)\b/i;
-const MODEL_WORDS = /\b(model|llm|foundation model|frontier model|reasoning model|multimodal|vision model|weights|checkpoint)\b/i;
-const RELEASE_WORDS = /\b(introduc\w+|announc\w+|releas\w+|launch\w*|unveil\w*|now available|general availability|preview|upgrade\w*|updated?|new (model|family|version))\b/i;
+/* ---------- Taxonomy ---------- */
+/* Model releases: posts that announce a model, not every post that names one. Naming a
+   model was enough before, so "Model releases" filled up with customer stories ("Clay helps
+   sales teams win with Codex"), comparisons, leaks, delays and benchmark tests. Now the
+   TITLE needs a model (a versioned or known name, or a model word) and a release word, and
+   none of the signs of a story about a model rather than its release. A title that is only
+   a model name ("Claude Opus 5.5") counts too. A heuristic, not foolproof. */
+const VERSION_PAT = /\b(gpt|claude|gemini|gemma|llama|grok|mistral(?: (?:large|medium|small))?|codex|sonar|veo|imagen|sora|deepseek|qwen|kimi[ -]?k|opus|sonnet|haiku|fable|mythos|nemotron|muse spark)[ -]?v?\d+(\.\d+)?\b/i;
+const NAMED_MODEL = /\b(voxtral|magistral|sam[ -]?\d|glm-?\d|olmo\w*|diffusiongemma|gpt-image|seamless interaction|dinov?\d|granite[ -]?\d|molmo\w*|phi-?\d|qwen|paddleocr|speciesnet|weathernext|alphafold|alphago|command a\b|mai-\w+|embeddinggemma\w*|(?!mistral\b)\w+stral|north (?:small|mini|large)|cohere(?:'s)? (?:parse|transcribe|embed|rerank))\b/i;
+const MODEL_WORDS = /\b(models?(?! vault| garden| hub| catalog)|llms?|foundation model|frontier model|reasoning model|multimodal|vision model|checkpoints?)\b/i;
+const RELEASE_WORDS = /\b(introduc\w+|announc\w+|releas(e|es|ed|ing)|launch\w*|unveil\w*|debut\w*|now available|available (now|today|in|on|to|for)|generally available|general availability|in preview|rolling out|rolls out|open[- ]weights|open[- ]sourc\w+|is here|are here|meet|says? hello|our (next|new|latest|most)|new (model|family|version))\b/i;
+const NOT_RELEASE = /(\bvs\.?(?=\s)|\bversus\b|\bcompar\w+|\bleak\w*|\brumou?r\w*|\breported(ly)?\b|\bdelay\w*|\bslips?\b|release date|what we know|\bcould\b|\bmight\b|\bexpected\b|\bhelps?\b|\bsees\b|\bcustomers?\b|case study|\bbuilders?\b|making with|\bhow (to|we|i)\b|\btutorial|\bguide\b|\btest(s|ed|ing)?\b|\bbenchmark\w*|\breview\w*|\binvestigat\w+|\bwarns?\b|\bbann?(ed|s)?\b|\bposition\b|\bpolicy\b)/i;
+// A title without the trailing " - Outlet" that Google News adds.
+const bareTitle = t => { const i = t.lastIndexOf(" - "); return i > 0 && t.length - i <= 60 ? t.slice(0, i) : t; };
+// "Introducing Grok Voice Transcribe 2.0": a release word first, then a capitalised name with a
+// version number (not a year).
+const NAME_WITH_VERSION = /^(?:[Ii]ntroducing|[Aa]nnouncing|[Uu]nveiling|[Mm]eet)\b.*\b[A-Z][\w-]*(?: [A-Z][\w-]*)* v?\d{1,2}(?:\.\d+)?\b/;
 function isModelUpdate(it) {
-  const t = (it.title || "") + " " + (it.summary || "");
-  return VERSION_PAT.test(t) || NAMED_MODEL.test(t) || (MODEL_WORDS.test(t) && RELEASE_WORDS.test(t));
+  const t = bareTitle(String(it.title || "").trim());
+  if (NOT_RELEASE.test(t)) return false;
+  const head = t.split(":")[0], tail = t.slice(head.length);
+  const name = VERSION_PAT.exec(t) || NAMED_MODEL.exec(t);
+  if (name) {
+    if (RELEASE_WORDS.test(t)) return true;
+    // Only a model name, also before a colon: "Claude Opus 5.5", "Gemini 4 Argon: Built to
+    // solve your hardest problems" (at most one other word).
+    const rest = head.replace(name[0], " ").split(/[^a-z0-9]+/i).filter(w => w && !/^(introducing|the|new|model)$/i.test(w));
+    if (head.includes(name[0]) && rest.length <= 1) return true;
+  }
+  if (NAME_WITH_VERSION.test(t)) return true;
+  // Otherwise the model word must be in what is introduced: before a colon, or after it as
+  // "a/an/our … model" or in its first three words ("Muse Wonder: frontier models for agentic
+// tasks"). "Introducing harness adapters: adapt your favorite model" introduces
+  // adapters, not a model.
+  return RELEASE_WORDS.test(head) && (MODEL_WORDS.test(head) ||
+    MODEL_WORDS.test(/^:\s*(a|an|our)\b/i.test(tail) ? tail : tail.split(/\s+/).slice(0, 4).join(" ")));
+}
+
+/* Stories: several posts about the same news ("Jensen Huang visited DeepSeek", four
+   outlets) count as one story. Two titles are the same story when they share at least
+   three significant words, or all of the shorter one's ("Gemini 4 Neon" and "Gemini 4
+   Hydrogen" share two of three: two stories). Light stemming ("shutdowns" =
+   "shutdown"). Used to show at most one headline per story where posts are picked. */
+const STORY_STOP = new Set(("a an and are as at be by can for from has have how in into is it its new not of on or " +
+  "our over says than that the their this to up was what when who why will with you ai " +
+  "introducing introduces announcing announces meet launches launching available").split(" "));
+function storyWords(title) {
+  const words = bareTitle(String(title || "")).toLowerCase().normalize("NFKD")
+    .replace(/[’']s\b/g, "").match(/[a-z0-9][a-z0-9.+-]*[a-z0-9]|[a-z0-9]/g) || [];
+  // Short words go, except versions ("v4", "k3"): they say a lot about which story it is.
+  return new Set(words.filter(w => (w.length > 2 || /\d/.test(w)) && !STORY_STOP.has(w)).map(w => (w.length > 4 ? w.replace(/(es|s)$/, "") : w)));
+}
+function sameStory(a, b) {
+  let shared = 0;
+  for (const w of a) if (b.has(w)) shared++;
+  return shared >= 3 || (shared >= 2 && shared === Math.min(a.size, b.size));
 }
 
 /* Category classification per post, based on title and summary. A post can have
@@ -319,6 +364,7 @@ function normalize(data) {
     }
     out.push({
       id, co, title, link, t, dateOnly, desc: summary, image: safeImage(it.image), via, about,
+      thirdParty: String(it.source || "").trim() === "Google News",
       cats: categorizeAll(raw), model: isModelUpdate(raw),
       hay: (title + " " + summary + " " + co.display + " " + co.name).toLowerCase()
     });
@@ -443,7 +489,10 @@ function refreshRelTimes() {
 const car = { slides: [], index: 0, hover: false, focus: false, stopped: false, key: "" };
 
 // Slides come from the digest (AI-written text) when there is a recent one, else they
-// are picked automatically: recent model releases first, one per company, with image.
+// are picked automatically: recent model releases first, then research and product news,
+// one per company, with image. Only a company's own feeds, and only those three kinds of
+// update: a celebrity event, a conference teaser or an outlet's headline is not a top story,
+// so fewer than five slides is fine.
 function pickSlides() {
   const d = state.digest;
   if (d) {
@@ -456,7 +505,7 @@ function pickSlides() {
     if (slides.length) return { digest: true, date: Date.parse(d.date + "T12:00:00Z"), slides };
   }
   const now = Date.now(), picks = [], used = new Set();
-  const withImage = state.posts.filter(p => p.image && p.t <= now + HOUR);
+  const withImage = state.posts.filter(p => p.image && p.t <= now + HOUR && isTopStory(p));
   const take = (list, pred) => {
     for (const p of list) {
       if (picks.length >= MAX_SLIDES) return;
@@ -470,6 +519,17 @@ function pickSlides() {
     take(recent, () => true);
   }
   return { digest: false, date: now, slides: picks.map(p => ({ post: p, title: p.title, text: p.desc })) };
+}
+
+// A top story, from the company's own feed (not Google News, not Across AI): a model release,
+// a product post that announces something, or a research post. Videos only for a model
+// release: the channels are full of office hours, livestreams and teasers.
+const ANNOUNCES = /\b(introduc\w+|announc\w+|launch\w*|unveil\w*|now available|available (now|today|in|on|to|for)|rolling out|rolls out|comes to|coming to|is here|are here|meet|new)\b/i;
+function isTopStory(p) {
+  if (p.co.aggregate || p.thirdParty) return false;
+  if (p.model) return true;
+  if (/youtube|video/i.test(p.via)) return false;
+  return p.cats[0] === "onderzoek" || (p.cats[0] === "product" && ANNOUNCES.test(p.title));
 }
 
 function slideHtml(s, i, n) {
@@ -497,7 +557,7 @@ function renderCarousel() {
   el.carouselBadge.textContent = pick.digest ? "AI-generated" : "Auto-selected";
   el.carouselBadge.title = pick.digest
     ? "Written by an AI model from the linked posts. Check the original before relying on it."
-    : "Picked automatically from the latest posts: recent model releases first, one per company. Not AI-generated.";
+    : "Picked automatically from the companies' own posts: recent model releases first, then research and product news, one per company. Not AI-generated.";
   el.carouselCtrl.hidden = n < 2;
   el.progress.hidden = n < 2;
   if (key === car.key) return;             // same slides: keep position and progress
@@ -574,8 +634,23 @@ function latestTime(p) {
   const d = new Date(p.t);
   return p.dateOnly ? d.getUTCDate() + " " + MONTHS[d.getUTCMonth()].slice(0, 3) : hhmm(p.t);
 }
+// The newest posts, but one headline per story and at most LATEST_PER_COMPANY per company:
+// five outlets on the same DeepSeek news are one row, not the whole column.
+const LATEST_PER_COMPANY = 2;
+function pickLatest(posts) {
+  const picks = [], perCo = new Map();
+  for (const p of posts) {
+    if (picks.length >= LATEST_COUNT) break;
+    if ((perCo.get(p.co.id) || 0) >= LATEST_PER_COMPANY) continue;
+    const words = storyWords(p.title);
+    if (picks.some(q => sameStory(words, q.words))) continue;
+    picks.push({ p, words });
+    perCo.set(p.co.id, (perCo.get(p.co.id) || 0) + 1);
+  }
+  return picks.map(x => x.p);
+}
 function renderLatest() {
-  el.latestList.innerHTML = state.posts.slice(0, LATEST_COUNT).map(p =>
+  el.latestList.innerHTML = pickLatest(state.posts).map(p =>
     `<a class="latest-row post${freshClass(p)}${coClass(p.co)}"${coStyle(p.co)} href="${esc(p.link)}" target="_blank" rel="noopener">
   <span class="latest-text"><span class="latest-meta">${postLogo(p, 18)}<span class="co-name">${esc(p.co.display)}</span><time datetime="${new Date(p.t).toISOString()}" title="${esc(fullDate(p))}">${latestTime(p)}</time></span><span class="latest-title">${esc(p.title)}</span></span>
   ${mediaHtml(p, "media-latest")}
@@ -700,11 +775,15 @@ function loadMore() {
 
 /* ---------- Feed: dispatcher ---------- */
 // animate = the staggered entrance, only for chip, view and Saved changes.
+const filtering = () => !!(state.query.trim() || state.cat !== "all" || state.savedOnly || (state.view === "timeline" && state.company));
 function render(animate) {
   if (!state.loaded) return;
   const list = filtered(), company = state.view === "company";
   const only = !company && COMPANY_BY_ID.get(state.company);
   el.feed.removeAttribute("aria-busy");
+  // The highlights sit between the filter bar and the results: while a search or filter is on
+  // they step aside, so the results start right under the bar.
+  el.hero.hidden = filtering();
   // Status message for screen readers when a filter or search leaves nothing to show.
   if (!list.length && el.empty.hidden) announce("Nothing matches these filters.");
   el.empty.hidden = list.length > 0;
@@ -838,8 +917,11 @@ function syncSaveButtons(id) {
   });
 }
 
+// To the results: the highlights now sit between the filter bar and the feed, so aim at the
+// feed itself, minus the bar where it sticks to the top.
 function scrollToFeed() {
-  const top = el.feedWrap.getBoundingClientRect().top + window.scrollY;
+  const bar = getComputedStyle(el.filterbar).position === "sticky" ? el.filterbar.offsetHeight : 0;
+  const top = (el.hero.hidden ? el.feedWrap : el.feed).getBoundingClientRect().top + window.scrollY - (el.hero.hidden ? 0 : bar);
   window.scrollTo({ top, behavior: state.motion ? "smooth" : "auto" });
 }
 

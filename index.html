@@ -75,6 +75,10 @@
       <span class="radar" aria-hidden="true"><span class="radar-hand"></span><span class="radar-dot"></span></span>
       <h1 class="brand-name">AI Radar</h1>
     </div>
+    <nav class="section-switch" aria-label="Sections">
+      <a href="/" aria-current="page">Dashboard</a>
+      <a href="/models/">Model History</a>
+    </nav>
     <p class="status">
       <span class="status-live" id="liveState"><span class="live-dot" aria-hidden="true"></span><span id="liveLabel">Live</span></span>
       <span id="updatedAt">Updated --:-- UTC</span>
@@ -82,7 +86,6 @@
       <span class="status-sources" id="sources"></span>
     </p>
     <nav class="header-actions" aria-label="Site">
-      <a class="hide-mobile" href="/models/">Model History</a>
       <a class="hide-mobile" href="/about">About</a>
       <a class="hide-mobile" href="/feed.xml">RSS</a>
       <button type="button" class="hbtn hit" id="motionBtn" aria-label="Motion" aria-pressed="true">Motion on</button>
@@ -107,39 +110,6 @@
       <button type="button" class="btn btn-primary hit" id="loadRetry">Retry</button>
     </div>
   </div>
-
-  <section class="hero" id="hero" aria-label="Highlights">
-    <div class="container hero-inner">
-      <section class="carousel" id="carousel" aria-roledescription="carousel" aria-labelledby="carouselTitle">
-        <div class="carousel-head">
-          <h2 class="section-label carousel-label"><span id="carouselTitle">Today in AI</span><span class="cl-date" id="carouselDate"></span><span class="visually-hidden"> · </span><span class="badge" id="carouselBadge" hidden></span></h2>
-          <div class="carousel-ctrl" id="carouselCtrl" hidden>
-            <button type="button" class="icon-btn car-toggle hit" id="carToggle" aria-label="Pause automatic slide changes"></button>
-            <span class="carousel-count" id="slideCount">1 / 1</span>
-            <button type="button" class="icon-btn hit" data-car="prev" aria-label="Previous slide" title="Previous">←</button>
-            <button type="button" class="icon-btn hit" data-car="next" aria-label="Next slide" title="Next">→</button>
-          </div>
-        </div>
-        <div class="slides" id="slides" aria-live="off">
-          <div class="slide is-active sk-slide" aria-hidden="true">
-            <div class="slide-text"><span class="sk sk-kicker"></span><span class="sk sk-h"></span><span class="sk sk-h sk-short"></span><span class="sk sk-p"></span><span class="sk sk-p"></span><span class="sk sk-p sk-short"></span></div>
-            <span class="media media-slide sk"></span>
-          </div>
-        </div>
-        <div class="progress" id="progress"></div>
-      </section>
-      <section class="latest" aria-labelledby="latestTitle">
-        <h2 class="section-label latest-label" id="latestTitle">Latest</h2>
-        <div class="latest-list" id="latestList">
-          <div class="latest-row sk-row" aria-hidden="true"><span class="latest-text"><span class="sk sk-meta"></span><span class="sk sk-t"></span><span class="sk sk-t sk-short"></span></span><span class="media media-latest sk"></span></div>
-          <div class="latest-row sk-row" aria-hidden="true"><span class="latest-text"><span class="sk sk-meta"></span><span class="sk sk-t"></span><span class="sk sk-t sk-short"></span></span><span class="media media-latest sk"></span></div>
-          <div class="latest-row sk-row" aria-hidden="true"><span class="latest-text"><span class="sk sk-meta"></span><span class="sk sk-t"></span><span class="sk sk-t sk-short"></span></span><span class="media media-latest sk"></span></div>
-          <div class="latest-row sk-row" aria-hidden="true"><span class="latest-text"><span class="sk sk-meta"></span><span class="sk sk-t"></span><span class="sk sk-t sk-short"></span></span><span class="media media-latest sk"></span></div>
-          <div class="latest-row sk-row" aria-hidden="true"><span class="latest-text"><span class="sk sk-meta"></span><span class="sk sk-t"></span><span class="sk sk-t sk-short"></span></span><span class="media media-latest sk"></span></div>
-        </div>
-      </section>
-    </div>
-  </section>
 
   <div class="feed-wrap" id="feedWrap">
     <div class="filterbar" id="filterbar">
@@ -169,8 +139,43 @@
       </div>
     </div>
 
+    <!-- Search and filters come first, right under the header: the highlights below them
+         hide while a filter is on, so the results start right under the bar. -->
     <!-- Zero-height sticky dock: the pill floats over the feed without moving it. -->
     <div class="pill-dock"><button type="button" class="new-pill" id="newPill" hidden>↑ <span id="newCount">0 new posts</span></button></div>
+
+    <section class="hero" id="hero" aria-label="Highlights">
+      <div class="container hero-inner">
+        <section class="carousel" id="carousel" aria-roledescription="carousel" aria-labelledby="carouselTitle">
+          <div class="carousel-head">
+            <h2 class="section-label carousel-label"><span id="carouselTitle">Today in AI</span><span class="cl-date" id="carouselDate"></span><span class="visually-hidden"> · </span><span class="badge" id="carouselBadge" hidden></span></h2>
+            <div class="carousel-ctrl" id="carouselCtrl" hidden>
+              <button type="button" class="icon-btn car-toggle hit" id="carToggle" aria-label="Pause automatic slide changes"></button>
+              <span class="carousel-count" id="slideCount">1 / 1</span>
+              <button type="button" class="icon-btn hit" data-car="prev" aria-label="Previous slide" title="Previous">←</button>
+              <button type="button" class="icon-btn hit" data-car="next" aria-label="Next slide" title="Next">→</button>
+            </div>
+          </div>
+          <div class="slides" id="slides" aria-live="off">
+            <div class="slide is-active sk-slide" aria-hidden="true">
+              <div class="slide-text"><span class="sk sk-kicker"></span><span class="sk sk-h"></span><span class="sk sk-h sk-short"></span><span class="sk sk-p"></span><span class="sk sk-p"></span><span class="sk sk-p sk-short"></span></div>
+              <span class="media media-slide sk"></span>
+            </div>
+          </div>
+          <div class="progress" id="progress"></div>
+        </section>
+        <section class="latest" aria-labelledby="latestTitle">
+          <h2 class="section-label latest-label" id="latestTitle">Latest</h2>
+          <div class="latest-list" id="latestList">
+            <div class="latest-row sk-row" aria-hidden="true"><span class="latest-text"><span class="sk sk-meta"></span><span class="sk sk-t"></span><span class="sk sk-t sk-short"></span></span><span class="media media-latest sk"></span></div>
+            <div class="latest-row sk-row" aria-hidden="true"><span class="latest-text"><span class="sk sk-meta"></span><span class="sk sk-t"></span><span class="sk sk-t sk-short"></span></span><span class="media media-latest sk"></span></div>
+            <div class="latest-row sk-row" aria-hidden="true"><span class="latest-text"><span class="sk sk-meta"></span><span class="sk sk-t"></span><span class="sk sk-t sk-short"></span></span><span class="media media-latest sk"></span></div>
+            <div class="latest-row sk-row" aria-hidden="true"><span class="latest-text"><span class="sk sk-meta"></span><span class="sk sk-t"></span><span class="sk sk-t sk-short"></span></span><span class="media media-latest sk"></span></div>
+            <div class="latest-row sk-row" aria-hidden="true"><span class="latest-text"><span class="sk sk-meta"></span><span class="sk sk-t"></span><span class="sk sk-t sk-short"></span></span><span class="media media-latest sk"></span></div>
+          </div>
+        </section>
+      </div>
+    </section>
 
     <div class="container feed" id="feed" aria-busy="true">
       <h2 class="visually-hidden" id="feedTitle" tabindex="-1">Posts by company</h2>

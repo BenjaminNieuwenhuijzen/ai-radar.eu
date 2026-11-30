@@ -54,9 +54,11 @@
       <span class="radar" aria-hidden="true"><span class="radar-hand"></span><span class="radar-dot"></span></span>
       AI Radar
     </a>
+    <nav class="section-switch" aria-label="Sections">
+      <a href="/">Dashboard</a>
+      <a href="/models/">Model History</a>
+    </nav>
     <nav class="site-nav" aria-label="Main">
-      <a class="nav-link" href="/">Dashboard</a>
-      <a class="nav-link" href="/models/">Model History</a>
       <a class="nav-link" href="/about" aria-current="page">About</a>
       <a class="nav-link" href="/feed.xml">RSS</a>
       <button class="motion-btn" type="button" data-motion-toggle><span class="motion-is-on">Motion on</span><span class="motion-is-off">Motion off</span></button>
@@ -79,9 +81,11 @@
     </div>
 
     <h2>What the dashboard shows</h2>
-    <p>At the top, the <em>Today in AI</em> carousel shows a handful of top stories, picked
-    automatically from the latest posts and labelled <em>Auto-selected</em>.
-    Next to it, the <em>Latest</em> column lists the five newest posts. A live status line shows
+    <p>Search and the category filters come first, right under the header; while one of them is on,
+    the results start right under them. Without a filter, the <em>Today in AI</em> carousel shows a
+    handful of top stories, picked automatically from the companies' own posts and labelled
+    <em>Auto-selected</em>. Next to it, the <em>Latest</em> column lists the newest posts, one
+    headline per story and at most two per company. A live status line shows
     when the data was last updated, counts down to the next scheduled refresh and gives the
     number of sources.</p>
     <p>Each company has its own card, from OpenAI and Anthropic to Mistral, DeepSeek and Moonshot AI (Kimi). The
@@ -116,11 +120,13 @@
     be wrong:</p>
     <ul>
       <li><strong>Categories</strong> (Model releases, Products, Research and so on) are assigned from
-      a post's title and summary. A mislabelled post is an estimate gone wrong, not an editorial
-      judgement.</li>
+      a post's title and summary. <em>Model releases</em> needs a model and a release in the title,
+      so customer stories, comparisons, leaks and tests that only mention a model are left out.
+      A mislabelled post is an estimate gone wrong, not an editorial judgement.</li>
       <li><strong>Card order</strong> follows recent news activity.</li>
       <li><strong>The "Today in AI" stories</strong> at the top are picked by a simple rule:
-      recent model releases first, at most one per company. No AI model writes or rewrites them;
+      recent model releases first, then research and product announcements, at most one per
+      company, and only from the companies' own feeds. No AI model writes or rewrites them;
       each slide shows the post's own title and summary.</li>
       <li><strong>Source status</strong> in Model History ("Active", "Archived copy",
       "Unavailable") comes partly from a daily automatic check of each source address, run on

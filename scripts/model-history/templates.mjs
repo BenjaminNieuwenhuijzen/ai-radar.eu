@@ -194,9 +194,11 @@ const header = current => `<header class="site-header">
       <span class="radar" aria-hidden="true"><span class="radar-hand"></span><span class="radar-dot"></span></span>
       AI Radar
     </a>
+    <nav class="section-switch" aria-label="Sections">
+      <a href="/">Dashboard</a>
+      <a href="/models/" aria-current="${current}">Model History</a>
+    </nav>
     <nav class="site-nav" aria-label="Main">
-      <a class="nav-link" href="/">Dashboard</a>
-      <a class="nav-link" href="/models/" aria-current="${current}">Model History</a>
       <a class="nav-link" href="/about">About</a>
       <a class="nav-link" href="/feed.xml">RSS</a>
       <button class="motion-btn" type="button" data-motion-toggle><span class="motion-is-on">Motion on</span><span class="motion-is-off">Motion off</span></button>
