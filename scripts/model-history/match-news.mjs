@@ -317,7 +317,16 @@ export function emitReport(report, summary = report) {
    ("GPT-6.1 Terra" next to "GPT-6.1 Sol", "Gemini 3.8 Live" next to "Gemini 3.8 Flash"), and
    no fixed suffix list keeps up with that. So the next word is tried as well: any word after a
    name that is known only as the start of a longer one, a capitalised word after a name that
-   is known as such. Linking words and sizes are not tried. */
+   is known as such. Linking words and sizes are not tried.
+   Headlines are mostly in Title Case, so "a capitalised word" is every word: "Kimi K3 Broke Out",
+   "DeepSeek V3 Picked Copycat" and "Kimi K3.1 Pro Ranks Third" are not new models. That produced
+   about sixty false issues in November 2026, so a name is only reported when all of this holds:
+   - the extra word is not a function word and does not look like a verb or plural (NOT_A_SUFFIX,
+     looksInflected: "beats", "picked", "pricing"), and
+   - there is evidence it is a real name: it appears in a title from a company's own feed, or in
+     at least two titles (MIN_TITLES). One headline from Google News or an "Across AI" outlet is
+     not enough: leaks, rumours and comparisons ("Kimi K3.5 Leak", "Claude Fable 5.5 vs ...")
+     otherwise open an issue that the routine can only leave open and re-check every 3 hours. */
 const V = "\\d+(?:\\.\\d+)?";
 export const NEW_NAME_RE = new RegExp("(?<![a-z0-9])(?:" + [
   `gpt-${V}o?(?:[ -](?:mini|nano|pro|turbo|instant|sol|luna|terra|astra))?`, `o\\d(?:-(?:mini|pro|preview))?`, `gpt-oss`,
@@ -339,12 +348,25 @@ export function knownNames(ds) {
   return out;
 }
 const NOT_A_SUFFIX = new Set(("a an and are as at available be by can comes for from gets has in is it its " +
-  "launches model models new now of on or the to vs versus was with").split(" "));
+  "launches model models new now of on or the to vs versus was with " +
+  "about after again against all also amid any around because been before between both broke but cut did do does " +
+  "during each even every few first had have how if into just last less like many more most much must no not " +
+  "off only open other our out over per push rather said say see since so some still such than that their then " +
+  "there these they this those through under until up upon us use used via we were what when where which while " +
+  "who why will would you your ai across launch ready tech usage token tokens startup platform support " +
+  "benchmark architecture update updates release").split(" "));
+// A word that looks like a verb form or a plural ("beats", "picked", "pricing", "ranks"): a tier or
+// variant name is a noun and rarely ends like that. -us/-os/-is/-ss keep names such as "Helios".
+export const looksInflected = w => /(?:ed|ing|ly)$/.test(w) || (/s$/.test(w) && !/(?:us|os|is|ss)$/.test(w));
+// A name without a record needs this many titles when none of them is from a company's own feed.
+export const MIN_TITLES = 2;
+// Aggregator feeds: anyone's headline about a company, not the company itself.
+const thirdParty = it => /^google news$/i.test(str(it && it.source)) || /^across ai$/i.test(str(it && it.company));
 // The word after a matched name, or null. The cased title must line up with the normalized one
 // (it does unless NFKC or lowercasing changed a length); otherwise case counts as unknown.
 function nextWord(t, cased, end) {
   const w = /^ ([a-z][a-z0-9+]*(?:-[a-z0-9+]+)*)(?![a-z0-9])/.exec(t.slice(end));
-  if (!w || NOT_A_SUFFIX.has(w[1])) return null;
+  if (!w || NOT_A_SUFFIX.has(w[1]) || looksInflected(w[1])) return null;
   const c = cased.length === t.length ? cased[end + 1] : "";
   return { word: w[1], capitalised: c !== "" && c !== c.toLowerCase() };
 }
@@ -364,13 +386,15 @@ export function newModelNames(items, ds) {
         if (!w || (exact.has(n) && !w.capitalised) || isKnown(`${n} ${w.word}`)) continue;
         n = `${n} ${w.word}`;
       }
-      const e = found.get(n) || { name: n, count: 0, title: v.title, link: v.link, publishedAt: v.publishedAt };
+      const e = found.get(n) || { name: n, count: 0, own: 0, title: v.title, link: v.link, publishedAt: v.publishedAt };
       e.count++;
+      if (!thirdParty(it)) e.own++;
       if (v.publishedAt > e.publishedAt) Object.assign(e, { title: v.title, link: v.link, publishedAt: v.publishedAt });
       found.set(n, e);
     }
   }
-  return [...found.values()].sort((a, b) => b.count - a.count || cmp(a.name, b.name));
+  return [...found.values()].filter(e => e.own > 0 || e.count >= MIN_TITLES)
+    .map(({ own, ...e }) => e).sort((a, b) => b.count - a.count || cmp(a.name, b.name));
 }
 export const newNameLine = x => `- "${md(x.name)}" · ${plural(x.count, "title")} · latest: [${md(x.title)}](${mdUrl(x.link)}) · ${String(x.publishedAt).slice(0, 10)}`;
 

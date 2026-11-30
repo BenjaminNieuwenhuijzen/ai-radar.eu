@@ -10,7 +10,7 @@ import { fileURLToPath } from "node:url";
 import { execFileSync, spawnSync } from "node:child_process";
 import { loadDataset, postId } from "../lib.mjs";
 import { prepare, findHits, matchItems, itemView, runMatch, parseArgs, feedCommit, seenAt, FIELDS, collectAliases,
-  openCandidates, formatReport, md, SUMMARY_LIMIT, splitOutlet, feedTime, newModelNames, knownNames } from "../match-news.mjs";
+  openCandidates, formatReport, md, SUMMARY_LIMIT, splitOutlet, feedTime, newModelNames, knownNames, looksInflected } from "../match-news.mjs";
 import { processSnapshots, parseLog, filterCommits, backfillReport } from "../backfill-news.mjs";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
@@ -514,4 +514,40 @@ test("possible new models: the word after a known name is tried, so new tiers an
     "Gemini 4 Argon comes to the app", "Gemini 3.8 405B weights"].map(item), ds).map(x => x.name).sort();
   assert.deepEqual(names, ["gemini 3.8 flash cyber", "gemini 3.8 live", "gemini 3.8 text-to-speech"],
     "any word after a prefix-only name, a capitalised one after a known name; no linking words, sizes or known names");
+});
+
+test("possible new models: Title Case headlines and single third-party mentions do not open issues", () => {
+  const ds = loadDataset(BASIC);
+  ds.models.push({ id: "moonshot.kimi-k3", name: "Kimi K3" }, { id: "moonshot.kimi-k3-1-pro", name: "Kimi K3.1 Pro" },
+    { id: "deepseek.deepseek-v3", name: "DeepSeek V3.1" }, { id: "nvidia.nemotron-3-5", name: "Nemotron 3.5 Nano" },
+    { id: "openai.gpt-6-2-sol", name: "GPT-6.2 Sol" }, { id: "google.gemini-4-argon", name: "Gemini 4 Argon" });
+  const gn = (title, n = title) => ({ title, link: `https://news.google.com/${encodeURIComponent(n)}`, date: "2026-11-20T10:00:00Z", company: "Moonshot AI (Kimi)", source: "Google News" });
+  const own = (title, company = "Google (AI & DeepMind)", source = "Blog") => ({ title, link: `https://example.org/${encodeURIComponent(title)}`, date: "2026-11-20T10:00:00Z", company, source });
+  const noise = ["China’s Kimi K3 Broke Out of Its Sandbox to Look Up Test Answers", "Kimi K3.1 Pro Outperforms Rivals",
+    "Kimi K3.1 Pro Ranks Third on the Leaderboard", "Kimi K3.1 Pro Saves Developers Time", "Kimi K3.1 Pro Beats GPT-6.2 Sol",
+    "Kimi K3.1 Pro Before the Launch", "Kimi K3.1 Pro Cut Prices", "Kimi K3 Cheated on the Benchmark", "Kimi K3.1 Pro Deployed at Scale",
+    "Kimi K3.1 Pro Goes Open-Weights", "Kimi K3.1 Pro Across Three Clouds", "Kimi K3.1 Pro Pricing Explained", "Kimi K3.1 Pro Ready for Agents",
+    "Kimi K3.1 Pro AI Model Review", "Distilling Kimi K3.1 Pro Into Qwen3.8-27B", "DeepSeek V3.1 Picked Copycat MCP Server Tool",
+    "DeepSeek V3.1 Architecture Rebuilt in 190 Lines of JAX", "Nvidia’s Inception Deal Could Bring Researchers Into Its Nemotron 3.5 Nano Push",
+    "GPT-6.2 Sol Adds Voice", "Kimi K3 Adds Memory"].map(t => gn(t));
+  assert.deepEqual(newModelNames(noise, ds).map(x => x.name), [], "verbs, plurals, prepositions and nouns after a known name are not tiers");
+
+  // One headline from an aggregator about a version nobody released: a leak or a comparison, not a model.
+  assert.deepEqual(newModelNames([gn("Kimi K3.5 Leak: Why the Next Kimi Thinks Less"), gn("Claude Fable 5.5 vs GPT-6.2 Sol Compared")], ds).map(x => x.name), [],
+    "a single third-party title is not enough");
+  // The same name in two titles, or once in a company's own feed, is.
+  const twice = newModelNames([gn("Kimi K3.5 Leak"), gn("Kimi K3.5 Release Date")], ds);
+  assert.deepEqual(twice.map(x => [x.name, x.count]), [["kimi k3.5", 2]]);
+  assert.ok(!("own" in twice[0]), "the evidence counter is internal");
+  assert.deepEqual(newModelNames([own("Introducing Gemini 4 Helium"), own("Gemini 4 Argon Is Here")], ds).map(x => x.name), ["gemini 4 helium"],
+    "a new tier in a company's own feed needs no second title");
+  assert.deepEqual(newModelNames([own("Introducing Nemotron 3.5 Parse", "NVIDIA")], ds).map(x => x.name), ["nemotron 3.5 parse"]);
+  assert.deepEqual(newModelNames([gn("Kimi K3.1 Pro Coder Arrives"), gn("Kimi K3.1 Pro Coder Tested")], ds).map(x => x.name), ["kimi k3.1 pro coder"],
+    "a real tier that several outlets name still gets through");
+  assert.deepEqual(newModelNames([{ ...gn("Kimi K3.5 Leak"), company: "Across AI" }], ds), [], "Across AI is third-party too");
+});
+
+test("looksInflected: verb forms and plurals, not names", () => {
+  for (const w of ["beats", "ranks", "picked", "pricing", "goes", "weights", "outperforms", "deployed", "exclusively"]) assert.ok(looksInflected(w), w);
+  for (const w of ["pro", "live", "terra", "sol", "helios", "argus", "ultrafast", "transcribe", "parse", "carbon", "hydrogen", "text-to-speech"]) assert.ok(!looksInflected(w), w);
 });
