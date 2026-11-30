@@ -557,6 +557,21 @@
       "firstSeenIn": "1167eee"
     },
     {
+      "modelId": "anthropic.claude-opus-4-8",
+      "variantId": null,
+      "postId": "28f0w08m41w",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeEVfbHA5VHpsVWpzX0d5TjBUMmV1LXJEUnNhNXEycUdMUzNhcnFHbWhDeHhIVXFxalY3MHhTQW1pdnRwZXhRWThMcXhjTWt0VDNjYTJKWmpKMUp6aW11NjlhTmdiMGVwaEMwdUpPb3gxQW1FZlFNMFJ5TVMwX1o2WlJiSEs2eHkyaEY1Tg?oc=5",
+      "title": "An ‘Opus 4.8’ Route Answered Like DeepSeek on 3 of 8 Tests",
+      "publishedAt": "2026-11-30T08:50:55Z",
+      "dateOnly": false,
+      "company": "DeepSeek",
+      "source": "FourWeekMBA",
+      "method": "auto",
+      "alias": "opus 4.8",
+      "firstSeenAt": "2026-11-30T23:25:58Z",
+      "firstSeenIn": "eb56223"
+    },
+    {
       "modelId": "anthropic.claude-opus-5",
       "variantId": null,
       "postId": "14gqd9hn03f",
@@ -2250,6 +2265,21 @@
       "alias": "deepseek v4 flash vision exp",
       "firstSeenAt": "2026-10-16T13:16:16Z",
       "firstSeenIn": "0220400"
+    },
+    {
+      "modelId": "deepseek.deepseek-v4-pro-0813",
+      "variantId": null,
+      "postId": "f7sxjid08m",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1XTW5yZ3NKWE51cWp1LWVoX2k3eUk4dXhvSUFJXzZMeU9hZWxPR2JOaV9GVzJlbm0yQ0xhd0NZR1d4TWhPblJEME1UbVZUWUxnOEdmSXFOdjIxTkE1dUpKRVVLWU40WUtVSGVrQnY2aFlaOHdwZ1VQczN6NUgxZw?oc=5",
+      "title": "DeepSeek V4 Pro 0813 safety tests: what 40% means",
+      "publishedAt": "2026-11-30T12:37:57Z",
+      "dateOnly": false,
+      "company": "DeepSeek",
+      "source": "NeoTeo",
+      "method": "auto",
+      "alias": "deepseek v4 pro 0813",
+      "firstSeenAt": "2026-11-30T23:25:58Z",
+      "firstSeenIn": "eb56223"
     },
     {
       "modelId": "google.gemini-3-5-flash",
