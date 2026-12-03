@@ -2267,6 +2267,36 @@
       "firstSeenIn": "7d68e8b"
     },
     {
+      "modelId": "deepseek.deepseek-v4-1-flash",
+      "variantId": null,
+      "postId": "1fdxbdg04e",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1Kbk1tYm9VbGRINnBJbmpBa0pJVHBkbG5tOFBsbHkzNEsxNzh0a29lbUxYY1AyYWlxcE1aQ25PWGlUT1R1MndzcVVwT2dTUHdraHZKU2RxR2Qta1NReG1hTUgycVhDemFVbnVrZG50VENIaThnZkE?oc=5",
+      "title": "DeepSeek V4.1 Flash could hit an estimated 80% gross margin on Huawei Ascend 950DT chips",
+      "publishedAt": "2026-12-02T15:52:19Z",
+      "dateOnly": false,
+      "company": "DeepSeek",
+      "source": "Crypto Briefing",
+      "method": "auto",
+      "alias": "deepseek v4.1 flash",
+      "firstSeenAt": "2026-12-03T16:35:17Z",
+      "firstSeenIn": "9947828"
+    },
+    {
+      "modelId": "deepseek.deepseek-v4-1-flash",
+      "variantId": null,
+      "postId": "1rjnkfpg4sn",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONktwMmJ2TzcySjJOQ0daaE9DS0NsdzVGYU5IOXRydGZzNkVmZ2o5ZkxwREM2ckZKZWNHZHV5YVpVU3pyekFGanpWd3VwRDdjdFROOHc4Uy1WT05EVUVvV050RHpSNHY1eVlxNVN2RVZlOTJ5ZmxmWWpiRldwaHNhWUNRLUdHR0hxN184MVd0OXNIbW5RaXc?oc=5",
+      "title": "Fireworks AI Takes DeepSeek V4.1 Flash 1017 Ultra-Fast Out of Preview",
+      "publishedAt": "2026-12-02T19:31:06Z",
+      "dateOnly": false,
+      "company": "DeepSeek",
+      "source": "Unite.AI",
+      "method": "auto",
+      "alias": "deepseek v4.1 flash",
+      "firstSeenAt": "2026-12-03T16:35:17Z",
+      "firstSeenIn": "9947828"
+    },
+    {
       "modelId": "deepseek.deepseek-v4-flash-vision-exp",
       "variantId": null,
       "postId": "2878bgrt01m",
@@ -3135,6 +3165,21 @@
       "alias": "gemini 4 carbon",
       "firstSeenAt": "2026-11-25T14:23:33Z",
       "firstSeenIn": "2b38415"
+    },
+    {
+      "modelId": "google.gemini-4-carbon",
+      "variantId": null,
+      "postId": "1z1a102j490",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects/",
+      "title": "See what 14 builders are making with Gemini 4 models",
+      "publishedAt": "2026-12-02T17:00:00Z",
+      "dateOnly": false,
+      "company": "Google (AI & DeepMind)",
+      "source": "Gemini",
+      "method": "auto",
+      "alias": "gemini 4 carbon",
+      "firstSeenAt": "2026-12-03T16:35:17Z",
+      "firstSeenIn": "9947828"
     },
     {
       "modelId": "google.gemini-4-hydrogen",
@@ -6557,6 +6602,21 @@
       "firstSeenIn": "c6c69ce"
     },
     {
+      "modelId": "openai.gpt-6-2-sol",
+      "variantId": null,
+      "postId": "22cha1s1z2t",
+      "link": "https://openai.com/business/customer-stories/momentic",
+      "title": "Momentic builds software tests that adapt as products change",
+      "publishedAt": "2026-12-02T00:00:00Z",
+      "dateOnly": true,
+      "company": "OpenAI",
+      "source": "News",
+      "method": "auto",
+      "alias": "gpt-6.2 sol",
+      "firstSeenAt": "2026-12-03T16:35:17Z",
+      "firstSeenIn": "9947828"
+    },
+    {
       "modelId": "openai.gpt-6-astra",
       "variantId": null,
       "postId": "1oom5hlb4su",
@@ -7397,6 +7457,21 @@
       "firstSeenIn": "4170671"
     },
     {
+      "modelId": "openai.gpt-6-astra",
+      "variantId": null,
+      "postId": "1d47dn1rkl3",
+      "link": "https://www.youtube.com/watch?v=gNIYsfPpNNA",
+      "title": "How Clay helps sales teams win with Codex and ChatGPT",
+      "publishedAt": "2026-12-02T18:10:30Z",
+      "dateOnly": false,
+      "company": "OpenAI",
+      "source": "YouTube",
+      "method": "auto",
+      "alias": "gpt-6 astra",
+      "firstSeenAt": "2026-12-03T16:35:17Z",
+      "firstSeenIn": "9947828"
+    },
+    {
       "modelId": "openai.gpt-6-cyber",
       "variantId": null,
       "postId": "2c2498s2yid",
@@ -7547,6 +7622,36 @@
       "firstSeenIn": "4170671"
     },
     {
+      "modelId": "openai.gpt-6-luna",
+      "variantId": null,
+      "postId": "22cha1s1z2t",
+      "link": "https://openai.com/business/customer-stories/momentic",
+      "title": "Momentic builds software tests that adapt as products change",
+      "publishedAt": "2026-12-02T00:00:00Z",
+      "dateOnly": true,
+      "company": "OpenAI",
+      "source": "News",
+      "method": "auto",
+      "alias": "gpt-6 luna",
+      "firstSeenAt": "2026-12-03T16:35:17Z",
+      "firstSeenIn": "9947828"
+    },
+    {
+      "modelId": "openai.gpt-6-luna",
+      "variantId": null,
+      "postId": "1d47dn1rkl3",
+      "link": "https://www.youtube.com/watch?v=gNIYsfPpNNA",
+      "title": "How Clay helps sales teams win with Codex and ChatGPT",
+      "publishedAt": "2026-12-02T18:10:30Z",
+      "dateOnly": false,
+      "company": "OpenAI",
+      "source": "YouTube",
+      "method": "auto",
+      "alias": "gpt-6 luna",
+      "firstSeenAt": "2026-12-03T16:35:17Z",
+      "firstSeenIn": "9947828"
+    },
+    {
       "modelId": "openai.gpt-6-sol",
       "variantId": null,
       "postId": "143qyrqfucf",
@@ -7590,6 +7695,21 @@
       "alias": "gpt-6 sol",
       "firstSeenAt": "2026-11-25T14:23:33Z",
       "firstSeenIn": "2b38415"
+    },
+    {
+      "modelId": "openai.gpt-6-sol",
+      "variantId": null,
+      "postId": "1d47dn1rkl3",
+      "link": "https://www.youtube.com/watch?v=gNIYsfPpNNA",
+      "title": "How Clay helps sales teams win with Codex and ChatGPT",
+      "publishedAt": "2026-12-02T18:10:30Z",
+      "dateOnly": false,
+      "company": "OpenAI",
+      "source": "YouTube",
+      "method": "auto",
+      "alias": "gpt-6 sol",
+      "firstSeenAt": "2026-12-03T16:35:17Z",
+      "firstSeenIn": "9947828"
     },
     {
       "modelId": "openai.gpt-oss-1",
