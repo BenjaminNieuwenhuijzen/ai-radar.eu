@@ -4262,6 +4262,21 @@
       "firstSeenIn": "dd3f753"
     },
     {
+      "modelId": "moonshot.kimi-k3",
+      "variantId": null,
+      "postId": "25qaxcvuzys",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5rUWVxVFZ1UjZuRFdfck9OOE5udjk0Y1ZQWHM1Rk83LTZEMkR6UFZadjhQb1ZCV2M0Y1FJV2pTcTh6emEwUXNrUEhNTVFDZnF0eEFNVHpOdHdXWEZmS2c?oc=5",
+      "title": "GLM-5.4 vs Kimi K3: Latency, Price and Open Weights",
+      "publishedAt": "2026-12-04T22:51:02Z",
+      "dateOnly": false,
+      "company": "Moonshot AI (Kimi)",
+      "source": "OrcaRouter",
+      "method": "auto",
+      "alias": "kimi k3",
+      "firstSeenAt": "2026-12-05T02:27:19Z",
+      "firstSeenIn": "43aeae9"
+    },
+    {
       "modelId": "moonshot.kimi-k3-1-pro",
       "variantId": null,
       "postId": "1xcjm3bhqws",
@@ -6090,6 +6105,36 @@
       "alias": "kimi k3.1 pro",
       "firstSeenAt": "2026-12-04T09:41:45Z",
       "firstSeenIn": "8e6f061"
+    },
+    {
+      "modelId": "moonshot.kimi-k3-1-pro",
+      "variantId": null,
+      "postId": "1uxyxvmudp3",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUjBTem5yZGtFSDhsYU80RGV5aFFhNGFJdTAxWVBIbmc5UmRJNS1KSzNzS181S0NnRXhhTk5WTV9uNFVjN2F3QTk3eWdldWtqQWpHZ3dtWDllSGFid25YWmlvb2xxeGRmQ0s5WVhMYUxSblFkbllMT1ZXazQ3ckZOR1M2TQ?oc=5",
+      "title": "MiniMax M4 matches Kimi K3.1 Pro on the Artificial Analysis Intelligence Index at under half the cost",
+      "publishedAt": "2026-12-04T20:36:09Z",
+      "dateOnly": false,
+      "company": "Moonshot AI (Kimi)",
+      "source": "Crypto Briefing",
+      "method": "auto",
+      "alias": "kimi k3.1 pro",
+      "firstSeenAt": "2026-12-05T02:27:19Z",
+      "firstSeenIn": "43aeae9"
+    },
+    {
+      "modelId": "moonshot.kimi-k3-1-pro",
+      "variantId": null,
+      "postId": "1otmm2aez7l",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1rMWwxb2hVWUhaNTlsWVU2SUpLQktMSkhtU1hIa0szMUEyZklQZ283ZGwxSjNmLU9heVpZUUd5eW1iRjdlNExVd2FvVThDUDBvWi1INzk2YXk3dXFXS0dUeU1nTFFvUDJvQzQw?oc=5",
+      "title": "SubQ Savant vs Kimi K3.1 Pro: 4M vs 1M and No Weights",
+      "publishedAt": "2026-12-05T01:15:08Z",
+      "dateOnly": false,
+      "company": "Moonshot AI (Kimi)",
+      "source": "OrcaRouter",
+      "method": "auto",
+      "alias": "kimi k3.1 pro",
+      "firstSeenAt": "2026-12-05T02:27:19Z",
+      "firstSeenIn": "43aeae9"
     },
     {
       "modelId": "nvidia.nemotron-3-5-lightning",
