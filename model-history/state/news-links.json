@@ -2687,6 +2687,21 @@
       "firstSeenIn": "ea79ec3"
     },
     {
+      "modelId": "google.gemini-3-pro",
+      "variantId": null,
+      "postId": "s65sh0u4bw",
+      "link": "https://cloud.google.com/blog/products/ai-machine-learning/gemini-4-hydrogen-and-gemini-4-neon-on-google-cloud/",
+      "title": "How enterprises are scaling agentic work with Gemini 4 Hydrogen and Neon on Google Cloud",
+      "publishedAt": "2026-12-07T23:00:00Z",
+      "dateOnly": false,
+      "company": "Google (AI & DeepMind)",
+      "source": "Cloud AI",
+      "method": "auto",
+      "alias": "gemini 3 pro",
+      "firstSeenAt": "2026-12-08T05:02:12Z",
+      "firstSeenIn": "a77568e"
+    },
+    {
       "modelId": "google.gemini-4-argon",
       "variantId": null,
       "postId": "m47p6xb083",
@@ -3302,6 +3317,21 @@
       "firstSeenIn": "4170671"
     },
     {
+      "modelId": "google.gemini-4-hydrogen",
+      "variantId": null,
+      "postId": "s65sh0u4bw",
+      "link": "https://cloud.google.com/blog/products/ai-machine-learning/gemini-4-hydrogen-and-gemini-4-neon-on-google-cloud/",
+      "title": "How enterprises are scaling agentic work with Gemini 4 Hydrogen and Neon on Google Cloud",
+      "publishedAt": "2026-12-07T23:00:00Z",
+      "dateOnly": false,
+      "company": "Google (AI & DeepMind)",
+      "source": "Cloud AI",
+      "method": "auto",
+      "alias": "gemini 4 hydrogen",
+      "firstSeenAt": "2026-12-08T05:02:12Z",
+      "firstSeenIn": "a77568e"
+    },
+    {
       "modelId": "google.gemini-4-live",
       "variantId": null,
       "postId": "24e0b8w7qei",
@@ -3420,6 +3450,21 @@
       "alias": "gemini 4 neon",
       "firstSeenAt": "2026-11-24T17:46:30Z",
       "firstSeenIn": "246e1e2"
+    },
+    {
+      "modelId": "google.gemini-4-neon",
+      "variantId": null,
+      "postId": "s65sh0u4bw",
+      "link": "https://cloud.google.com/blog/products/ai-machine-learning/gemini-4-hydrogen-and-gemini-4-neon-on-google-cloud/",
+      "title": "How enterprises are scaling agentic work with Gemini 4 Hydrogen and Neon on Google Cloud",
+      "publishedAt": "2026-12-07T23:00:00Z",
+      "dateOnly": false,
+      "company": "Google (AI & DeepMind)",
+      "source": "Cloud AI",
+      "method": "auto",
+      "alias": "gemini 4 neon",
+      "firstSeenAt": "2026-12-08T05:02:12Z",
+      "firstSeenIn": "a77568e"
     },
     {
       "modelId": "google.gemma-4",
@@ -6195,6 +6240,66 @@
       "alias": "kimi k3.1 pro",
       "firstSeenAt": "2026-12-05T21:54:55Z",
       "firstSeenIn": "b40ab62"
+    },
+    {
+      "modelId": "moonshot.kimi-k3-1-pro",
+      "variantId": null,
+      "postId": "218ppgvenxj",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRkhsekU0ZUVISHdqUFRYSl92NHdMUEZpSEMwY2Vuck5sdWFISUZKTGlDODVsbmdCdjRoN1hWU1JhNUFKZ3FUM3JWV2R2bWJ6M3ZqdDlKSGlRTWpiMzI0bFZEc2tYWmNyVHdCclU5ZmNYMEE0cnZxUHZPcEVGY0hheUgyYXRzWTNKbUdjOFNpbjRtZ1RHZUN0eFhGNVFUSkJ6Rld2enZzRjNWR3NzQk9SZ3JJeGtaN012?oc=5",
+      "title": "Goodfire's Free Kimi K3.1 Pro Safety Monitors: 138 Universal Jailbreaks Cut to 0, Claimed vs Verified",
+      "publishedAt": "2026-12-07T00:00:00Z",
+      "dateOnly": true,
+      "company": "Moonshot AI (Kimi)",
+      "source": "explainx.ai",
+      "method": "auto",
+      "alias": "kimi k3.1 pro",
+      "firstSeenAt": "2026-12-08T05:02:12Z",
+      "firstSeenIn": "a77568e"
+    },
+    {
+      "modelId": "moonshot.kimi-k3-1-pro",
+      "variantId": null,
+      "postId": "k9a0m8jpbk",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZnFtcy04YVhJNGtBMEFCdXdiQWtoUWhMUWFGNW8zZmxPMm5Fb2hkQ0FVYXNybVEwOXA3RW1RT1BvTlZNUklZZGFZTFQ0UGwzS1BDNkxkelpnZGRsVFJFRXJ0OXc2YlBxN3NJbmZLMVllX3hBQzM1S1NZcUdOMG1zQlZjaTc5aG9nOEFKRjRhbHN5Zk8yM3JveXVTS3U5emZBc3c?oc=5",
+      "title": "Kimi K3.1 Pro on Together AI: $2 / $10 Pricing, LoRA on B200 and What a Job Costs",
+      "publishedAt": "2026-12-07T00:00:00Z",
+      "dateOnly": true,
+      "company": "Moonshot AI (Kimi)",
+      "source": "explainx.ai",
+      "method": "auto",
+      "alias": "kimi k3.1 pro",
+      "firstSeenAt": "2026-12-08T05:02:12Z",
+      "firstSeenIn": "a77568e"
+    },
+    {
+      "modelId": "moonshot.kimi-k3-1-pro",
+      "variantId": null,
+      "postId": "vr6itkhr92",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOaEpPb282SkhkejVoekVIcGJzSzlnamR2TDhfZ0F0a1BOTFJvZGxVY3dFQkx0ZUN3V2o3R1M2dDgtQXJPckdnZE5qNUFOM0RvMTIyOUV5TWxJMmdxOG5ORjZfZnNydE1JYl9uVmVMQWJhZjhYX2plN2x0c2l3cVdPT0V4RWV0UUhMN0s1V3U0UTRUQmJaWnBCLU5mMVNfQ29OMHJWcQ?oc=5",
+      "title": "Inkling 2 Small, Kimi K3.1 Pro lead in safety, alignment metrics respectively",
+      "publishedAt": "2026-12-07T18:58:04Z",
+      "dateOnly": false,
+      "company": "Moonshot AI (Kimi)",
+      "source": "Crypto Briefing",
+      "method": "auto",
+      "alias": "kimi k3.1 pro",
+      "firstSeenAt": "2026-12-08T05:02:12Z",
+      "firstSeenIn": "a77568e"
+    },
+    {
+      "modelId": "moonshot.kimi-k3-1-pro",
+      "variantId": null,
+      "postId": "22i069wyxk",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRHZJcjcyd0FEalRoM2ZHQTdfNkxkNERJY010d3EtbzdZcktqcm5YSy1zX05SRG9SalpKMGNjM2lWdFNaWEJyM2EtQmZ5T3JkeDV5SktQLUpvVDd0SWFUazgwU2dET3UxQjdjMkJVTW9pVGE4SktwVlRUTG1rSEpMUnZLSkU2SF9iUlFkbTNpZUdoZw?oc=5",
+      "title": "Baseten Adds Goodfire Safety Monitors to Kimi K3.1 Pro",
+      "publishedAt": "2026-12-07T23:59:52Z",
+      "dateOnly": false,
+      "company": "Moonshot AI (Kimi)",
+      "source": "The Defiant",
+      "method": "auto",
+      "alias": "kimi k3.1 pro",
+      "firstSeenAt": "2026-12-08T05:02:12Z",
+      "firstSeenIn": "a77568e"
     },
     {
       "modelId": "nvidia.nemotron-3-5-lightning",
