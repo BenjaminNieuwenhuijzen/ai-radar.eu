@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T14:54:04Z",
+  "generated": "2026-12-09T17:20:58Z",
   "schemaVersion": 1,
   "sources": {
     "src.anthropic.100k-context-windows-announcement": {
@@ -291,14 +291,14 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-03T03:06:09Z",
-      "lastDefinitiveAt": "2026-12-03T03:06:09Z",
+      "lastCheckedAt": "2026-12-09T17:20:58Z",
+      "lastDefinitiveAt": "2026-12-09T17:20:58Z",
       "lastFingerprint": {
-        "bytes": 164054,
+        "bytes": 164982,
         "title": "Introducing Claude 3.5 Sonnet \\ Anthropic",
         "truncated": false
       },
-      "lastOkAt": "2026-12-03T03:06:09Z",
+      "lastOkAt": "2026-12-09T17:20:58Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-02T10:02:38Z",
@@ -322,7 +322,7 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-03T03:06:09Z",
+      "lastCheckedAt": "2026-12-09T17:20:58Z",
       "lastDefinitiveAt": "2026-11-14T10:55:27Z",
       "lastFingerprint": {
         "bytes": 262144,
@@ -353,14 +353,14 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-03T03:06:09Z",
-      "lastDefinitiveAt": "2026-12-03T03:06:09Z",
+      "lastCheckedAt": "2026-12-09T17:20:58Z",
+      "lastDefinitiveAt": "2026-12-09T17:20:58Z",
       "lastFingerprint": {
-        "bytes": 193513,
+        "bytes": 194309,
         "title": "Claude 3.7 Sonnet and Claude Code \\ Anthropic",
         "truncated": false
       },
-      "lastOkAt": "2026-12-03T03:06:09Z",
+      "lastOkAt": "2026-12-09T17:20:58Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-02T10:02:38Z",
@@ -376,7 +376,7 @@
       "firstFailureAt": null,
       "firstFingerprint": null,
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-03T03:06:09Z",
+      "lastCheckedAt": "2026-12-09T17:20:58Z",
       "lastDefinitiveAt": null,
       "lastFingerprint": {
         "bytes": 262144,
@@ -407,14 +407,14 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-03T03:06:09Z",
-      "lastDefinitiveAt": "2026-12-03T03:06:09Z",
+      "lastCheckedAt": "2026-12-09T17:20:58Z",
+      "lastDefinitiveAt": "2026-12-09T17:20:58Z",
       "lastFingerprint": {
-        "bytes": 197546,
+        "bytes": 198453,
         "title": "Introducing the next generation of Claude \\ Anthropic",
         "truncated": false
       },
-      "lastOkAt": "2026-12-03T03:06:09Z",
+      "lastOkAt": "2026-12-09T17:20:58Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-02T10:02:38Z",
@@ -438,14 +438,14 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-03T03:06:09Z",
-      "lastDefinitiveAt": "2026-12-03T03:06:09Z",
+      "lastCheckedAt": "2026-12-09T17:20:58Z",
+      "lastDefinitiveAt": "2026-12-09T17:20:58Z",
       "lastFingerprint": {
-        "bytes": 140958,
+        "bytes": 141865,
         "title": "Claude 3 Haiku: our fastest model yet \\ Anthropic",
         "truncated": false
       },
-      "lastOkAt": "2026-12-03T03:06:09Z",
+      "lastOkAt": "2026-12-09T17:20:58Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-02T10:02:38Z",
@@ -461,7 +461,7 @@
       "firstFailureAt": null,
       "firstFingerprint": null,
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-03T03:06:09Z",
+      "lastCheckedAt": "2026-12-09T17:20:58Z",
       "lastDefinitiveAt": null,
       "lastFingerprint": {
         "bytes": 262144,
@@ -492,14 +492,14 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-03T03:06:09Z",
-      "lastDefinitiveAt": "2026-12-03T03:06:09Z",
+      "lastCheckedAt": "2026-12-09T17:20:58Z",
+      "lastDefinitiveAt": "2026-12-09T17:20:58Z",
       "lastFingerprint": {
-        "bytes": 183501,
+        "bytes": 184257,
         "title": "Introducing Claude 4 \\ Anthropic",
         "truncated": false
       },
-      "lastOkAt": "2026-12-03T03:06:09Z",
+      "lastOkAt": "2026-12-09T17:20:58Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-02T10:02:38Z",
@@ -515,7 +515,7 @@
       "firstFailureAt": null,
       "firstFingerprint": null,
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-03T03:06:09Z",
+      "lastCheckedAt": "2026-12-09T17:20:58Z",
       "lastDefinitiveAt": null,
       "lastFingerprint": {
         "bytes": 262144,
@@ -546,14 +546,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-03T03:06:09Z",
-      "lastDefinitiveAt": "2026-12-03T03:06:09Z",
+      "lastCheckedAt": "2026-12-09T17:20:58Z",
+      "lastDefinitiveAt": "2026-12-09T17:20:58Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "Claude Fable 5.1 - Claude Platform Docs",
         "truncated": true
       },
-      "lastOkAt": "2026-12-03T03:06:09Z",
+      "lastOkAt": "2026-12-09T17:20:58Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-02T10:02:38Z",
@@ -577,14 +577,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-03T03:06:09Z",
-      "lastDefinitiveAt": "2026-12-03T03:06:09Z",
+      "lastCheckedAt": "2026-12-09T17:20:58Z",
+      "lastDefinitiveAt": "2026-12-09T17:20:58Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "Introducing Claude Fable 5.1 and Claude Mythos 5.1 \\ Anthropic",
         "truncated": true
       },
-      "lastOkAt": "2026-12-03T03:06:09Z",
+      "lastOkAt": "2026-12-09T17:20:58Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-02T10:02:38Z",
@@ -670,14 +670,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-03T03:06:09Z",
-      "lastDefinitiveAt": "2026-12-03T03:06:09Z",
+      "lastCheckedAt": "2026-12-09T17:20:58Z",
+      "lastDefinitiveAt": "2026-12-09T17:20:58Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "Claude Fable 5 - Claude Platform Docs",
         "truncated": true
       },
-      "lastOkAt": "2026-12-03T03:06:09Z",
+      "lastOkAt": "2026-12-09T17:20:58Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-02T10:02:38Z",
@@ -701,7 +701,7 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-03T03:06:09Z",
+      "lastCheckedAt": "2026-12-09T17:20:58Z",
       "lastDefinitiveAt": "2026-10-08T10:55:33Z",
       "lastFingerprint": {
         "bytes": 262144,
@@ -732,14 +732,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-03T03:06:09Z",
-      "lastDefinitiveAt": "2026-12-03T03:06:09Z",
+      "lastCheckedAt": "2026-12-09T17:20:58Z",
+      "lastDefinitiveAt": "2026-12-09T17:20:58Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "Claude Fable 5 and Claude Mythos 5 \\ Anthropic",
         "truncated": true
       },
-      "lastOkAt": "2026-12-03T03:06:09Z",
+      "lastOkAt": "2026-12-09T17:20:58Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-02T10:02:38Z",
@@ -763,14 +763,14 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-03T03:06:09Z",
-      "lastDefinitiveAt": "2026-12-03T03:06:09Z",
+      "lastCheckedAt": "2026-12-09T17:20:58Z",
+      "lastDefinitiveAt": "2026-12-09T17:20:58Z",
       "lastFingerprint": {
-        "bytes": 176280,
+        "bytes": 177187,
         "title": "Introducing Claude Haiku 4.5 \\ Anthropic",
         "truncated": false
       },
-      "lastOkAt": "2026-12-03T03:06:09Z",
+      "lastOkAt": "2026-12-09T17:20:58Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-02T10:02:38Z",
@@ -794,14 +794,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-03T03:06:09Z",
-      "lastDefinitiveAt": "2026-12-03T03:06:09Z",
+      "lastCheckedAt": "2026-12-09T17:20:58Z",
+      "lastDefinitiveAt": "2026-12-09T17:20:58Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "Claude Haiku 4.5 - Claude Platform Docs",
         "truncated": true
       },
-      "lastOkAt": "2026-12-03T03:06:09Z",
+      "lastOkAt": "2026-12-09T17:20:58Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-02T10:02:38Z",
@@ -817,7 +817,7 @@
       "firstFailureAt": null,
       "firstFingerprint": null,
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-03T03:06:09Z",
+      "lastCheckedAt": "2026-12-09T17:20:58Z",
       "lastDefinitiveAt": null,
       "lastFingerprint": {
         "bytes": 262144,
@@ -848,14 +848,14 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-03T03:06:09Z",
-      "lastDefinitiveAt": "2026-12-03T03:06:09Z",
+      "lastCheckedAt": "2026-12-09T17:20:58Z",
+      "lastDefinitiveAt": "2026-12-09T17:20:58Z",
       "lastFingerprint": {
-        "bytes": 139338,
+        "bytes": 140245,
         "title": "Releasing Claude Instant 1.2 \\ Anthropic",
         "truncated": false
       },
-      "lastOkAt": "2026-12-03T03:06:09Z",
+      "lastOkAt": "2026-12-09T17:20:58Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-02T10:02:38Z",
@@ -879,14 +879,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-03T03:06:09Z",
-      "lastDefinitiveAt": "2026-12-03T03:06:09Z",
+      "lastCheckedAt": "2026-12-09T17:20:58Z",
+      "lastDefinitiveAt": "2026-12-09T17:20:58Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "Claude Mythos 5.1 - Claude Platform Docs",
         "truncated": true
       },
-      "lastOkAt": "2026-12-03T03:06:09Z",
+      "lastOkAt": "2026-12-09T17:20:58Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-02T10:02:38Z",
@@ -941,14 +941,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-03T03:06:09Z",
-      "lastDefinitiveAt": "2026-12-03T03:06:09Z",
+      "lastCheckedAt": "2026-12-09T17:20:58Z",
+      "lastDefinitiveAt": "2026-12-09T17:20:58Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "Claude Mythos 5 - Claude Platform Docs",
         "truncated": true
       },
-      "lastOkAt": "2026-12-03T03:06:09Z",
+      "lastOkAt": "2026-12-09T17:20:58Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-02T10:02:38Z",
@@ -972,14 +972,14 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-03T03:06:09Z",
-      "lastDefinitiveAt": "2026-12-03T03:06:09Z",
+      "lastCheckedAt": "2026-12-09T17:20:58Z",
+      "lastDefinitiveAt": "2026-12-09T17:20:58Z",
       "lastFingerprint": {
-        "bytes": 150602,
+        "bytes": 151775,
         "title": "Claude Opus 4.1 \\ Anthropic",
         "truncated": false
       },
-      "lastOkAt": "2026-12-03T03:06:09Z",
+      "lastOkAt": "2026-12-09T17:20:58Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-02T10:02:38Z",
@@ -995,7 +995,7 @@
       "firstFailureAt": null,
       "firstFingerprint": null,
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-03T03:06:09Z",
+      "lastCheckedAt": "2026-12-09T17:20:58Z",
       "lastDefinitiveAt": null,
       "lastFingerprint": {
         "bytes": 262144,
@@ -1026,14 +1026,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-03T03:06:09Z",
-      "lastDefinitiveAt": "2026-12-03T03:06:09Z",
+      "lastCheckedAt": "2026-12-09T17:20:58Z",
+      "lastDefinitiveAt": "2026-12-09T17:20:58Z",
       "lastFingerprint": {
-        "bytes": 246788,
+        "bytes": 247695,
         "title": "Introducing Claude Opus 4.5 \\ Anthropic",
         "truncated": false
       },
-      "lastOkAt": "2026-12-03T03:06:09Z",
+      "lastOkAt": "2026-12-09T17:20:58Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-02T10:02:38Z",
@@ -1057,14 +1057,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-03T03:06:09Z",
-      "lastDefinitiveAt": "2026-12-03T03:06:09Z",
+      "lastCheckedAt": "2026-12-09T17:20:58Z",
+      "lastDefinitiveAt": "2026-12-09T17:20:58Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "Claude Opus 4.5 - Claude Platform Docs",
         "truncated": true
       },
-      "lastOkAt": "2026-12-03T03:06:09Z",
+      "lastOkAt": "2026-12-09T17:20:58Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-02T10:02:38Z",
@@ -1080,7 +1080,7 @@
       "firstFailureAt": null,
       "firstFingerprint": null,
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-03T03:06:09Z",
+      "lastCheckedAt": "2026-12-09T17:20:58Z",
       "lastDefinitiveAt": null,
       "lastFingerprint": {
         "bytes": 262144,
@@ -1111,14 +1111,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-03T03:06:09Z",
-      "lastDefinitiveAt": "2026-12-03T03:06:09Z",
+      "lastCheckedAt": "2026-12-09T17:20:58Z",
+      "lastDefinitiveAt": "2026-12-09T17:20:58Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "Claude Opus 4.6 \\ Anthropic",
         "truncated": true
       },
-      "lastOkAt": "2026-12-03T03:06:09Z",
+      "lastOkAt": "2026-12-09T17:20:58Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-02T10:02:38Z",
@@ -1142,14 +1142,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-03T03:06:09Z",
-      "lastDefinitiveAt": "2026-12-03T03:06:09Z",
+      "lastCheckedAt": "2026-12-09T17:20:58Z",
+      "lastDefinitiveAt": "2026-12-09T17:20:58Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "Claude Opus 4.6 - Claude Platform Docs",
         "truncated": true
       },
-      "lastOkAt": "2026-12-03T03:06:09Z",
+      "lastOkAt": "2026-12-09T17:20:58Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-02T10:02:38Z",
@@ -1173,14 +1173,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-03T03:06:09Z",
-      "lastDefinitiveAt": "2026-12-03T03:06:09Z",
+      "lastCheckedAt": "2026-12-09T17:20:58Z",
+      "lastDefinitiveAt": "2026-12-09T17:20:58Z",
       "lastFingerprint": {
-        "bytes": 251251,
+        "bytes": 252179,
         "title": "Introducing Claude Opus 4.7 \\ Anthropic",
         "truncated": false
       },
-      "lastOkAt": "2026-12-03T03:06:09Z",
+      "lastOkAt": "2026-12-09T17:20:58Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-02T10:02:38Z",
@@ -1204,14 +1204,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-03T03:06:09Z",
-      "lastDefinitiveAt": "2026-12-03T03:06:09Z",
+      "lastCheckedAt": "2026-12-09T17:20:58Z",
+      "lastDefinitiveAt": "2026-12-09T17:20:58Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "Claude Opus 4.7 - Claude Platform Docs",
         "truncated": true
       },
-      "lastOkAt": "2026-12-03T03:06:09Z",
+      "lastOkAt": "2026-12-09T17:20:58Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-02T10:02:38Z",
@@ -1235,14 +1235,14 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-03T03:06:09Z",
-      "lastDefinitiveAt": "2026-12-03T03:06:09Z",
+      "lastCheckedAt": "2026-12-09T17:20:58Z",
+      "lastDefinitiveAt": "2026-12-09T17:20:58Z",
       "lastFingerprint": {
-        "bytes": 187656,
+        "bytes": 188584,
         "title": "Introducing Claude Opus 4.8 \\ Anthropic",
         "truncated": false
       },
-      "lastOkAt": "2026-12-03T03:06:09Z",
+      "lastOkAt": "2026-12-09T17:20:58Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-02T10:02:38Z",
@@ -1266,14 +1266,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-03T03:06:09Z",
-      "lastDefinitiveAt": "2026-12-03T03:06:09Z",
+      "lastCheckedAt": "2026-12-09T17:20:58Z",
+      "lastDefinitiveAt": "2026-12-09T17:20:58Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "Claude Opus 4.8 - Claude Platform Docs",
         "truncated": true
       },
-      "lastOkAt": "2026-12-03T03:06:09Z",
+      "lastOkAt": "2026-12-09T17:20:58Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-02T10:02:38Z",
@@ -1297,14 +1297,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-03T03:06:09Z",
-      "lastDefinitiveAt": "2026-12-03T03:06:09Z",
+      "lastCheckedAt": "2026-12-09T17:20:58Z",
+      "lastDefinitiveAt": "2026-12-09T17:20:58Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "Introducing Claude Opus 5.5 \\ Anthropic",
         "truncated": true
       },
-      "lastOkAt": "2026-12-03T03:06:09Z",
+      "lastOkAt": "2026-12-09T17:20:58Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-02T10:02:38Z",
@@ -1328,14 +1328,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-03T03:06:09Z",
-      "lastDefinitiveAt": "2026-12-03T03:06:09Z",
+      "lastCheckedAt": "2026-12-09T17:20:58Z",
+      "lastDefinitiveAt": "2026-12-09T17:20:58Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "Claude Opus 5.5 - Claude Platform Docs",
         "truncated": true
       },
-      "lastOkAt": "2026-12-03T03:06:09Z",
+      "lastOkAt": "2026-12-09T17:20:58Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-02T10:02:38Z",
@@ -1359,14 +1359,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-03T03:06:09Z",
-      "lastDefinitiveAt": "2026-12-03T03:06:09Z",
+      "lastCheckedAt": "2026-12-09T17:20:58Z",
+      "lastDefinitiveAt": "2026-12-09T17:20:58Z",
       "lastFingerprint": {
-        "bytes": 249079,
+        "bytes": 250007,
         "title": "Introducing Claude Opus 5 \\ Anthropic",
         "truncated": false
       },
-      "lastOkAt": "2026-12-03T03:06:09Z",
+      "lastOkAt": "2026-12-09T17:20:58Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-02T10:02:38Z",
@@ -1390,14 +1390,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-03T03:06:09Z",
-      "lastDefinitiveAt": "2026-12-03T03:06:09Z",
+      "lastCheckedAt": "2026-12-09T17:20:58Z",
+      "lastDefinitiveAt": "2026-12-09T17:20:58Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "Claude Opus 5 - Claude Platform Docs",
         "truncated": true
       },
-      "lastOkAt": "2026-12-03T03:06:09Z",
+      "lastOkAt": "2026-12-09T17:20:58Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-02T10:02:38Z",
@@ -1421,14 +1421,14 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-03T03:06:09Z",
-      "lastDefinitiveAt": "2026-12-03T03:06:09Z",
+      "lastCheckedAt": "2026-12-09T17:20:58Z",
+      "lastDefinitiveAt": "2026-12-09T17:20:58Z",
       "lastFingerprint": {
-        "bytes": 137982,
+        "bytes": 138889,
         "title": "Introducing Claude Pro \\ Anthropic",
         "truncated": false
       },
-      "lastOkAt": "2026-12-03T03:06:09Z",
+      "lastOkAt": "2026-12-09T17:20:58Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-02T10:02:38Z",
@@ -1452,14 +1452,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-03T03:06:09Z",
-      "lastDefinitiveAt": "2026-12-03T03:06:09Z",
+      "lastCheckedAt": "2026-12-09T17:20:58Z",
+      "lastDefinitiveAt": "2026-12-09T17:20:58Z",
       "lastFingerprint": {
-        "bytes": 228853,
+        "bytes": 229401,
         "title": "Introducing Claude Sonnet 4.5 \\ Anthropic",
         "truncated": false
       },
-      "lastOkAt": "2026-12-03T03:06:09Z",
+      "lastOkAt": "2026-12-09T17:20:58Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-02T10:02:38Z",
@@ -1483,7 +1483,7 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-03T03:06:09Z",
+      "lastCheckedAt": "2026-12-09T17:20:58Z",
       "lastDefinitiveAt": "2026-11-26T13:07:49Z",
       "lastFingerprint": {
         "bytes": 262144,
@@ -1506,7 +1506,7 @@
       "firstFailureAt": null,
       "firstFingerprint": null,
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-03T03:06:09Z",
+      "lastCheckedAt": "2026-12-09T17:20:58Z",
       "lastDefinitiveAt": null,
       "lastFingerprint": {
         "bytes": 262144,
@@ -1537,14 +1537,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-03T03:06:09Z",
-      "lastDefinitiveAt": "2026-12-03T03:06:09Z",
+      "lastCheckedAt": "2026-12-09T17:20:58Z",
+      "lastDefinitiveAt": "2026-12-09T17:20:58Z",
       "lastFingerprint": {
-        "bytes": 214345,
+        "bytes": 215157,
         "title": "Introducing Sonnet 4.6 \\ Anthropic",
         "truncated": false
       },
-      "lastOkAt": "2026-12-03T03:06:09Z",
+      "lastOkAt": "2026-12-09T17:20:58Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-02T10:02:38Z",
@@ -1568,14 +1568,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-03T03:06:09Z",
-      "lastDefinitiveAt": "2026-12-03T03:06:09Z",
+      "lastCheckedAt": "2026-12-09T17:20:58Z",
+      "lastDefinitiveAt": "2026-12-09T17:20:58Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "Claude Sonnet 4.6 - Claude Platform Docs",
         "truncated": true
       },
-      "lastOkAt": "2026-12-03T03:06:09Z",
+      "lastOkAt": "2026-12-09T17:20:58Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-02T10:02:38Z",
@@ -1599,14 +1599,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-03T03:06:09Z",
-      "lastDefinitiveAt": "2026-12-03T03:06:09Z",
+      "lastCheckedAt": "2026-12-09T17:20:58Z",
+      "lastDefinitiveAt": "2026-12-09T17:20:58Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "Introducing Claude Sonnet 5.5 \\ Anthropic",
         "truncated": true
       },
-      "lastOkAt": "2026-12-03T03:06:09Z",
+      "lastOkAt": "2026-12-09T17:20:58Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-02T10:02:38Z",
@@ -1630,14 +1630,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-03T03:06:09Z",
-      "lastDefinitiveAt": "2026-12-03T03:06:09Z",
+      "lastCheckedAt": "2026-12-09T17:20:58Z",
+      "lastDefinitiveAt": "2026-12-09T17:20:58Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "Claude Sonnet 5.5 - Claude Platform Docs",
         "truncated": true
       },
-      "lastOkAt": "2026-12-03T03:06:09Z",
+      "lastOkAt": "2026-12-09T17:20:58Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-02T10:02:38Z",
@@ -1661,14 +1661,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-03T03:06:09Z",
-      "lastDefinitiveAt": "2026-12-03T03:06:09Z",
+      "lastCheckedAt": "2026-12-09T17:20:58Z",
+      "lastDefinitiveAt": "2026-12-09T17:20:58Z",
       "lastFingerprint": {
-        "bytes": 209851,
+        "bytes": 211067,
         "title": "Introducing Claude Sonnet 5 \\ Anthropic",
         "truncated": false
       },
-      "lastOkAt": "2026-12-03T03:06:09Z",
+      "lastOkAt": "2026-12-09T17:20:58Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-02T10:02:38Z",
@@ -1692,14 +1692,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-03T03:06:09Z",
-      "lastDefinitiveAt": "2026-12-03T03:06:09Z",
+      "lastCheckedAt": "2026-12-09T17:20:58Z",
+      "lastDefinitiveAt": "2026-12-09T17:20:58Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "Claude Sonnet 5 - Claude Platform Docs",
         "truncated": true
       },
-      "lastOkAt": "2026-12-03T03:06:09Z",
+      "lastOkAt": "2026-12-09T17:20:58Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-02T10:02:38Z",
@@ -1723,14 +1723,14 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-03T03:06:09Z",
-      "lastDefinitiveAt": "2026-12-03T03:06:09Z",
+      "lastCheckedAt": "2026-12-09T17:20:58Z",
+      "lastDefinitiveAt": "2026-12-09T17:20:58Z",
       "lastFingerprint": {
-        "bytes": 156598,
+        "bytes": 158451,
         "title": "Company \\ Anthropic",
         "truncated": false
       },
-      "lastOkAt": "2026-12-03T03:06:09Z",
+      "lastOkAt": "2026-12-09T17:20:58Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-02T10:02:38Z",
@@ -1754,14 +1754,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-03T03:06:09Z",
-      "lastDefinitiveAt": "2026-12-03T03:06:09Z",
+      "lastCheckedAt": "2026-12-09T17:20:58Z",
+      "lastDefinitiveAt": "2026-12-09T17:20:58Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "Model deprecations - Claude Platform Docs",
         "truncated": true
       },
-      "lastOkAt": "2026-12-03T03:06:09Z",
+      "lastOkAt": "2026-12-09T17:20:58Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-02T10:02:38Z",
@@ -1785,14 +1785,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-03T03:06:09Z",
-      "lastDefinitiveAt": "2026-12-03T03:06:09Z",
+      "lastCheckedAt": "2026-12-09T17:20:58Z",
+      "lastDefinitiveAt": "2026-12-09T17:20:58Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "Models overview - Claude Platform Docs",
         "truncated": true
       },
-      "lastOkAt": "2026-12-03T03:06:09Z",
+      "lastOkAt": "2026-12-09T17:20:58Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-02T10:02:38Z",
@@ -1816,14 +1816,14 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-03T03:06:09Z",
-      "lastDefinitiveAt": "2026-12-03T03:06:09Z",
+      "lastCheckedAt": "2026-12-09T17:20:58Z",
+      "lastDefinitiveAt": "2026-12-09T17:20:58Z",
       "lastFingerprint": {
-        "bytes": 218598,
+        "bytes": 220446,
         "title": "Project Glasswing: Securing critical software for the AI era \\ Anthropic",
         "truncated": false
       },
-      "lastOkAt": "2026-12-03T03:06:09Z",
+      "lastOkAt": "2026-12-09T17:20:58Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-02T10:02:38Z",
@@ -1847,14 +1847,14 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-03T03:06:09Z",
-      "lastDefinitiveAt": "2026-12-03T03:06:09Z",
+      "lastCheckedAt": "2026-12-09T17:20:58Z",
+      "lastDefinitiveAt": "2026-12-09T17:20:58Z",
       "lastFingerprint": {
-        "bytes": 197472,
+        "bytes": 198548,
         "title": "Redeploying Claude Fable 5 \\ Anthropic",
         "truncated": false
       },
-      "lastOkAt": "2026-12-03T03:06:09Z",
+      "lastOkAt": "2026-12-09T17:20:58Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-02T10:02:38Z",
@@ -1878,14 +1878,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-03T03:06:09Z",
-      "lastDefinitiveAt": "2026-12-03T03:06:09Z",
+      "lastCheckedAt": "2026-12-09T17:20:58Z",
+      "lastDefinitiveAt": "2026-12-09T17:20:58Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "Anthropic’s Transparency Hub \\ Anthropic",
         "truncated": true
       },
-      "lastOkAt": "2026-12-03T03:06:09Z",
+      "lastOkAt": "2026-12-09T17:20:58Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-02T10:02:38Z",
@@ -9077,14 +9077,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-03T03:06:09Z",
-      "lastDefinitiveAt": "2026-12-03T03:06:09Z",
+      "lastCheckedAt": "2026-12-09T17:20:58Z",
+      "lastDefinitiveAt": "2026-12-09T17:20:58Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "Introducing Gemini 4 Hydrogen for Agentic Workflows",
         "truncated": true
       },
-      "lastOkAt": "2026-12-03T03:06:09Z",
+      "lastOkAt": "2026-12-09T17:20:58Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-11-14T10:55:27Z",
@@ -19993,10 +19993,10 @@
       "firstFailureAt": null,
       "firstFingerprint": null,
       "httpStatus": 403,
-      "lastCheckedAt": "2026-12-03T03:06:09Z",
+      "lastCheckedAt": "2026-12-09T17:20:58Z",
       "lastDefinitiveAt": null,
       "lastFingerprint": {
-        "bytes": 5792,
+        "bytes": 5542,
         "title": "Just a moment...",
         "truncated": false
       },
@@ -20024,14 +20024,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-03T03:06:09Z",
-      "lastDefinitiveAt": "2026-12-03T03:06:09Z",
+      "lastCheckedAt": "2026-12-09T17:20:58Z",
+      "lastDefinitiveAt": "2026-12-09T17:20:58Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "Moonshot’s Kimi K3 pushes Chinese AI into Fable-level territory | Fortune",
         "truncated": true
       },
-      "lastOkAt": "2026-12-03T03:06:09Z",
+      "lastOkAt": "2026-12-09T17:20:58Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-27T11:01:34Z",
@@ -20055,14 +20055,14 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-03T03:06:09Z",
-      "lastDefinitiveAt": "2026-12-03T03:06:09Z",
+      "lastCheckedAt": "2026-12-09T17:20:58Z",
+      "lastDefinitiveAt": "2026-12-09T17:20:58Z",
       "lastFingerprint": {
-        "bytes": 218041,
+        "bytes": 218414,
         "title": "Moonshot released Kimi K3 model weights and technical report",
         "truncated": false
       },
-      "lastOkAt": "2026-12-03T03:06:09Z",
+      "lastOkAt": "2026-12-09T17:20:58Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-27T11:01:34Z",
@@ -20086,14 +20086,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-03T03:06:09Z",
-      "lastDefinitiveAt": "2026-12-03T03:06:09Z",
+      "lastCheckedAt": "2026-12-09T17:20:58Z",
+      "lastDefinitiveAt": "2026-12-09T17:20:58Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "moonshotai (Moonshot AI)",
         "truncated": true
       },
-      "lastOkAt": "2026-12-03T03:06:09Z",
+      "lastOkAt": "2026-12-09T17:20:58Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-27T11:01:34Z",
@@ -20117,14 +20117,14 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-03T03:06:09Z",
-      "lastDefinitiveAt": "2026-12-03T03:06:09Z",
+      "lastCheckedAt": "2026-12-09T17:20:58Z",
+      "lastDefinitiveAt": "2026-12-09T17:20:58Z",
       "lastFingerprint": {
-        "bytes": 146901,
+        "bytes": 147285,
         "title": "Kimi K2.6 Has Arrived: An Open-Weight Powerhouse for Agentic Work",
         "truncated": false
       },
-      "lastOkAt": "2026-12-03T03:06:09Z",
+      "lastOkAt": "2026-12-09T17:20:58Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-27T11:01:34Z",
@@ -20148,14 +20148,14 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-03T03:06:09Z",
-      "lastDefinitiveAt": "2026-12-03T03:06:09Z",
+      "lastCheckedAt": "2026-12-09T17:20:58Z",
+      "lastDefinitiveAt": "2026-12-09T17:20:58Z",
       "lastFingerprint": {
-        "bytes": 172336,
+        "bytes": 192432,
         "title": "moonshotai/Kimi-Audio-7B-Instruct · Hugging Face",
         "truncated": false
       },
-      "lastOkAt": "2026-12-03T03:06:09Z",
+      "lastOkAt": "2026-12-09T17:20:58Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-27T11:01:34Z",
@@ -20179,14 +20179,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-03T03:06:09Z",
-      "lastDefinitiveAt": "2026-12-03T03:06:09Z",
+      "lastCheckedAt": "2026-12-09T17:20:58Z",
+      "lastDefinitiveAt": "2026-12-09T17:20:58Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "GitHub - MoonshotAI/Kimi-Audio: Kimi-Audio, an open-source audio foundation model excelling in audio understanding, generation, and conversation · GitHub",
         "truncated": true
       },
-      "lastOkAt": "2026-12-03T03:06:09Z",
+      "lastOkAt": "2026-12-09T17:20:58Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-27T11:01:34Z",
@@ -20210,14 +20210,14 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-03T03:06:09Z",
-      "lastDefinitiveAt": "2026-12-03T03:06:09Z",
+      "lastCheckedAt": "2026-12-09T17:20:58Z",
+      "lastDefinitiveAt": "2026-12-09T17:20:58Z",
       "lastFingerprint": {
         "bytes": 47888,
         "title": "[2504.18425] Kimi-Audio Technical Report",
         "truncated": false
       },
-      "lastOkAt": "2026-12-03T03:06:09Z",
+      "lastOkAt": "2026-12-09T17:20:58Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-27T11:01:34Z",
@@ -20241,14 +20241,14 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-03T03:06:09Z",
-      "lastDefinitiveAt": "2026-12-03T03:06:09Z",
+      "lastCheckedAt": "2026-12-09T17:20:58Z",
+      "lastDefinitiveAt": "2026-12-09T17:20:58Z",
       "lastFingerprint": {
-        "bytes": 205175,
+        "bytes": 207212,
         "title": "moonshotai/Kimi-Dev-72B · Hugging Face",
         "truncated": false
       },
-      "lastOkAt": "2026-12-03T03:06:09Z",
+      "lastOkAt": "2026-12-09T17:20:58Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-27T11:01:34Z",
@@ -20272,14 +20272,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-03T03:06:09Z",
-      "lastDefinitiveAt": "2026-12-03T03:06:09Z",
+      "lastCheckedAt": "2026-12-09T17:20:58Z",
+      "lastDefinitiveAt": "2026-12-09T17:20:58Z",
       "lastFingerprint": {
-        "bytes": 245874,
+        "bytes": 246371,
         "title": "GitHub - MoonshotAI/Kimi-Dev: open-source coding LLM for software engineering tasks · GitHub",
         "truncated": false
       },
-      "lastOkAt": "2026-12-03T03:06:09Z",
+      "lastOkAt": "2026-12-09T17:20:58Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-27T11:01:34Z",
@@ -20303,14 +20303,14 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-03T03:06:09Z",
-      "lastDefinitiveAt": "2026-12-03T03:06:09Z",
+      "lastCheckedAt": "2026-12-09T17:20:58Z",
+      "lastDefinitiveAt": "2026-12-09T17:20:58Z",
       "lastFingerprint": {
-        "bytes": 199946,
+        "bytes": 200436,
         "title": "GitHub - MoonshotAI/Kimi-k1.5 · GitHub",
         "truncated": false
       },
-      "lastOkAt": "2026-12-03T03:06:09Z",
+      "lastOkAt": "2026-12-09T17:20:58Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-27T11:01:34Z",
@@ -20334,14 +20334,14 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-03T03:06:09Z",
-      "lastDefinitiveAt": "2026-12-03T03:06:09Z",
+      "lastCheckedAt": "2026-12-09T17:20:58Z",
+      "lastDefinitiveAt": "2026-12-09T17:20:58Z",
       "lastFingerprint": {
-        "bytes": 57749,
+        "bytes": 57163,
         "title": "[2501.12599] Kimi k1.5: Scaling Reinforcement Learning with LLMs",
         "truncated": false
       },
-      "lastOkAt": "2026-12-03T03:06:09Z",
+      "lastOkAt": "2026-12-09T17:20:58Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-27T11:01:34Z",
@@ -20365,14 +20365,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-03T03:06:09Z",
-      "lastDefinitiveAt": "2026-12-03T03:06:09Z",
+      "lastCheckedAt": "2026-12-09T17:20:58Z",
+      "lastDefinitiveAt": "2026-12-09T17:20:58Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "Kimi K2.5 Tech Blog: Visual Agentic Intelligence",
         "truncated": true
       },
-      "lastOkAt": "2026-12-03T03:06:09Z",
+      "lastOkAt": "2026-12-09T17:20:58Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-27T11:01:34Z",
@@ -20396,14 +20396,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-03T03:06:09Z",
-      "lastDefinitiveAt": "2026-12-03T03:06:09Z",
+      "lastCheckedAt": "2026-12-09T17:20:58Z",
+      "lastDefinitiveAt": "2026-12-09T17:20:58Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "GitHub - MoonshotAI/Kimi-K2.5: Open Visual Agentic Intelligence · GitHub",
         "truncated": true
       },
-      "lastOkAt": "2026-12-03T03:06:09Z",
+      "lastOkAt": "2026-12-09T17:20:58Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-27T11:01:34Z",
@@ -20427,14 +20427,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-03T03:06:09Z",
-      "lastDefinitiveAt": "2026-12-03T03:06:09Z",
+      "lastCheckedAt": "2026-12-09T17:20:58Z",
+      "lastDefinitiveAt": "2026-12-09T17:20:58Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "moonshotai/Kimi-K2.5 · Hugging Face",
         "truncated": true
       },
-      "lastOkAt": "2026-12-03T03:06:09Z",
+      "lastOkAt": "2026-12-09T17:20:58Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-27T11:01:34Z",
@@ -20458,14 +20458,14 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-03T03:06:09Z",
-      "lastDefinitiveAt": "2026-12-03T03:06:09Z",
+      "lastCheckedAt": "2026-12-09T17:20:58Z",
+      "lastDefinitiveAt": "2026-12-09T17:20:58Z",
       "lastFingerprint": {
         "bytes": 94300,
         "title": "[2602.02276] Kimi K2.5: Visual Agentic Intelligence",
         "truncated": false
       },
-      "lastOkAt": "2026-12-03T03:06:09Z",
+      "lastOkAt": "2026-12-09T17:20:58Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-27T11:01:34Z",
@@ -20489,14 +20489,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-03T03:06:09Z",
-      "lastDefinitiveAt": "2026-12-03T03:06:09Z",
+      "lastCheckedAt": "2026-12-09T17:20:58Z",
+      "lastDefinitiveAt": "2026-12-09T17:20:58Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "moonshotai/Kimi-K2.6 · Hugging Face",
         "truncated": true
       },
-      "lastOkAt": "2026-12-03T03:06:09Z",
+      "lastOkAt": "2026-12-09T17:20:58Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-27T11:01:34Z",
@@ -20520,14 +20520,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-03T03:06:09Z",
-      "lastDefinitiveAt": "2026-12-03T03:06:09Z",
+      "lastCheckedAt": "2026-12-09T17:20:58Z",
+      "lastDefinitiveAt": "2026-12-09T17:20:58Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "Kimi K2.6 | 编程与智能体领域的领先开源模型",
         "truncated": true
       },
-      "lastOkAt": "2026-12-03T03:06:09Z",
+      "lastOkAt": "2026-12-09T17:20:58Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-27T11:01:34Z",
@@ -20551,14 +20551,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-03T03:06:09Z",
-      "lastDefinitiveAt": "2026-12-03T03:06:09Z",
+      "lastCheckedAt": "2026-12-09T17:20:58Z",
+      "lastDefinitiveAt": "2026-12-09T17:20:58Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "moonshotai/Kimi-K2.7-Code · Hugging Face",
         "truncated": true
       },
-      "lastOkAt": "2026-12-03T03:06:09Z",
+      "lastOkAt": "2026-12-09T17:20:58Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-27T11:01:34Z",
@@ -20582,14 +20582,14 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-03T03:06:09Z",
-      "lastDefinitiveAt": "2026-12-03T03:06:09Z",
+      "lastCheckedAt": "2026-12-09T17:20:58Z",
+      "lastDefinitiveAt": "2026-12-09T17:20:58Z",
       "lastFingerprint": {
-        "bytes": 243150,
+        "bytes": 245206,
         "title": "moonshotai/Kimi-K2-Base · Hugging Face",
         "truncated": false
       },
-      "lastOkAt": "2026-12-03T03:06:09Z",
+      "lastOkAt": "2026-12-09T17:20:58Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-27T11:01:34Z",
@@ -20613,14 +20613,14 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-03T03:06:09Z",
-      "lastDefinitiveAt": "2026-12-03T03:06:09Z",
+      "lastCheckedAt": "2026-12-09T17:20:58Z",
+      "lastDefinitiveAt": "2026-12-09T17:20:58Z",
       "lastFingerprint": {
         "bytes": 1316,
         "title": "Kimi K2: Open Agentic Intelligence",
         "truncated": false
       },
-      "lastOkAt": "2026-12-03T03:06:09Z",
+      "lastOkAt": "2026-12-09T17:20:58Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-27T11:01:34Z",
@@ -20644,14 +20644,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-03T03:06:09Z",
-      "lastDefinitiveAt": "2026-12-03T03:06:09Z",
+      "lastCheckedAt": "2026-12-09T17:20:58Z",
+      "lastDefinitiveAt": "2026-12-09T17:20:58Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "GitHub - MoonshotAI/Kimi-K2: Kimi K2 is the large language model series developed by Moonshot AI team · GitHub",
         "truncated": true
       },
-      "lastOkAt": "2026-12-03T03:06:09Z",
+      "lastOkAt": "2026-12-09T17:20:58Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-27T11:01:34Z",
@@ -20675,14 +20675,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-03T03:06:09Z",
-      "lastDefinitiveAt": "2026-12-03T03:06:09Z",
+      "lastCheckedAt": "2026-12-09T17:20:58Z",
+      "lastDefinitiveAt": "2026-12-09T17:20:58Z",
       "lastFingerprint": {
-        "bytes": 258047,
+        "bytes": 260149,
         "title": "moonshotai/Kimi-K2-Instruct-0905 · Hugging Face",
         "truncated": false
       },
-      "lastOkAt": "2026-12-03T03:06:09Z",
+      "lastOkAt": "2026-12-09T17:20:58Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-27T11:01:34Z",
@@ -20706,14 +20706,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-03T03:06:09Z",
-      "lastDefinitiveAt": "2026-12-03T03:06:09Z",
+      "lastCheckedAt": "2026-12-09T17:20:58Z",
+      "lastDefinitiveAt": "2026-12-09T17:20:58Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "moonshotai/Kimi-K2-Instruct · Hugging Face",
         "truncated": true
       },
-      "lastOkAt": "2026-12-03T03:06:09Z",
+      "lastOkAt": "2026-12-09T17:20:58Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-27T11:01:34Z",
@@ -20737,14 +20737,14 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-03T03:06:09Z",
-      "lastDefinitiveAt": "2026-12-03T03:06:09Z",
+      "lastCheckedAt": "2026-12-09T17:20:58Z",
+      "lastDefinitiveAt": "2026-12-09T17:20:58Z",
       "lastFingerprint": {
         "bytes": 76234,
         "title": "[2507.20534] Kimi K2: Open Agentic Intelligence",
         "truncated": false
       },
-      "lastOkAt": "2026-12-03T03:06:09Z",
+      "lastOkAt": "2026-12-09T17:20:58Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-27T11:01:34Z",
@@ -20768,14 +20768,14 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-03T03:06:09Z",
-      "lastDefinitiveAt": "2026-12-03T03:06:09Z",
+      "lastCheckedAt": "2026-12-09T17:20:58Z",
+      "lastDefinitiveAt": "2026-12-09T17:20:58Z",
       "lastFingerprint": {
         "bytes": 1135,
         "title": "Kimi K2 Thinking",
         "truncated": false
       },
-      "lastOkAt": "2026-12-03T03:06:09Z",
+      "lastOkAt": "2026-12-09T17:20:58Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-27T11:01:34Z",
@@ -20799,14 +20799,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-03T03:06:09Z",
-      "lastDefinitiveAt": "2026-12-03T03:06:09Z",
+      "lastCheckedAt": "2026-12-09T17:20:58Z",
+      "lastDefinitiveAt": "2026-12-09T17:20:58Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "moonshotai/Kimi-K2-Thinking · Hugging Face",
         "truncated": true
       },
-      "lastOkAt": "2026-12-03T03:06:09Z",
+      "lastOkAt": "2026-12-09T17:20:58Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-27T11:01:34Z",
@@ -20830,14 +20830,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-03T03:06:09Z",
-      "lastDefinitiveAt": "2026-12-03T03:06:09Z",
+      "lastCheckedAt": "2026-12-09T17:20:58Z",
+      "lastDefinitiveAt": "2026-12-09T17:20:58Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "Kimi K3.1 Pro Tech Blog: Advancing Open Intelligence",
         "truncated": true
       },
-      "lastOkAt": "2026-12-03T03:06:09Z",
+      "lastOkAt": "2026-12-09T17:20:58Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-27T11:01:34Z",
@@ -20861,14 +20861,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-03T03:06:09Z",
-      "lastDefinitiveAt": "2026-12-03T03:06:09Z",
+      "lastCheckedAt": "2026-12-09T17:20:58Z",
+      "lastDefinitiveAt": "2026-12-09T17:20:58Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "Kimi K3 Tech Blog: Open Frontier Intelligence",
         "truncated": true
       },
-      "lastOkAt": "2026-12-03T03:06:09Z",
+      "lastOkAt": "2026-12-09T17:20:58Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-27T11:01:34Z",
@@ -20892,14 +20892,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-03T03:06:09Z",
-      "lastDefinitiveAt": "2026-12-03T03:06:09Z",
+      "lastCheckedAt": "2026-12-09T17:20:58Z",
+      "lastDefinitiveAt": "2026-12-09T17:20:58Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "GitHub - MoonshotAI/Kimi-K3: Open Frontier Intelligence · GitHub",
         "truncated": true
       },
-      "lastOkAt": "2026-12-03T03:06:09Z",
+      "lastOkAt": "2026-12-09T17:20:58Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-27T11:01:34Z",
@@ -20923,14 +20923,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-03T03:06:09Z",
-      "lastDefinitiveAt": "2026-12-03T03:06:09Z",
+      "lastCheckedAt": "2026-12-09T17:20:58Z",
+      "lastDefinitiveAt": "2026-12-09T17:20:58Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "moonshotai/Kimi-K3 · Hugging Face",
         "truncated": true
       },
-      "lastOkAt": "2026-12-03T03:06:09Z",
+      "lastOkAt": "2026-12-09T17:20:58Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-27T11:01:34Z",
@@ -20954,14 +20954,14 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-03T03:06:09Z",
-      "lastDefinitiveAt": "2026-12-03T03:06:09Z",
+      "lastCheckedAt": "2026-12-09T17:20:58Z",
+      "lastDefinitiveAt": "2026-12-09T17:20:58Z",
       "lastFingerprint": {
-        "bytes": 223577,
+        "bytes": 225704,
         "title": "moonshotai/Kimi-Linear-48B-A3B-Instruct · Hugging Face",
         "truncated": false
       },
-      "lastOkAt": "2026-12-03T03:06:09Z",
+      "lastOkAt": "2026-12-09T17:20:58Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-27T11:01:34Z",
@@ -20985,14 +20985,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-03T03:06:09Z",
-      "lastDefinitiveAt": "2026-12-03T03:06:09Z",
+      "lastCheckedAt": "2026-12-09T17:20:58Z",
+      "lastDefinitiveAt": "2026-12-09T17:20:58Z",
       "lastFingerprint": {
-        "bytes": 239977,
+        "bytes": 240469,
         "title": "GitHub - MoonshotAI/Kimi-Linear · GitHub",
         "truncated": false
       },
-      "lastOkAt": "2026-12-03T03:06:09Z",
+      "lastOkAt": "2026-12-09T17:20:58Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-27T11:01:34Z",
@@ -21016,14 +21016,14 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-03T03:06:09Z",
-      "lastDefinitiveAt": "2026-12-03T03:06:09Z",
+      "lastCheckedAt": "2026-12-09T17:20:58Z",
+      "lastDefinitiveAt": "2026-12-09T17:20:58Z",
       "lastFingerprint": {
         "bytes": 51487,
         "title": "[2510.26692] Kimi Linear: An Expressive, Efficient Attention Architecture",
         "truncated": false
       },
-      "lastOkAt": "2026-12-03T03:06:09Z",
+      "lastOkAt": "2026-12-09T17:20:58Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-27T11:01:34Z",
@@ -21047,14 +21047,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-03T03:06:09Z",
-      "lastDefinitiveAt": "2026-12-03T03:06:09Z",
+      "lastCheckedAt": "2026-12-09T17:20:58Z",
+      "lastDefinitiveAt": "2026-12-09T17:20:58Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "moonshotai/Kimi-VL-A3B-Instruct · Hugging Face",
         "truncated": true
       },
-      "lastOkAt": "2026-12-03T03:06:09Z",
+      "lastOkAt": "2026-12-09T17:20:58Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-27T11:01:34Z",
@@ -21078,14 +21078,14 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-03T03:06:09Z",
-      "lastDefinitiveAt": "2026-12-03T03:06:09Z",
+      "lastCheckedAt": "2026-12-09T17:20:58Z",
+      "lastDefinitiveAt": "2026-12-09T17:20:58Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "moonshotai/Kimi-VL-A3B-Thinking · Hugging Face",
         "truncated": true
       },
-      "lastOkAt": "2026-12-03T03:06:09Z",
+      "lastOkAt": "2026-12-09T17:20:58Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-27T11:01:34Z",
@@ -21109,14 +21109,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-03T03:06:09Z",
-      "lastDefinitiveAt": "2026-12-03T03:06:09Z",
+      "lastCheckedAt": "2026-12-09T17:20:58Z",
+      "lastDefinitiveAt": "2026-12-09T17:20:58Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "GitHub - MoonshotAI/Kimi-VL: Kimi-VL: Mixture-of-Experts Vision-Language Model for Multimodal Reasoning, Long-Context Understanding, and Strong Agent Capabilities · GitHub",
         "truncated": true
       },
-      "lastOkAt": "2026-12-03T03:06:09Z",
+      "lastOkAt": "2026-12-09T17:20:58Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-27T11:01:34Z",
@@ -21140,14 +21140,14 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-03T03:06:09Z",
-      "lastDefinitiveAt": "2026-12-03T03:06:09Z",
+      "lastCheckedAt": "2026-12-09T17:20:58Z",
+      "lastDefinitiveAt": "2026-12-09T17:20:58Z",
       "lastFingerprint": {
         "bytes": 57002,
         "title": "[2504.07491] Kimi-VL Technical Report",
         "truncated": false
       },
-      "lastOkAt": "2026-12-03T03:06:09Z",
+      "lastOkAt": "2026-12-09T17:20:58Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-27T11:01:34Z",
@@ -21167,7 +21167,7 @@
       "firstFailureAt": null,
       "firstFingerprint": null,
       "httpStatus": null,
-      "lastCheckedAt": "2026-12-03T03:06:09Z",
+      "lastCheckedAt": "2026-12-09T17:20:58Z",
       "lastDefinitiveAt": null,
       "lastFingerprint": {
         "bytes": 6094,
@@ -21194,7 +21194,7 @@
       "firstFailureAt": null,
       "firstFingerprint": null,
       "httpStatus": null,
-      "lastCheckedAt": "2026-12-03T03:06:09Z",
+      "lastCheckedAt": "2026-12-09T17:20:58Z",
       "lastDefinitiveAt": null,
       "lastFingerprint": {
         "bytes": 6004,
@@ -21225,14 +21225,14 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-03T03:06:09Z",
-      "lastDefinitiveAt": "2026-12-03T03:06:09Z",
+      "lastCheckedAt": "2026-12-09T17:20:58Z",
+      "lastDefinitiveAt": "2026-12-09T17:20:58Z",
       "lastFingerprint": {
-        "bytes": 19287,
+        "bytes": 19251,
         "title": "Kimi K2.5: Visual Agentic Intelligence",
         "truncated": false
       },
-      "lastOkAt": "2026-12-03T03:06:09Z",
+      "lastOkAt": "2026-12-09T17:20:58Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-27T11:01:34Z",
@@ -21252,10 +21252,10 @@
       "firstFailureAt": null,
       "firstFingerprint": null,
       "httpStatus": 403,
-      "lastCheckedAt": "2026-12-03T03:06:09Z",
+      "lastCheckedAt": "2026-12-09T17:20:58Z",
       "lastDefinitiveAt": null,
       "lastFingerprint": {
-        "bytes": 4914,
+        "bytes": 4915,
         "title": "Attention Required! | Cloudflare",
         "truncated": false
       },
@@ -21283,14 +21283,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-03T03:06:09Z",
-      "lastDefinitiveAt": "2026-12-03T03:06:09Z",
+      "lastCheckedAt": "2026-12-09T17:20:58Z",
+      "lastDefinitiveAt": "2026-12-09T17:20:58Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "Kimi K3.1 Pro Scores 4th of 215 AI Models; Moonshot Scrubs Cyberattack Data Before Open Weights",
         "truncated": true
       },
-      "lastOkAt": "2026-12-03T03:06:09Z",
+      "lastOkAt": "2026-12-09T17:20:58Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-27T11:01:34Z",
@@ -21314,14 +21314,14 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-03T03:06:09Z",
-      "lastDefinitiveAt": "2026-12-03T03:06:09Z",
+      "lastCheckedAt": "2026-12-09T17:20:58Z",
+      "lastDefinitiveAt": "2026-12-09T17:20:58Z",
       "lastFingerprint": {
         "bytes": 95190,
         "title": "Moonshot AI",
         "truncated": false
       },
-      "lastOkAt": "2026-12-03T03:06:09Z",
+      "lastOkAt": "2026-12-09T17:20:58Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-27T11:01:34Z",
@@ -21345,14 +21345,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-03T03:06:09Z",
-      "lastDefinitiveAt": "2026-12-03T03:06:09Z",
+      "lastCheckedAt": "2026-12-09T17:20:58Z",
+      "lastDefinitiveAt": "2026-12-09T17:20:58Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "Moonshot AI - Wikipedia",
         "truncated": true
       },
-      "lastOkAt": "2026-12-03T03:06:09Z",
+      "lastOkAt": "2026-12-09T17:20:58Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-27T11:01:34Z",
@@ -26803,14 +26803,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-03T03:06:09Z",
-      "lastDefinitiveAt": "2026-12-03T03:06:09Z",
+      "lastCheckedAt": "2026-12-09T17:20:58Z",
+      "lastDefinitiveAt": "2026-12-09T17:20:58Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "Introducing GPT-6.1 Terra | OpenAI",
         "truncated": true
       },
-      "lastOkAt": "2026-12-03T03:06:09Z",
+      "lastOkAt": "2026-12-09T17:20:58Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-11-26T13:07:49Z",
@@ -31981,7 +31981,7 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-03T03:06:09Z",
+      "lastCheckedAt": "2026-12-09T17:20:58Z",
       "lastDefinitiveAt": "2026-11-26T13:07:49Z",
       "lastFingerprint": {
         "bytes": 262144,
@@ -32012,10 +32012,10 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-03T03:06:09Z",
+      "lastCheckedAt": "2026-12-09T17:20:58Z",
       "lastDefinitiveAt": "2026-11-26T13:07:49Z",
       "lastFingerprint": {
-        "bytes": 104707,
+        "bytes": 107802,
         "title": "xAI joins SpaceX | SpaceX Super Intelligence",
         "truncated": false
       },
