@@ -512,6 +512,21 @@
       "firstSeenIn": "cfe055b"
     },
     {
+      "modelId": "anthropic.claude-mythos-5",
+      "variantId": null,
+      "postId": "4a2raycmjc",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPR1dWSFhUU2hSbnc4UGlfVW9BWmxSMWtVajNVZ2hlUWpGbWp0LXN0X1BNbjFaaV9EN3VSWUhGWTlHN3FpRDZ5SUU5NnZzVl9XdEdOZ01PbzJkLWNmQ1RyTnJhdm1wYzl3UjZsLTFPZGNKS0FwVkVOZ1E1Qm1qWWtQb2hCTFhGdVZsVWVjYy1yaldKZjJzaXFFalY5YWk?oc=5",
+      "title": "AISI: Open-Weight Kimi K3.1 Pro Matches Claude Mythos 5 on Cyber Ranges",
+      "publishedAt": "2026-12-08T18:27:49Z",
+      "dateOnly": false,
+      "company": "Moonshot AI (Kimi)",
+      "source": "AI Weekly",
+      "method": "auto",
+      "alias": "claude mythos 5",
+      "firstSeenAt": "2026-12-09T04:48:03Z",
+      "firstSeenIn": "b7aa369"
+    },
+    {
       "modelId": "anthropic.claude-mythos-5-2",
       "variantId": null,
       "postId": "1cn5yzeii0d",
@@ -6467,6 +6482,36 @@
       "firstSeenIn": "cfe055b"
     },
     {
+      "modelId": "moonshot.kimi-k3-1-pro",
+      "variantId": null,
+      "postId": "4a2raycmjc",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPR1dWSFhUU2hSbnc4UGlfVW9BWmxSMWtVajNVZ2hlUWpGbWp0LXN0X1BNbjFaaV9EN3VSWUhGWTlHN3FpRDZ5SUU5NnZzVl9XdEdOZ01PbzJkLWNmQ1RyTnJhdm1wYzl3UjZsLTFPZGNKS0FwVkVOZ1E1Qm1qWWtQb2hCTFhGdVZsVWVjYy1yaldKZjJzaXFFalY5YWk?oc=5",
+      "title": "AISI: Open-Weight Kimi K3.1 Pro Matches Claude Mythos 5 on Cyber Ranges",
+      "publishedAt": "2026-12-08T18:27:49Z",
+      "dateOnly": false,
+      "company": "Moonshot AI (Kimi)",
+      "source": "AI Weekly",
+      "method": "auto",
+      "alias": "kimi k3.1 pro",
+      "firstSeenAt": "2026-12-09T04:48:03Z",
+      "firstSeenIn": "b7aa369"
+    },
+    {
+      "modelId": "moonshot.kimi-k3-1-pro",
+      "variantId": null,
+      "postId": "hwukm1axqa",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeGNKbXE5X1BPSnA0NWV1anByM2QyWS1DU1BNRDY2dngtQTBndHo5NmV2N0E5WEN3SXRGVG1sdVZQaDJkT1JVWXo0a0JZcUxneHVQcWg2ZlZVYXJIbmhhTUJZOHRCSDktQUNDQ2t6bndMV0lBTWRJVkJfR0lWVE42dlp4Yl9wTzQ?oc=5",
+      "title": "Kimi K3.1 Pro cyber range results: what AISI's tests show",
+      "publishedAt": "2026-12-08T21:18:35Z",
+      "dateOnly": false,
+      "company": "Moonshot AI (Kimi)",
+      "source": "NeoTeo",
+      "method": "auto",
+      "alias": "kimi k3.1 pro",
+      "firstSeenAt": "2026-12-09T04:48:03Z",
+      "firstSeenIn": "b7aa369"
+    },
+    {
       "modelId": "nvidia.nemotron-3-5-lightning",
       "variantId": null,
       "postId": "llxbmn8ygy",
@@ -7967,6 +8012,21 @@
       "firstSeenIn": "9947828"
     },
     {
+      "modelId": "openai.gpt-6-astra",
+      "variantId": null,
+      "postId": "2d0d2i1nzxh",
+      "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "publishedAt": "2026-12-08T08:00:00Z",
+      "dateOnly": false,
+      "company": "OpenAI",
+      "source": "News",
+      "method": "auto",
+      "alias": "gpt-6 astra",
+      "firstSeenAt": "2026-12-09T04:48:03Z",
+      "firstSeenIn": "b7aa369"
+    },
+    {
       "modelId": "openai.gpt-6-cyber",
       "variantId": null,
       "postId": "2c2498s2yid",
@@ -8205,6 +8265,21 @@
       "alias": "gpt-6 sol",
       "firstSeenAt": "2026-12-03T16:35:17Z",
       "firstSeenIn": "9947828"
+    },
+    {
+      "modelId": "openai.gpt-6-sol",
+      "variantId": null,
+      "postId": "2d0d2i1nzxh",
+      "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "publishedAt": "2026-12-08T08:00:00Z",
+      "dateOnly": false,
+      "company": "OpenAI",
+      "source": "News",
+      "method": "auto",
+      "alias": "gpt-6 sol",
+      "firstSeenAt": "2026-12-09T04:48:03Z",
+      "firstSeenIn": "b7aa369"
     },
     {
       "modelId": "openai.gpt-oss-1",
