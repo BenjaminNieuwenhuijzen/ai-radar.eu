@@ -527,6 +527,36 @@
       "firstSeenIn": "b7aa369"
     },
     {
+      "modelId": "anthropic.claude-mythos-5",
+      "variantId": null,
+      "postId": "26isk10jwfi",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeWhWYjIzZ1gzaVlneXpRRzB3SVczdnRSbFZJZkx2LUsyT0JPTGM2Vk02ZEF0aXZzb0JIUE5OVmFuamlwR0Rfc3V6R1otM0JSb0lpVW5CVHc0OVA2ai02amc4anZNdC1RVWFrMjA1eFZmMGdvSFc0MHVpR0FUVW1EenFxb3ZxaDNwTlBHQ3Q5RE5oU09SWTdBRW13?oc=5",
+      "title": "Kimi K3.1 Pro Matches Claude Mythos 5 in AISI Cyber Tests",
+      "publishedAt": "2026-12-09T17:41:24Z",
+      "dateOnly": false,
+      "company": "Moonshot AI (Kimi)",
+      "source": "shattered.io",
+      "method": "auto",
+      "alias": "claude mythos 5",
+      "firstSeenAt": "2026-12-09T21:00:03Z",
+      "firstSeenIn": "7f6e045"
+    },
+    {
+      "modelId": "anthropic.claude-mythos-5",
+      "variantId": null,
+      "postId": "2eiv964bn7p",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5YOHBsdTF5RXhVbTZQNjcwdkhmTnJ1d0hOSV9KSEt6VGpGRFhPdHE1ZnNVei1VR19vMFA3VFMzTE1qVzBLbERKN1pydlFVVlctYjZkODk4ck9RLVBLdWlNb1QzWmRkdlJ0eHRfcjQtQ01OQQ?oc=5",
+      "title": "UK AISI Says Open-Weight Kimi K3.1 Pro Matches Claude Mythos 5 on New Cyber Ranges",
+      "publishedAt": "2026-12-09T18:17:59Z",
+      "dateOnly": false,
+      "company": "Moonshot AI (Kimi)",
+      "source": "CASRAI",
+      "method": "auto",
+      "alias": "claude mythos 5",
+      "firstSeenAt": "2026-12-09T21:00:03Z",
+      "firstSeenIn": "7f6e045"
+    },
+    {
       "modelId": "anthropic.claude-mythos-5-2",
       "variantId": null,
       "postId": "1cn5yzeii0d",
@@ -6510,6 +6540,36 @@
       "alias": "kimi k3.1 pro",
       "firstSeenAt": "2026-12-09T04:48:03Z",
       "firstSeenIn": "b7aa369"
+    },
+    {
+      "modelId": "moonshot.kimi-k3-1-pro",
+      "variantId": null,
+      "postId": "26isk10jwfi",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeWhWYjIzZ1gzaVlneXpRRzB3SVczdnRSbFZJZkx2LUsyT0JPTGM2Vk02ZEF0aXZzb0JIUE5OVmFuamlwR0Rfc3V6R1otM0JSb0lpVW5CVHc0OVA2ai02amc4anZNdC1RVWFrMjA1eFZmMGdvSFc0MHVpR0FUVW1EenFxb3ZxaDNwTlBHQ3Q5RE5oU09SWTdBRW13?oc=5",
+      "title": "Kimi K3.1 Pro Matches Claude Mythos 5 in AISI Cyber Tests",
+      "publishedAt": "2026-12-09T17:41:24Z",
+      "dateOnly": false,
+      "company": "Moonshot AI (Kimi)",
+      "source": "shattered.io",
+      "method": "auto",
+      "alias": "kimi k3.1 pro",
+      "firstSeenAt": "2026-12-09T21:00:03Z",
+      "firstSeenIn": "7f6e045"
+    },
+    {
+      "modelId": "moonshot.kimi-k3-1-pro",
+      "variantId": null,
+      "postId": "2eiv964bn7p",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5YOHBsdTF5RXhVbTZQNjcwdkhmTnJ1d0hOSV9KSEt6VGpGRFhPdHE1ZnNVei1VR19vMFA3VFMzTE1qVzBLbERKN1pydlFVVlctYjZkODk4ck9RLVBLdWlNb1QzWmRkdlJ0eHRfcjQtQ01OQQ?oc=5",
+      "title": "UK AISI Says Open-Weight Kimi K3.1 Pro Matches Claude Mythos 5 on New Cyber Ranges",
+      "publishedAt": "2026-12-09T18:17:59Z",
+      "dateOnly": false,
+      "company": "Moonshot AI (Kimi)",
+      "source": "CASRAI",
+      "method": "auto",
+      "alias": "kimi k3.1 pro",
+      "firstSeenAt": "2026-12-09T21:00:03Z",
+      "firstSeenIn": "7f6e045"
     },
     {
       "modelId": "nvidia.nemotron-3-5-lightning",
