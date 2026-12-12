@@ -1992,6 +1992,20 @@
       "provenance": "primary",
       "availability": "unknown",
       "notes": "Known only from OpenAI's own news feed as listed on AI Radar (title, link and date). The page itself was not opened when the record was written, so the daily source check has to confirm it."
+    },
+    {
+      "id": "src.openai.gpt-6-3-astra-announcement",
+      "type": "announcement",
+      "title": "Introducing GPT‑6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "publisher": "OpenAI",
+      "publisherOrgId": "openai",
+      "publishedAt": {
+        "value": "2026-12-11"
+      },
+      "provenance": "primary",
+      "availability": "unknown",
+      "notes": "Known only from OpenAI's own news feed as listed on AI Radar (title, link and date). The page itself was not opened when the record was written, so the daily source check has to confirm it."
     }
   ]
 }
