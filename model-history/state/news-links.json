@@ -3077,6 +3077,36 @@
       "firstSeenIn": "8302da8"
     },
     {
+      "modelId": "deepseek.deepseek-v4-1-flash",
+      "variantId": null,
+      "postId": "vlfoiahcq2",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBoSDJCYnd5RTNEUHZnNXVRc2Z1MEZ4M0t6eFBRUG56QWZjVkY1cVRDT2h4NGRQTGZybG1xYzF6MkxGOE81cTF6Yl9zSTVqckNPcEtoQjlLYkl6RVFHY01hRTJKcVdHeWg5eHYyVDNjdWg2ZVlVQUZDVUZSdw?oc=5",
+      "title": "How to Use DeepSeek V4.1 Flash 1214 Free: Limits and Errors",
+      "publishedAt": "2026-12-16T14:22:56Z",
+      "dateOnly": false,
+      "company": "DeepSeek",
+      "source": "OrcaRouter",
+      "method": "auto",
+      "alias": "deepseek v4.1 flash",
+      "firstSeenAt": "2026-12-16T17:15:41Z",
+      "firstSeenIn": "c35fa96"
+    },
+    {
+      "modelId": "deepseek.deepseek-v4-1-flash",
+      "variantId": null,
+      "postId": "jiels4rp8s",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQb1FGbDBTMVB6V0JIY2lvQlNSZUo2cHB3Z3AyWGpqaFo4Ym9rczBhU2Y5bmNCSUp1Z0VwRzdrRDJrWFVRTFdKd2RKSXlFc21MSUMwUUFuOEFKRHdCbE5FRUd4Q0xoYlBTdWtxMGRUYXhWR0ZfbnpGbFR3c1g1VURSZA?oc=5",
+      "title": "DeepSeek V4.1 Flash 1214: First on KernelBench CUDA, #1 Open-Weight",
+      "publishedAt": "2026-12-16T16:54:30Z",
+      "dateOnly": false,
+      "company": "DeepSeek",
+      "source": "OrcaRouter",
+      "method": "auto",
+      "alias": "deepseek v4.1 flash",
+      "firstSeenAt": "2026-12-16T17:15:41Z",
+      "firstSeenIn": "c35fa96"
+    },
+    {
       "modelId": "deepseek.deepseek-v4-flash-vision-exp",
       "variantId": null,
       "postId": "2878bgrt01m",
@@ -4245,6 +4275,21 @@
       "alias": "gemini 4 neon",
       "firstSeenAt": "2026-12-08T05:02:12Z",
       "firstSeenIn": "a77568e"
+    },
+    {
+      "modelId": "google.gemini-4-neon",
+      "variantId": null,
+      "postId": "rb93sr93pp",
+      "link": "https://cloud.google.com/blog/topics/developers-practitioners/run-swarm-and-orchestrator-in-antigravity-as-a-team/",
+      "title": "Run Swarm and Orchestrator in Google Antigravity as a team",
+      "publishedAt": "2026-12-16T17:00:00Z",
+      "dateOnly": false,
+      "company": "Google (AI & DeepMind)",
+      "source": "Cloud AI",
+      "method": "auto",
+      "alias": "gemini 4 neon",
+      "firstSeenAt": "2026-12-16T17:15:41Z",
+      "firstSeenIn": "c35fa96"
     },
     {
       "modelId": "google.gemma-4",
@@ -7590,6 +7635,36 @@
       "alias": "kimi k3.1 pro",
       "firstSeenAt": "2026-12-16T05:58:48Z",
       "firstSeenIn": "8302da8"
+    },
+    {
+      "modelId": "moonshot.kimi-k3-1-pro",
+      "variantId": null,
+      "postId": "27fuor4q1ug",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9lVHBvUzZ4ZElDbTVxSlE1cnRWeVBhOXR0MnFOOVNvSWZUR2QzdU4ycXV4bm1fLW43SjhmcGk3eXA3clFGSkJPVkwzUnJoODBfNXFzNVFycENUVmsxWWUwSUtRT1NoT0c4VG1xdUVWSDl4dw?oc=5",
+      "title": "OrcaCyber Kimi K3.1 Pro Price: Input Up 25% to $2.50",
+      "publishedAt": "2026-12-16T14:23:01Z",
+      "dateOnly": false,
+      "company": "Moonshot AI (Kimi)",
+      "source": "OrcaRouter",
+      "method": "auto",
+      "alias": "kimi k3.1 pro",
+      "firstSeenAt": "2026-12-16T17:15:41Z",
+      "firstSeenIn": "c35fa96"
+    },
+    {
+      "modelId": "moonshot.kimi-k3-1-pro",
+      "variantId": null,
+      "postId": "18b9w5vf0g6",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9FSHZBUnNiTTZFZ1huWDc3b2VBeGpHd3hUQi1yRW1PcnJFeFVmXzQ3VUNwWTQzM0JMRFJIcERsS095ZWxrOGJkdTFwdUdfOWlUaC1JbVF2Y21tSE1jc2U1VTMwT3N4Qm5sc3MxUHU1WmU?oc=5",
+      "title": "Gemini Titanium vs Kimi K3.1 Pro: Gated vs Open Cyber",
+      "publishedAt": "2026-12-16T16:51:15Z",
+      "dateOnly": false,
+      "company": "Moonshot AI (Kimi)",
+      "source": "OrcaRouter",
+      "method": "auto",
+      "alias": "kimi k3.1 pro",
+      "firstSeenAt": "2026-12-16T17:15:41Z",
+      "firstSeenIn": "c35fa96"
     },
     {
       "modelId": "nvidia.nemotron-3-5-lightning",
