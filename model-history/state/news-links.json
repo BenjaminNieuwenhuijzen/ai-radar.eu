@@ -3107,6 +3107,21 @@
       "firstSeenIn": "c35fa96"
     },
     {
+      "modelId": "deepseek.deepseek-v4-1-flash",
+      "variantId": null,
+      "postId": "1hu4mngsj5f",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA4eGZ4MTRpNjFRbXpEM3ZvNXpZcW1ZQkROVWNwZjhXaUtad3g2YndlbHJDdDgxamlFaGd2TnduR3dSQzNkX3BfdEJBVnZZZDhlYk1mdU5rdmREcE4xZ2NZOVlDUFV5V19yS2NneFNzZUFKQXJBb0E?oc=5",
+      "title": "Hydra 1 Flash vs DeepSeek V4.1 Flash: Open-Weight Split",
+      "publishedAt": "2026-12-16T21:12:02Z",
+      "dateOnly": false,
+      "company": "DeepSeek",
+      "source": "OrcaRouter",
+      "method": "auto",
+      "alias": "deepseek v4.1 flash",
+      "firstSeenAt": "2026-12-17T00:05:55Z",
+      "firstSeenIn": "1f182eb"
+    },
+    {
       "modelId": "deepseek.deepseek-v4-flash-vision-exp",
       "variantId": null,
       "postId": "2878bgrt01m",
@@ -8505,6 +8520,21 @@
       "alias": "gpt-6.3 astra",
       "firstSeenAt": "2026-12-14T14:06:08Z",
       "firstSeenIn": "7a64109"
+    },
+    {
+      "modelId": "openai.gpt-6-3-astra",
+      "variantId": null,
+      "postId": "2d885ksp6bi",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE00dmNPQVFwVGRuTXB4SkxaQ3FTYzhnOE1sT25GY09xenYxMVN5ZFB0cXQ3NXYyYmdkczhvTFo2VE4wS0dHaWY1TzNNVTZFYl9wdHhMUHg0WjJmTzVlSXpSOFJrdmxwQQ?oc=5",
+      "title": "GPT-6.3 Astra vs Kimi K4: A Matchup Without a Model",
+      "publishedAt": "2026-12-14T00:40:50Z",
+      "dateOnly": false,
+      "company": "Moonshot AI (Kimi)",
+      "source": "OrcaRouter",
+      "method": "auto",
+      "alias": "gpt-6.3 astra",
+      "firstSeenAt": "2026-12-17T00:05:55Z",
+      "firstSeenIn": "1f182eb"
     },
     {
       "modelId": "openai.gpt-6-3-astra",
