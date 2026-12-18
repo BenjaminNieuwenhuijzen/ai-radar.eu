@@ -92,6 +92,21 @@
       "firstSeenIn": "df6ed39"
     },
     {
+      "modelId": "anthropic.claude-fable-5",
+      "variantId": null,
+      "postId": "kimbbrxs7x",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMzJwbzdWVV9fM1ZiRUZoNDNZVUtGQy1mSkdvSVNBcDZjeFpkendNSTI4M2lmUWNLbFBGZzRnQlBod0g4bGIxdjRHNWMtaURGN0tGa1oyaHY3eXVtYjlZaU5hdHVSYWJqZFlGRW5Wdkg0XzFTVlc4QnRrbXUyaGhua24zODZSUFljRllNa1NB?oc=5",
+      "title": "Epoch AI finds Kimi K3 and GLM-5.3 write most like Claude Fable 5",
+      "publishedAt": "2026-12-18T19:11:04Z",
+      "dateOnly": false,
+      "company": "Moonshot AI (Kimi)",
+      "source": "MLQ.ai",
+      "method": "auto",
+      "alias": "claude fable 5",
+      "firstSeenAt": "2026-12-18T23:44:31Z",
+      "firstSeenIn": "3ecbc57"
+    },
+    {
       "modelId": "anthropic.claude-fable-5-1",
       "variantId": null,
       "postId": "ng6hztjcx5",
@@ -3182,6 +3197,21 @@
       "firstSeenIn": "fee3113"
     },
     {
+      "modelId": "deepseek.deepseek-v4-1-flash",
+      "variantId": null,
+      "postId": "2cfa9h4tkze",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVUtKTHFNVlZraENWWE1OTmhPMEcwZTVDcG1WbHE0NGdFcTVsUVNLYmtVYnd0a0pfTVhWbVFGcHF0SEJEYTk2UkZ2QnJreHlqZExEcGN3U3hrT19LN2EtUHVZT2haZGNGZkEtMG1NMG4zOURVbVEtdE45YTNiaGJWbUQybE5vWXEzSWF1dGpGYU5INlVoZFZLU0JMWQ?oc=5",
+      "title": "Run DeepSeek V4.1 Flash on AMD Ryzen™ AI Max PRO 400 Series Agentic PCs",
+      "publishedAt": "2026-12-18T20:03:41Z",
+      "dateOnly": false,
+      "company": "DeepSeek",
+      "source": "AMD",
+      "method": "auto",
+      "alias": "deepseek v4.1 flash",
+      "firstSeenAt": "2026-12-18T23:44:31Z",
+      "firstSeenIn": "3ecbc57"
+    },
+    {
       "modelId": "deepseek.deepseek-v4-flash-vision-exp",
       "variantId": null,
       "postId": "2878bgrt01m",
@@ -5265,6 +5295,51 @@
       "alias": "kimi k3",
       "firstSeenAt": "2026-12-17T05:53:39Z",
       "firstSeenIn": "9dec0a5"
+    },
+    {
+      "modelId": "moonshot.kimi-k3",
+      "variantId": null,
+      "postId": "bu3qg6aack",
+      "link": "https://openai.com/index/faster-inference-with-etched",
+      "title": "From better models to faster inference with Etched",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "dateOnly": true,
+      "company": "OpenAI",
+      "source": "News",
+      "method": "auto",
+      "alias": "kimi-k3",
+      "firstSeenAt": "2026-12-18T23:44:31Z",
+      "firstSeenIn": "3ecbc57"
+    },
+    {
+      "modelId": "moonshot.kimi-k3",
+      "variantId": null,
+      "postId": "kimbbrxs7x",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMzJwbzdWVV9fM1ZiRUZoNDNZVUtGQy1mSkdvSVNBcDZjeFpkendNSTI4M2lmUWNLbFBGZzRnQlBod0g4bGIxdjRHNWMtaURGN0tGa1oyaHY3eXVtYjlZaU5hdHVSYWJqZFlGRW5Wdkg0XzFTVlc4QnRrbXUyaGhua24zODZSUFljRllNa1NB?oc=5",
+      "title": "Epoch AI finds Kimi K3 and GLM-5.3 write most like Claude Fable 5",
+      "publishedAt": "2026-12-18T19:11:04Z",
+      "dateOnly": false,
+      "company": "Moonshot AI (Kimi)",
+      "source": "MLQ.ai",
+      "method": "auto",
+      "alias": "kimi k3",
+      "firstSeenAt": "2026-12-18T23:44:31Z",
+      "firstSeenIn": "3ecbc57"
+    },
+    {
+      "modelId": "moonshot.kimi-k3",
+      "variantId": null,
+      "postId": "2gcjg3u46ad",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5aWjNKMjJNX2J4VUN1b2hoZEQ5dWpRQVBkR2EtUmpCT1drWVBYSHd3WG9YREdOZFF2S1U3cjZSLWZ2eG5sMktmOTF4dVFxclVGaGZ6NWxNZk4tTW1ZZlNIYWRfVUUxUlcxZ2xZUzBXNUFDR0JMRXVv?oc=5",
+      "title": "OpenAI and Etched say AI models optimized a Kimi-K3 kernel to 97% of roofline in 28 hours",
+      "publishedAt": "2026-12-18T22:39:36Z",
+      "dateOnly": false,
+      "company": "Moonshot AI (Kimi)",
+      "source": "Crypto Briefing",
+      "method": "auto",
+      "alias": "kimi-k3",
+      "firstSeenAt": "2026-12-18T23:44:31Z",
+      "firstSeenIn": "3ecbc57"
     },
     {
       "modelId": "moonshot.kimi-k3-1-pro",
@@ -8655,6 +8730,21 @@
       "alias": "gpt-6.3 astra",
       "firstSeenAt": "2026-12-11T23:31:19Z",
       "firstSeenIn": "6667d90"
+    },
+    {
+      "modelId": "openai.gpt-6-3-astra",
+      "variantId": null,
+      "postId": "1ew09gu05fs",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9fMDduR3hjZksxb3lpSzRBaUxEeUNYSERodmVoemVncXAxd0NNcGNlRzRGTElDNW1RR2xCbHQzSE1IUHJsaGJwa1FfQ0hIUXI0YmtpeENuOXBRV1VPOUo4RzBIMzJmZHBWWmc?oc=5",
+      "title": "GPT-6.3 Astra مقابل Kimi K4: مواجهة بلا نموذج",
+      "publishedAt": "2026-12-14T00:40:50Z",
+      "dateOnly": false,
+      "company": "Moonshot AI (Kimi)",
+      "source": "OrcaRouter",
+      "method": "auto",
+      "alias": "gpt-6.3 astra",
+      "firstSeenAt": "2026-12-18T23:44:31Z",
+      "firstSeenIn": "3ecbc57"
     },
     {
       "modelId": "openai.gpt-6-3-astra",
