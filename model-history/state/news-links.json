@@ -362,6 +362,21 @@
       "firstSeenIn": "c4b82d5"
     },
     {
+      "modelId": "anthropic.claude-haiku-5-5",
+      "variantId": null,
+      "postId": "v4d5pzif2b",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFByTnliWmszMUM1ZjJKWUROaVJ1ZUlabDJMSnNrbzNjQmxaNk5jUURvNmxKTjhvM3FhaWoxeGFnY1pnX282RXh1QVJ2SFM3OVJ3SHczZUhCOE41WkVvcDctQkZnUVZSTFZycFc3X3l1d0dkd0hRX0Zn?oc=5",
+      "title": "DeepSeek-V4.1-Flash-1214 vs. Claude Haiku 5.5: One wins again at a third of the cost",
+      "publishedAt": "2026-12-18T16:30:18Z",
+      "dateOnly": false,
+      "company": "DeepSeek",
+      "source": "The New Stack",
+      "method": "auto",
+      "alias": "claude haiku 5.5",
+      "firstSeenAt": "2026-12-18T18:56:32Z",
+      "firstSeenIn": "cd777a7"
+    },
+    {
       "modelId": "anthropic.claude-mythos-5",
       "variantId": null,
       "postId": "23oi8ei3zel",
@@ -8730,6 +8745,21 @@
       "alias": "gpt-6.3 astra",
       "firstSeenAt": "2026-12-17T19:01:51Z",
       "firstSeenIn": "f175dba"
+    },
+    {
+      "modelId": "openai.gpt-6-3-astra",
+      "variantId": null,
+      "postId": "1856dp9i8pt",
+      "link": "https://www.youtube.com/shorts/-R7LTOhCTrg",
+      "title": "How GPT-6.3 Astra catches bugs across files",
+      "publishedAt": "2026-12-18T18:00:34Z",
+      "dateOnly": false,
+      "company": "OpenAI",
+      "source": "YouTube",
+      "method": "auto",
+      "alias": "gpt-6.3 astra",
+      "firstSeenAt": "2026-12-18T18:56:32Z",
+      "firstSeenIn": "cd777a7"
     },
     {
       "modelId": "openai.gpt-6-astra",
