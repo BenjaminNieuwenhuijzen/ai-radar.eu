@@ -3227,6 +3227,21 @@
       "firstSeenIn": "e732f9b"
     },
     {
+      "modelId": "deepseek.deepseek-v4-1-flash",
+      "variantId": null,
+      "postId": "1qh2k5udxis",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVE42ODFXeWZkU1FyZmFaeG5mdTR6QnpjejFIZVFhVkRobHNoQjMydEVWRk0tQVhzS003WXFScHBEaUdLN0k1Q3hMOUFYZHBHVTg3MU0wbDAwa0MxS0ROMk4tV28tUUxtVG1ZN2RsTXZzakpfZWluLWpQcDhrOE02UHE2MDNSbFkyeDRRNWhXRXRMNGlUTlE?oc=5",
+      "title": "DeepSeek V4.1 Flash (1214) takes the open-weights crown from Kimi K3.1 Pro",
+      "publishedAt": "2026-12-19T06:35:27Z",
+      "dateOnly": false,
+      "company": "DeepSeek",
+      "source": "Buttondown",
+      "method": "auto",
+      "alias": "deepseek v4.1 flash",
+      "firstSeenAt": "2026-12-19T12:08:34Z",
+      "firstSeenIn": "49d4c22"
+    },
+    {
       "modelId": "deepseek.deepseek-v4-flash-vision-exp",
       "variantId": null,
       "postId": "2878bgrt01m",
@@ -5355,6 +5370,36 @@
       "alias": "kimi-k3",
       "firstSeenAt": "2026-12-18T23:44:31Z",
       "firstSeenIn": "3ecbc57"
+    },
+    {
+      "modelId": "moonshot.kimi-k3",
+      "variantId": null,
+      "postId": "10yr9ucq4kn",
+      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE16RmZGVWNpelhoaGVYV3lJRk14XzdpRk5KQWlvcWlGcUhYdWhkcUpBSEZlNURDcUxGcDFELVpXcFpBZw?oc=5",
+      "title": "OpenAI says its models built and tuned a Kimi-K3 kernel in 28 hours, reaching 97% of its estimated ceiling",
+      "publishedAt": "2026-12-19T02:17:32Z",
+      "dateOnly": false,
+      "company": "Moonshot AI (Kimi)",
+      "source": "Digg",
+      "method": "auto",
+      "alias": "kimi-k3",
+      "firstSeenAt": "2026-12-19T12:08:34Z",
+      "firstSeenIn": "49d4c22"
+    },
+    {
+      "modelId": "moonshot.kimi-k3",
+      "variantId": null,
+      "postId": "h8s6805oj0",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQa0lodEY5N2J0ZUhFbTVmbjdPaFRiZ2wyTE84Mk54ZnN5WWJGWVhXcFQ4UzVyX3Z3aGlMVHMzdVVEYWVFWkM0b25CU3FzdUVvQ3ZuTG5Md2Z4NmpyNnQ5SmxWRndfamFGdjFmeUhZTEZIZFJRSVFlZDBPc21sV1hfdjF0cldkM01VTnhoamxEdF9Ub3hBSTBkVS1wbGZ1UnJlTFBCZ1RKT2drWlBzb2JBdTNCZEM0YTRPSWJQeW1vVml3U2EtbldrMFl3?oc=5",
+      "title": "Etched and OpenAI Collaborate to Write Kimi-K3 Operator in 28 Hours",
+      "publishedAt": "2026-12-19T03:15:00Z",
+      "dateOnly": false,
+      "company": "Moonshot AI (Kimi)",
+      "source": "TradingView",
+      "method": "auto",
+      "alias": "kimi-k3",
+      "firstSeenAt": "2026-12-19T12:08:34Z",
+      "firstSeenIn": "49d4c22"
     },
     {
       "modelId": "moonshot.kimi-k3-1-pro",
@@ -7935,6 +7980,36 @@
       "alias": "kimi k3.1 pro",
       "firstSeenAt": "2026-12-19T05:14:04Z",
       "firstSeenIn": "e732f9b"
+    },
+    {
+      "modelId": "moonshot.kimi-k3-1-pro",
+      "variantId": null,
+      "postId": "1qh2k5udxis",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVE42ODFXeWZkU1FyZmFaeG5mdTR6QnpjejFIZVFhVkRobHNoQjMydEVWRk0tQVhzS003WXFScHBEaUdLN0k1Q3hMOUFYZHBHVTg3MU0wbDAwa0MxS0ROMk4tV28tUUxtVG1ZN2RsTXZzakpfZWluLWpQcDhrOE02UHE2MDNSbFkyeDRRNWhXRXRMNGlUTlE?oc=5",
+      "title": "DeepSeek V4.1 Flash (1214) takes the open-weights crown from Kimi K3.1 Pro",
+      "publishedAt": "2026-12-19T06:35:27Z",
+      "dateOnly": false,
+      "company": "DeepSeek",
+      "source": "Buttondown",
+      "method": "auto",
+      "alias": "kimi k3.1 pro",
+      "firstSeenAt": "2026-12-19T12:08:34Z",
+      "firstSeenIn": "49d4c22"
+    },
+    {
+      "modelId": "moonshot.kimi-k3-1-pro",
+      "variantId": null,
+      "postId": "1ls4c4w5ojz",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1mLVFsZ2l2RTFfQXZfekFrN0U0dllFQ0YtUzYtOVpJVlNHUERDOVJoZlhXajJRdTRZYlVMX2o2T1RIc0NydFAzcC1mMHZvQUxUS082cjNwdzlFbjRFbEktV2pVWQ?oc=5",
+      "title": "Kimi K3.1 Pro vs. Antivirus: How Did It Finish the Attack?",
+      "publishedAt": "2026-12-19T09:07:05Z",
+      "dateOnly": false,
+      "company": "Moonshot AI (Kimi)",
+      "source": "Gridinsoft",
+      "method": "auto",
+      "alias": "kimi k3.1 pro",
+      "firstSeenAt": "2026-12-19T12:08:34Z",
+      "firstSeenIn": "49d4c22"
     },
     {
       "modelId": "nvidia.nemotron-3-5-lightning",
