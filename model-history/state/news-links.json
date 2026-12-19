@@ -3212,6 +3212,21 @@
       "firstSeenIn": "3ecbc57"
     },
     {
+      "modelId": "deepseek.deepseek-v4-1-flash",
+      "variantId": null,
+      "postId": "1v0zsl8lsw4",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSGV6Y0poVmdMLWlxTmQzRGF3Yko3dC1CRUNRMndvMGdsdUYwQndfcjhvY191M2ZIdUd0RXpiTVU3NUVRTVZnS1U3aFFFbkhLWUNLclRNWnhhTWRCUEg5cWlRQmNwN0lic2kyYzYweVBkZGZiYkVxSjJtNTNjdzZwUllESTMtRnk5M0RyWE13?oc=5",
+      "title": "Tokedex Adds GPT-6.3 Astra and DeepSeek V4.1 Flash 1214",
+      "publishedAt": "2026-12-19T04:00:57Z",
+      "dateOnly": false,
+      "company": "DeepSeek",
+      "source": "remio",
+      "method": "auto",
+      "alias": "deepseek v4.1 flash",
+      "firstSeenAt": "2026-12-19T05:14:04Z",
+      "firstSeenIn": "e732f9b"
+    },
+    {
       "modelId": "deepseek.deepseek-v4-flash-vision-exp",
       "variantId": null,
       "postId": "2878bgrt01m",
@@ -7907,6 +7922,21 @@
       "firstSeenIn": "a59fa4b"
     },
     {
+      "modelId": "moonshot.kimi-k3-1-pro",
+      "variantId": null,
+      "postId": "aqux8sssip",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE50NnhLb1VaN2RvZFFpa3ZlT1VfeGs4TTRiVU1jS0JZZFJVMEZyelpadW5fNUVsWERZQ2J6bEs2LWRKRnhCdnJLLTRJdjlTSWg2UmtpUnFJaENkbXRTWlZjeVhvTFNMQk13aU50aHpHci10ajF3U3hoY1N3?oc=5",
+      "title": "Kimi K3.1 Pro Reportedly Ties Claude 5.5",
+      "publishedAt": "2026-12-18T17:13:00Z",
+      "dateOnly": false,
+      "company": "Moonshot AI (Kimi)",
+      "source": "remio",
+      "method": "auto",
+      "alias": "kimi k3.1 pro",
+      "firstSeenAt": "2026-12-19T05:14:04Z",
+      "firstSeenIn": "e732f9b"
+    },
+    {
       "modelId": "nvidia.nemotron-3-5-lightning",
       "variantId": null,
       "postId": "llxbmn8ygy",
@@ -8055,6 +8085,21 @@
       "alias": "gpt-5.5",
       "firstSeenAt": "2026-10-19T19:57:32Z",
       "firstSeenIn": "cab022b"
+    },
+    {
+      "modelId": "openai.gpt-5-5",
+      "variantId": null,
+      "postId": "421pfka6o0",
+      "link": "https://openai.com/business/customer-stories/qodo",
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "dateOnly": true,
+      "company": "OpenAI",
+      "source": "News",
+      "method": "auto",
+      "alias": "gpt-5.5",
+      "firstSeenAt": "2026-12-19T05:14:04Z",
+      "firstSeenIn": "e732f9b"
     },
     {
       "modelId": "openai.gpt-5-6-luna",
@@ -8850,6 +8895,36 @@
       "alias": "gpt-6.3 astra",
       "firstSeenAt": "2026-12-18T18:56:32Z",
       "firstSeenIn": "cd777a7"
+    },
+    {
+      "modelId": "openai.gpt-6-3-astra",
+      "variantId": null,
+      "postId": "ulu3bo7g06",
+      "link": "https://www.youtube.com/watch?v=2Lx_Bgd7ILo",
+      "title": "What’s new with GPT-6.3 Astra?",
+      "publishedAt": "2026-12-18T23:37:19Z",
+      "dateOnly": false,
+      "company": "OpenAI",
+      "source": "YouTube",
+      "method": "auto",
+      "alias": "gpt-6.3 astra",
+      "firstSeenAt": "2026-12-19T05:14:04Z",
+      "firstSeenIn": "e732f9b"
+    },
+    {
+      "modelId": "openai.gpt-6-3-astra",
+      "variantId": null,
+      "postId": "1v0zsl8lsw4",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSGV6Y0poVmdMLWlxTmQzRGF3Yko3dC1CRUNRMndvMGdsdUYwQndfcjhvY191M2ZIdUd0RXpiTVU3NUVRTVZnS1U3aFFFbkhLWUNLclRNWnhhTWRCUEg5cWlRQmNwN0lic2kyYzYweVBkZGZiYkVxSjJtNTNjdzZwUllESTMtRnk5M0RyWE13?oc=5",
+      "title": "Tokedex Adds GPT-6.3 Astra and DeepSeek V4.1 Flash 1214",
+      "publishedAt": "2026-12-19T04:00:57Z",
+      "dateOnly": false,
+      "company": "DeepSeek",
+      "source": "remio",
+      "method": "auto",
+      "alias": "gpt-6.3 astra",
+      "firstSeenAt": "2026-12-19T05:14:04Z",
+      "firstSeenIn": "e732f9b"
     },
     {
       "modelId": "openai.gpt-6-astra",
