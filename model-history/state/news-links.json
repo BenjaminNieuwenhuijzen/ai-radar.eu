@@ -107,6 +107,21 @@
       "firstSeenIn": "3ecbc57"
     },
     {
+      "modelId": "anthropic.claude-fable-5",
+      "variantId": null,
+      "postId": "hebo47cgi7",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMF9zQ1ZkcUZrSmY2RUlFOWJEZ29tTW9UQTVsSElBbV85Ym9TbWJHNGFqNzV4dl9Kc0NpdktUR3dkMUlHU0hXM0lBRnN0MzE4RjZaTHQzV3A5cGJFbVU1ZzVZOGVteXB3cHlXUTZoazJ6WE0yaTB2eVFZQ2FGbXFod3Z4V2pKb19BY1phNw?oc=5",
+      "title": "Epoch: Kimi K3 and GLM-5.3 Write Most Like Claude Fable 5",
+      "publishedAt": "2026-12-19T17:31:01Z",
+      "dateOnly": false,
+      "company": "Moonshot AI (Kimi)",
+      "source": "FourWeekMBA",
+      "method": "auto",
+      "alias": "claude fable 5",
+      "firstSeenAt": "2026-12-19T21:19:37Z",
+      "firstSeenIn": "29f9444"
+    },
+    {
       "modelId": "anthropic.claude-fable-5-1",
       "variantId": null,
       "postId": "ng6hztjcx5",
@@ -3272,6 +3287,36 @@
       "firstSeenIn": "49d4c22"
     },
     {
+      "modelId": "deepseek.deepseek-v4-1-flash",
+      "variantId": null,
+      "postId": "nletry650r",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTGZqSXBwTXNNNkJuTThiOXQyaFhfcUFhLUp3cmJkbmRQSC1obTNKbTdxTG9ReUNDRVJtNVRrQTZMcXN1YkxNcTlmTmhlSkNpcGdlQUpPSUlTSUo0ajFxWXNvTjZ0UXVyQ25qOEdRMkdEY1JEU0ZKd3NraVNQSlZkM3pkOENuQjd1enhkbUZpaw?oc=5",
+      "title": "AMD Ryzen AI Max+ PRO 495 runs DeepSeek V4.1 Flash at 32 tok/s",
+      "publishedAt": "2026-12-19T20:00:26Z",
+      "dateOnly": false,
+      "company": "DeepSeek",
+      "source": "AI Weekly",
+      "method": "auto",
+      "alias": "deepseek v4.1 flash",
+      "firstSeenAt": "2026-12-19T21:19:37Z",
+      "firstSeenIn": "29f9444"
+    },
+    {
+      "modelId": "deepseek.deepseek-v4-1-flash",
+      "variantId": null,
+      "postId": "qvp8rip5ic",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdmJLNi1lUUN4ZGVEQUdWQnluQWJGeXhZcGloY2lsU1VjUnpUcGpIU0NQWHNUY0U5SldoZ1NoVTdtb1hxSW1ZTWoybE5jVDhpZ0ZPeTVyd3pYb2Z3UmRueXBGOVR1RU9aX2xPSGtDUVpSbnVqbXA2OVc5RWlIREZRZXVCUFFhTFRqREE4VVlGQ2lUektvZ2ZKWEV6bFJFMkpX?oc=5",
+      "title": "AMD Blog: Ryzen AI Max+ PRO 495 Runs DeepSeek V4.1 Flash Locally With 192GB Unified Memory at 32 Tokens/sec",
+      "publishedAt": "2026-12-19T20:00:26Z",
+      "dateOnly": false,
+      "company": "DeepSeek",
+      "source": "AI Weekly",
+      "method": "auto",
+      "alias": "deepseek v4.1 flash",
+      "firstSeenAt": "2026-12-19T21:19:37Z",
+      "firstSeenIn": "29f9444"
+    },
+    {
       "modelId": "deepseek.deepseek-v4-flash-vision-exp",
       "variantId": null,
       "postId": "2878bgrt01m",
@@ -5445,6 +5490,21 @@
       "alias": "kimi k3",
       "firstSeenAt": "2026-12-19T17:07:15Z",
       "firstSeenIn": "b7b0c3b"
+    },
+    {
+      "modelId": "moonshot.kimi-k3",
+      "variantId": null,
+      "postId": "hebo47cgi7",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMF9zQ1ZkcUZrSmY2RUlFOWJEZ29tTW9UQTVsSElBbV85Ym9TbWJHNGFqNzV4dl9Kc0NpdktUR3dkMUlHU0hXM0lBRnN0MzE4RjZaTHQzV3A5cGJFbVU1ZzVZOGVteXB3cHlXUTZoazJ6WE0yaTB2eVFZQ2FGbXFod3Z4V2pKb19BY1phNw?oc=5",
+      "title": "Epoch: Kimi K3 and GLM-5.3 Write Most Like Claude Fable 5",
+      "publishedAt": "2026-12-19T17:31:01Z",
+      "dateOnly": false,
+      "company": "Moonshot AI (Kimi)",
+      "source": "FourWeekMBA",
+      "method": "auto",
+      "alias": "kimi k3",
+      "firstSeenAt": "2026-12-19T21:19:37Z",
+      "firstSeenIn": "29f9444"
     },
     {
       "modelId": "moonshot.kimi-k3-1-pro",
@@ -9060,6 +9120,36 @@
       "alias": "gpt-6.3 astra",
       "firstSeenAt": "2026-12-19T05:14:04Z",
       "firstSeenIn": "e732f9b"
+    },
+    {
+      "modelId": "openai.gpt-6-3-astra",
+      "variantId": null,
+      "postId": "26gf3psakys",
+      "link": "https://www.youtube.com/watch?v=rULRmRt6UT0",
+      "title": "GPT-6.3 Astra for Developers",
+      "publishedAt": "2026-12-19T17:04:35Z",
+      "dateOnly": false,
+      "company": "OpenAI",
+      "source": "YouTube",
+      "method": "auto",
+      "alias": "gpt-6.3 astra",
+      "firstSeenAt": "2026-12-19T21:19:37Z",
+      "firstSeenIn": "29f9444"
+    },
+    {
+      "modelId": "openai.gpt-6-3-astra",
+      "variantId": null,
+      "postId": "dgwspq6b6m",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWXRQVWN6VjBLSV9Kc0VuRU5tZ0tjNU1WX3lwUXYtcjV6N3JfNWFnRlMyaGMwZTNQd2Njdm1LSElPNV8wamdFV0R6U2xNMDctT2VwM3FsdEJ1Sm5rZVZDcjlpWF9YSzE1SnlCQ19yZUpBOUNwUnkxMXlReU52V3NjeVg2QjdKWUM4Vi1CaTNn?oc=5",
+      "title": "Arena: GPT-6.3 Astra Costs 39x DeepSeek Flash per Web Task",
+      "publishedAt": "2026-12-19T18:05:15Z",
+      "dateOnly": false,
+      "company": "DeepSeek",
+      "source": "FourWeekMBA",
+      "method": "auto",
+      "alias": "gpt-6.3 astra",
+      "firstSeenAt": "2026-12-19T21:19:37Z",
+      "firstSeenIn": "29f9444"
     },
     {
       "modelId": "openai.gpt-6-astra",
