@@ -1502,6 +1502,21 @@
       "firstSeenIn": "2b38415"
     },
     {
+      "modelId": "anthropic.claude-sonnet-5-5",
+      "variantId": null,
+      "postId": "7bzydul16i",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcEJJQ3pFRExRSUk4akpNUWRYRVBad080NGJDbGxhN3o3dmhxNmhqZ2xnTlVHWWhDZWJGWmpFRkhlYTN4bUgtUjhPcHZWVWMxcXdFTlZfZXlESXYxczJfR0hVUmFsV3BiakNxYXc5YjNUdWdpaWVYYVBtQ2NuNGRvc3RCcXVRdk9iN0lpTHRoM1pyM25IbGN3RWp6ay0?oc=5",
+      "title": "Gemini Helium vs Sonnet 5.5, GPT-6.2 Sol & More: Real Benchmarks",
+      "publishedAt": "2026-12-19T14:23:40Z",
+      "dateOnly": false,
+      "company": "DeepSeek",
+      "source": "Hardware Busters",
+      "method": "auto",
+      "alias": "sonnet 5.5",
+      "firstSeenAt": "2026-12-19T17:07:15Z",
+      "firstSeenIn": "b7b0c3b"
+    },
+    {
       "modelId": "cohere.aya-expanse",
       "variantId": null,
       "postId": "2evsxepgpj7",
@@ -3195,6 +3210,21 @@
       "alias": "deepseek v4.1 flash",
       "firstSeenAt": "2026-12-17T23:39:41Z",
       "firstSeenIn": "fee3113"
+    },
+    {
+      "modelId": "deepseek.deepseek-v4-1-flash",
+      "variantId": null,
+      "postId": "1i1j07994ho",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVUZpbndqdVBnd1A4OXpPdk12ZWMzUTMzY3RQMDNvSDc1Nnd4MWpTa3VONjduVm95OGpFell3MUdwZTRNVkxKVm82eW96VDJvaDhtYi1oTUtRS2t1UUpGTlJFTzJ5dTFBcGVGeVZWdEtzT24wZGcxeWJPLTktSnhBNFBwc1loOUxnemF6SFp6NHJkYjFLQ2I2Xy1rTVhNeGdUc0loV3JHSlprLVpXbjNDcHE0dWtOTDVXOS14WkI3eDJJT2tPaGIxZHNTMXMwUnNZTElN?oc=5",
+      "title": "Protoface Launches DeepSeek V4.1 Flash 1214 API With Lower Pricing for Coding Agents",
+      "publishedAt": "2026-12-17T21:08:14Z",
+      "dateOnly": false,
+      "company": "DeepSeek",
+      "source": "IndyStar",
+      "method": "auto",
+      "alias": "deepseek v4.1 flash",
+      "firstSeenAt": "2026-12-19T17:07:15Z",
+      "firstSeenIn": "b7b0c3b"
     },
     {
       "modelId": "deepseek.deepseek-v4-1-flash",
@@ -5400,6 +5430,21 @@
       "alias": "kimi-k3",
       "firstSeenAt": "2026-12-19T12:08:34Z",
       "firstSeenIn": "49d4c22"
+    },
+    {
+      "modelId": "moonshot.kimi-k3",
+      "variantId": null,
+      "postId": "9vxta3q5hi",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5GOXFQZ1dORVFkWEEtdXp2eHY5ZXFJcU9hWHdqM0t1c043RV9BSW5Bbm9IYjdRYllhNk9lZ1VwYVUxdk5RTVFzandpOUhvWjVKN3ZBOU5WcDBPX2FuOWZrbA?oc=5",
+      "title": "OpenAI hits 97% of roofline on Etched with a Kimi K3 kernel",
+      "publishedAt": "2026-12-19T04:45:24Z",
+      "dateOnly": false,
+      "company": "Moonshot AI (Kimi)",
+      "source": "Kingy AI",
+      "method": "auto",
+      "alias": "kimi k3",
+      "firstSeenAt": "2026-12-19T17:07:15Z",
+      "firstSeenIn": "b7b0c3b"
     },
     {
       "modelId": "moonshot.kimi-k3-1-pro",
@@ -8715,6 +8760,21 @@
       "alias": "gpt-6.2 sol",
       "firstSeenAt": "2026-12-14T14:06:08Z",
       "firstSeenIn": "7a64109"
+    },
+    {
+      "modelId": "openai.gpt-6-2-sol",
+      "variantId": null,
+      "postId": "7bzydul16i",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcEJJQ3pFRExRSUk4akpNUWRYRVBad080NGJDbGxhN3o3dmhxNmhqZ2xnTlVHWWhDZWJGWmpFRkhlYTN4bUgtUjhPcHZWVWMxcXdFTlZfZXlESXYxczJfR0hVUmFsV3BiakNxYXc5YjNUdWdpaWVYYVBtQ2NuNGRvc3RCcXVRdk9iN0lpTHRoM1pyM25IbGN3RWp6ay0?oc=5",
+      "title": "Gemini Helium vs Sonnet 5.5, GPT-6.2 Sol & More: Real Benchmarks",
+      "publishedAt": "2026-12-19T14:23:40Z",
+      "dateOnly": false,
+      "company": "DeepSeek",
+      "source": "Hardware Busters",
+      "method": "auto",
+      "alias": "gpt-6.2 sol",
+      "firstSeenAt": "2026-12-19T17:07:15Z",
+      "firstSeenIn": "b7b0c3b"
     },
     {
       "modelId": "openai.gpt-6-3-astra",
