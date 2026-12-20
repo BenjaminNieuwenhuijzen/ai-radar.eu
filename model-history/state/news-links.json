@@ -3332,6 +3332,51 @@
       "firstSeenIn": "6d5e9fa"
     },
     {
+      "modelId": "deepseek.deepseek-v4-1-flash",
+      "variantId": null,
+      "postId": "1afuhiedu7a",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBTcWw1amoxTzBkYVItSHhCczFUMTQ4dm1NZkp0MnRlbFExN1pGOUpicC1OSEpkZmJGc2RJSGhuX3ZQaV9vZkF0azJ2X2dOTzIyZmJublhXU1ptT1VMYnc1YzlRRXNhYkxqZE9zUXd3?oc=5",
+      "title": "AMD Says Ryzen AI Max+ PRO 495 Runs DeepSeek V4.1 Flash",
+      "publishedAt": "2026-12-19T21:45:09Z",
+      "dateOnly": false,
+      "company": "DeepSeek",
+      "source": "Emergent",
+      "method": "auto",
+      "alias": "deepseek v4.1 flash",
+      "firstSeenAt": "2026-12-20T20:06:51Z",
+      "firstSeenIn": "d6cce51"
+    },
+    {
+      "modelId": "deepseek.deepseek-v4-1-flash",
+      "variantId": null,
+      "postId": "13f5rlt3sa4",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOTIxQTBfT1V2MTBuRGwwejJ3T2V3T2NsMlZYVDhkYkxGcElIdHJScVI0Nk9oNFBmdXVNS1hhalluM2R0Yml6ZUVZOXg5SlpSR3FCM2pwVVF0bE5zU2h5RE5ubS1FUEhCV0xRSzd0ZXN0MlkwT2U3c2tvSG5xN2dHSUVoQlB0TEdxTzhlUlNPY0ttbElZbjRGUDRzZURYU2ZEeENIdWFmaEZaVHZBT1g2OXhCaWFSVms4bXdr?oc=5",
+      "title": "AMD runs DeepSeek V4.1 Flash locally on one Ryzen AI Max PRO chip",
+      "publishedAt": "2026-12-20T13:13:46Z",
+      "dateOnly": false,
+      "company": "DeepSeek",
+      "source": "MLQ.ai",
+      "method": "auto",
+      "alias": "deepseek v4.1 flash",
+      "firstSeenAt": "2026-12-20T20:06:51Z",
+      "firstSeenIn": "d6cce51"
+    },
+    {
+      "modelId": "deepseek.deepseek-v4-1-flash",
+      "variantId": null,
+      "postId": "17p7hihubfp",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUnJEQ19NVDZNVy1rSWF5Wi1xSUhVN0tORDlQVWtWYUR5dVhPaEQ0RjhCSTRET1phM3BybjZPTDh0dnRKelU3SnlMU1JPb0JkQTFwR2hHZnhka3B3LVNWMmlRZ2dTbnVqQ3FESnMtTjdKWW1fSjRCb3BwTFl6bXpYRGZWeFVFVE1lQ1pYaFIzRlh0OGRUT3ZETTNIWUVkTG8xZ3NmNU5CaXpEZ0dSYXhQaDhJUXBYOEpRaUp4ZzNEa0w2YldtUy1GbGc2QWRfdw?oc=5",
+      "title": "DeepSeek V4.1 Flash Runs on One 192GB Ryzen Chip at 32 Tokens per Second, With Nearly Half of It on an SSD",
+      "publishedAt": "2026-12-20T16:08:05Z",
+      "dateOnly": false,
+      "company": "DeepSeek",
+      "source": "Hardware Busters",
+      "method": "auto",
+      "alias": "deepseek v4.1 flash",
+      "firstSeenAt": "2026-12-20T20:06:51Z",
+      "firstSeenIn": "d6cce51"
+    },
+    {
       "modelId": "deepseek.deepseek-v4-flash-vision-exp",
       "variantId": null,
       "postId": "2878bgrt01m",
@@ -5535,6 +5580,21 @@
       "alias": "kimi-k3",
       "firstSeenAt": "2026-12-20T01:00:03Z",
       "firstSeenIn": "6d5e9fa"
+    },
+    {
+      "modelId": "moonshot.kimi-k3",
+      "variantId": null,
+      "postId": "12ejx0ug0ti",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSkxLQ3lWaG9SeDNwWTg0SGg5M2x0ZzhObEdMUXNvWDJHTVpaOUR6R1hVQ2ZNUzlDU1U1VzNPdC1QWUxyaUFPN29SUUNxNkQ4eGNYMS1zYnI1UDd4WGs0QU5WRVRSUzc5MzlaVG1TcmJXWl85a2d3RU04T08zbXhxMWhZY3NuUGFHV250cVNGWFpXRnFiczBKaVFBUQ?oc=5",
+      "title": "OpenAI Announces a Core for Kimi K3 Created by AI in 28 Hours",
+      "publishedAt": "2026-12-20T14:08:59Z",
+      "dateOnly": false,
+      "company": "Moonshot AI (Kimi)",
+      "source": "Brief IA",
+      "method": "auto",
+      "alias": "kimi k3",
+      "firstSeenAt": "2026-12-20T20:06:51Z",
+      "firstSeenIn": "d6cce51"
     },
     {
       "modelId": "moonshot.kimi-k3-1-pro",
