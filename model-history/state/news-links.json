@@ -3317,6 +3317,21 @@
       "firstSeenIn": "29f9444"
     },
     {
+      "modelId": "deepseek.deepseek-v4-1-flash",
+      "variantId": null,
+      "postId": "68385bwfhf",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE13WEhCWXFIUnhsckRXTXA5a3ZUV0JmSmstNU5xSkFZRWdvQ1pST09xR0M2ek5sS25yZEZCT055TFhneU9tMEFuN2FONmdNX2FpOTNYU2tDRE9fcGhOSS1fYnFWVnl2MnhFSEhoM0lneHQ2WGduNlVmYw?oc=5",
+      "title": "Mistral 5 Flash & Nano Vs DeepSeek V4.1 Flash",
+      "publishedAt": "2026-12-19T21:30:25Z",
+      "dateOnly": false,
+      "company": "DeepSeek",
+      "source": "theoptimist.news",
+      "method": "auto",
+      "alias": "deepseek v4.1 flash",
+      "firstSeenAt": "2026-12-20T01:00:03Z",
+      "firstSeenIn": "6d5e9fa"
+    },
+    {
       "modelId": "deepseek.deepseek-v4-flash-vision-exp",
       "variantId": null,
       "postId": "2878bgrt01m",
@@ -5505,6 +5520,21 @@
       "alias": "kimi k3",
       "firstSeenAt": "2026-12-19T21:19:37Z",
       "firstSeenIn": "29f9444"
+    },
+    {
+      "modelId": "moonshot.kimi-k3",
+      "variantId": null,
+      "postId": "1p9gdzlihxh",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORk1BbXJaWURUb2hlNFdnWlBPeDdmNUJMOGlvNktqRXplc3d6SmJTR2YtbFRwMVVWd3FxTnFPMElYVkN3YnpfYl9ZZ3BtZXR6N25fRXhsbEJLeEtXbVhZV3F0ZEVTTkJJekRDX0p3LWV0UlJwMm0wRE53ODRoTmxibHc4Mk9QdHdpaVBGM1haVXpxck5YYWZRbHNGeGwzU25GNlE?oc=5",
+      "title": "OpenAI Etched Kimi-K3 kernel: what roofline means",
+      "publishedAt": "2026-12-19T21:58:34Z",
+      "dateOnly": false,
+      "company": "Moonshot AI (Kimi)",
+      "source": "NeoTeo",
+      "method": "auto",
+      "alias": "kimi-k3",
+      "firstSeenAt": "2026-12-20T01:00:03Z",
+      "firstSeenIn": "6d5e9fa"
     },
     {
       "modelId": "moonshot.kimi-k3-1-pro",
