@@ -3392,6 +3392,36 @@
       "firstSeenIn": "9a3d07d"
     },
     {
+      "modelId": "deepseek.deepseek-v4-1-flash",
+      "variantId": null,
+      "postId": "1ds1rn54kq0",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE02S21CSUVHVVhFX2ZwVDZ3VGJmeTMzS003ZXFxYVhtbW9JZUtRR0lvTUhpblJTek5XaG1DTEVHWVFkRER1bWpGNGREZF9LTlFTUXd2a1RZWEQ4LTZFWmhHMV8wTFVkS1dFbmFTNGZCQ1RKdW5ubjg0?oc=5",
+      "title": "Ling-3.2-flash vs DeepSeek V4.1 Flash: 29 vs 38 on One Board",
+      "publishedAt": "2026-12-21T17:19:13Z",
+      "dateOnly": false,
+      "company": "DeepSeek",
+      "source": "OrcaRouter",
+      "method": "auto",
+      "alias": "deepseek v4.1 flash",
+      "firstSeenAt": "2026-12-21T23:02:49Z",
+      "firstSeenIn": "e6275f6"
+    },
+    {
+      "modelId": "deepseek.deepseek-v4-1-flash",
+      "variantId": null,
+      "postId": "2dr2621324",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAtamJ1QkNDb0U5VUpGcDlzdUd2Uk51TEY5MkNVN1NCT3JnTlNBZWdBcmE5NFdfODFib0swWDJQWllKYlBRbDFzeG9lTTZwZmc1YWdaZ2pvXzQxZFRKYXFBUlFYaDI1MkE1bmdGY0lyZGJQNHI2OFdndUNB?oc=5",
+      "title": "DeepSeek V4.1 Flash 1214 vs GPT-6.2 Sol: Tied, Half Price",
+      "publishedAt": "2026-12-21T17:29:54Z",
+      "dateOnly": false,
+      "company": "DeepSeek",
+      "source": "OrcaRouter",
+      "method": "auto",
+      "alias": "deepseek v4.1 flash",
+      "firstSeenAt": "2026-12-21T23:02:49Z",
+      "firstSeenIn": "e6275f6"
+    },
+    {
       "modelId": "deepseek.deepseek-v4-flash-vision-exp",
       "variantId": null,
       "postId": "2878bgrt01m",
@@ -9017,6 +9047,21 @@
       "firstSeenIn": "b7b0c3b"
     },
     {
+      "modelId": "openai.gpt-6-2-sol",
+      "variantId": null,
+      "postId": "2dr2621324",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAtamJ1QkNDb0U5VUpGcDlzdUd2Uk51TEY5MkNVN1NCT3JnTlNBZWdBcmE5NFdfODFib0swWDJQWllKYlBRbDFzeG9lTTZwZmc1YWdaZ2pvXzQxZFRKYXFBUlFYaDI1MkE1bmdGY0lyZGJQNHI2OFdndUNB?oc=5",
+      "title": "DeepSeek V4.1 Flash 1214 vs GPT-6.2 Sol: Tied, Half Price",
+      "publishedAt": "2026-12-21T17:29:54Z",
+      "dateOnly": false,
+      "company": "DeepSeek",
+      "source": "OrcaRouter",
+      "method": "auto",
+      "alias": "gpt-6.2 sol",
+      "firstSeenAt": "2026-12-21T23:02:49Z",
+      "firstSeenIn": "e6275f6"
+    },
+    {
       "modelId": "openai.gpt-6-3-astra",
       "variantId": null,
       "postId": "1ttsvtes0mj",
@@ -9330,6 +9375,21 @@
       "alias": "gpt-6.3 astra",
       "firstSeenAt": "2026-12-19T21:19:37Z",
       "firstSeenIn": "29f9444"
+    },
+    {
+      "modelId": "openai.gpt-6-3-astra",
+      "variantId": null,
+      "postId": "2803vff44ub",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1KODR6TnJTdWY1Q2RRUWdmdnRRSmNPZ3lSaHk2bmsxenRMNEItNjA5d1lLcnR5S3J5dVdfMTRFa21ORHY0bFRMaDdZam1vTnN6UVV5S2VUc1d6andaU2xEQXFySjF3RlJuSXR6T2pvVWowYVk?oc=5",
+      "title": "GPT-6.3 Astra vs DeepSeek V4.1 Pro: Still No Such Model",
+      "publishedAt": "2026-12-21T21:40:14Z",
+      "dateOnly": false,
+      "company": "DeepSeek",
+      "source": "OrcaRouter",
+      "method": "auto",
+      "alias": "gpt-6.3 astra",
+      "firstSeenAt": "2026-12-21T23:02:49Z",
+      "firstSeenIn": "e6275f6"
     },
     {
       "modelId": "openai.gpt-6-astra",
@@ -10500,6 +10560,21 @@
       "alias": "gpt-6 sol",
       "firstSeenAt": "2026-12-09T04:48:03Z",
       "firstSeenIn": "b7aa369"
+    },
+    {
+      "modelId": "openai.gpt-6-sol",
+      "variantId": null,
+      "postId": "10vkful011l",
+      "link": "https://www.youtube.com/watch?v=Q1ZCj4CJ8-o",
+      "title": "How Qodo uses GPT-6 to improve AI code review",
+      "publishedAt": "2026-12-21T19:00:34Z",
+      "dateOnly": false,
+      "company": "OpenAI",
+      "source": "YouTube",
+      "method": "auto",
+      "alias": "gpt-6 sol",
+      "firstSeenAt": "2026-12-21T23:02:49Z",
+      "firstSeenIn": "e6275f6"
     },
     {
       "modelId": "openai.gpt-oss-1",
