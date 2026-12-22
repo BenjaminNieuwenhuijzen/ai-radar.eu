@@ -3497,6 +3497,21 @@
       "firstSeenIn": "4dde87d"
     },
     {
+      "modelId": "deepseek.deepseek-v4-1-flash",
+      "variantId": null,
+      "postId": "2fflhl688ea",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBBZVNkNkpXcGtMY0dmeGd3TUJ3OV9FMUEyMnJmSFpNU2s4Y3pmWkUyQTJXTzFBMGtYSFVpa2ZZNGlyR2I3QUdlSmtjczVoc1h2TjZnRGVsVV9tcUNtRWw4WXd1VkpPbTVCbTg0SDJCSW80NU0?oc=5",
+      "title": "Venice offers uncensored DeepSeek V4.1 Flash variant on its private tier",
+      "publishedAt": "2026-12-22T16:47:56Z",
+      "dateOnly": false,
+      "company": "DeepSeek",
+      "source": "Crypto Briefing",
+      "method": "auto",
+      "alias": "deepseek v4.1 flash",
+      "firstSeenAt": "2026-12-22T21:29:28Z",
+      "firstSeenIn": "9665e9b"
+    },
+    {
       "modelId": "deepseek.deepseek-v4-flash-vision-exp",
       "variantId": null,
       "postId": "2878bgrt01m",
@@ -9630,6 +9645,51 @@
       "alias": "gpt-6.3 astra",
       "firstSeenAt": "2026-12-22T06:46:08Z",
       "firstSeenIn": "0de4d7b"
+    },
+    {
+      "modelId": "openai.gpt-6-3-astra",
+      "variantId": null,
+      "postId": "1kadmaq2b9b",
+      "link": "https://openai.com/index/chatgpt-financial-services-updates",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "publishedAt": "2026-12-22T19:00:00Z",
+      "dateOnly": false,
+      "company": "OpenAI",
+      "source": "News",
+      "method": "auto",
+      "alias": "gpt-6.3 astra",
+      "firstSeenAt": "2026-12-22T21:29:28Z",
+      "firstSeenIn": "9665e9b"
+    },
+    {
+      "modelId": "openai.gpt-6-3-astra",
+      "variantId": null,
+      "postId": "1vf09utnyb1",
+      "link": "https://www.youtube.com/watch?v=3Zat8CbqKqw",
+      "title": "What's new in ChatGPT for Financial Services",
+      "publishedAt": "2026-12-22T19:47:14Z",
+      "dateOnly": false,
+      "company": "OpenAI",
+      "source": "YouTube",
+      "method": "auto",
+      "alias": "gpt-6.3 astra",
+      "firstSeenAt": "2026-12-22T21:29:28Z",
+      "firstSeenIn": "9665e9b"
+    },
+    {
+      "modelId": "openai.gpt-6-3-astra",
+      "variantId": null,
+      "postId": "1maaotk13qn",
+      "link": "https://www.youtube.com/watch?v=LTjFyjJPhA0",
+      "title": "Hebbia gets the same answer in 40% fewer steps with GPT-6.3 Astra",
+      "publishedAt": "2026-12-22T19:48:07Z",
+      "dateOnly": false,
+      "company": "OpenAI",
+      "source": "YouTube",
+      "method": "auto",
+      "alias": "gpt-6.3 astra",
+      "firstSeenAt": "2026-12-22T21:29:28Z",
+      "firstSeenIn": "9665e9b"
     },
     {
       "modelId": "openai.gpt-6-astra",
