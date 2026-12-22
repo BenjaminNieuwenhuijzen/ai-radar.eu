@@ -1,0 +1,162 @@
+{
+  "schemaVersion": 1,
+  "id": "anthropic.claude-opus-5-6",
+  "coverage": "full",
+  "lastReviewedAt": "2026-12-22",
+  "slug": "claude-opus-5-6",
+  "name": "Claude Opus 5.6",
+  "aliases": [
+    {
+      "text": "Claude Opus 5.6",
+      "match": "auto"
+    },
+    {
+      "text": "Opus 5.6",
+      "match": "auto"
+    },
+    {
+      "text": "claude-opus-5-6",
+      "match": "auto"
+    }
+  ],
+  "organizations": [
+    {
+      "id": "anthropic",
+      "role": "developer",
+      "primary": true
+    }
+  ],
+  "familyId": "anthropic.claude-opus",
+  "generation": "5.6",
+  "categories": [
+    "language",
+    "multimodal",
+    "reasoning"
+  ],
+  "prominence": "standard",
+  "lifecycle": {
+    "value": "available",
+    "sources": [
+      {
+        "id": "src.anthropic.claude-opus-5-6-docs",
+        "locator": "Availability"
+      }
+    ]
+  },
+  "dates": {
+    "announced": null,
+    "released": {
+      "value": "2026-12-21",
+      "sources": [
+        {
+          "id": "src.anthropic.claude-opus-5-6-sonnet-5-6-announcement"
+        },
+        {
+          "id": "src.anthropic.claude-opus-5-6-docs",
+          "locator": "Availability: Released"
+        }
+      ]
+    },
+    "deprecated": null,
+    "retired": null
+  },
+  "relations": [
+    {
+      "type": "successor-of",
+      "target": "anthropic.claude-opus-5-5",
+      "basis": "sourced",
+      "sources": [
+        {
+          "id": "src.anthropic.claude-opus-5-6-sonnet-5-6-announcement"
+        },
+        {
+          "id": "src.anthropic.claude-opus-5-6-docs"
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "text": "Claude Opus 5.6 is a language model in Anthropic's Claude Opus line, released on 21 December 2026 on all platforms together with Claude Sonnet 5.6. Anthropic describes it as an improvement over Claude Opus 5.5 with stronger vision and spatial reasoning, and lists it for long-running agentic coding and knowledge work. Its price is unchanged from Opus 5.5.",
+    "sources": [
+      {
+        "id": "src.anthropic.claude-opus-5-6-sonnet-5-6-announcement"
+      }
+    ]
+  },
+  "changes": [
+    {
+      "id": "vision-spatial",
+      "aspect": "modality",
+      "direction": "changed",
+      "text": "Anthropic says vision and spatial reasoning are stronger than in Claude Opus 5.5.",
+      "sources": [
+        {
+          "id": "src.anthropic.claude-opus-5-6-sonnet-5-6-announcement"
+        }
+      ]
+    }
+  ],
+  "capabilities": {
+    "inputModalities": {
+      "value": [
+        "text",
+        "image"
+      ],
+      "disclosure": "official",
+      "sources": [
+        {
+          "id": "src.anthropic.claude-opus-5-6-docs",
+          "locator": "Capabilities: Input → output"
+        }
+      ]
+    },
+    "outputModalities": {
+      "value": [
+        "text"
+      ],
+      "disclosure": "official",
+      "sources": [
+        {
+          "id": "src.anthropic.claude-opus-5-6-docs",
+          "locator": "Capabilities: Input → output"
+        }
+      ]
+    },
+    "contextWindowTokens": {
+      "value": 1000000,
+      "asStated": "1M",
+      "qualifier": null,
+      "disclosure": "official",
+      "sources": [
+        {
+          "id": "src.anthropic.claude-opus-5-6-docs",
+          "locator": "Capabilities: Context window"
+        }
+      ]
+    },
+    "parameters": {
+      "value": null,
+      "disclosure": "not-disclosed",
+      "sources": [],
+      "note": "Not disclosed by Anthropic."
+    },
+    "access": {
+      "value": [
+        "api",
+        "consumer-app",
+        "cloud-partner"
+      ],
+      "disclosure": "official",
+      "sources": [
+        {
+          "id": "src.anthropic.claude-opus-5-6-sonnet-5-6-announcement",
+          "locator": "Availability"
+        },
+        {
+          "id": "src.anthropic.claude-opus-5-6-docs",
+          "locator": "Availability: Platforms"
+        }
+      ]
+    }
+  }
+}
