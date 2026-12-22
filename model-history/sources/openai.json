@@ -2006,6 +2006,20 @@
       "provenance": "primary",
       "availability": "unknown",
       "notes": "Known only from OpenAI's own news feed as listed on AI Radar (title, link and date). The page itself was not opened when the record was written, so the daily source check has to confirm it."
+    },
+    {
+      "id": "src.openai.gpt-6-2-cyber-announcement",
+      "type": "announcement",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "publisher": "OpenAI",
+      "publisherOrgId": "openai",
+      "publishedAt": {
+        "value": "2026-12-21"
+      },
+      "provenance": "primary",
+      "availability": "unknown",
+      "notes": "Known only from OpenAI's own news feed as listed on AI Radar (title, link and date). The page itself was not opened when the record was written, so the daily source check has to confirm it."
     }
   ]
 }
