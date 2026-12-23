@@ -3527,6 +3527,36 @@
       "firstSeenIn": "029da42"
     },
     {
+      "modelId": "deepseek.deepseek-v4-1-flash",
+      "variantId": null,
+      "postId": "2cq5bkux4w1",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE51M3g5OURKbmNIb3lvQ2YyTmk1RHVaUVVJVHU1ckpUaGxCOFFENzlaZVo1eV9FNC1KdzJjWW8wWmFBVHNQa2drWldXWm1MNlkxeGNsNlhYcW05R204NS0wR1NlczRNdHJvakRxczZvNV84UQ?oc=5",
+      "title": "Mistral Large 4 vs DeepSeek V4.1 Flash 1017: Which Wins?",
+      "publishedAt": "2026-12-23T11:43:59Z",
+      "dateOnly": false,
+      "company": "DeepSeek",
+      "source": "Emergent",
+      "method": "auto",
+      "alias": "deepseek v4.1 flash",
+      "firstSeenAt": "2026-12-23T19:00:36Z",
+      "firstSeenIn": "0cad81a"
+    },
+    {
+      "modelId": "deepseek.deepseek-v4-1-flash",
+      "variantId": null,
+      "postId": "2fbwd98eauc",
+      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFA3dFB4dlE4dWFNMVN2T1lFOEg4OEttUFhJS2d1SVNxbXVCSHlWMDR0WmMtVzgyXzNjQzhidlpVX2x2Zw?oc=5",
+      "title": "Inworld announces OpenRouter launch with half-price DeepSeek V4.1 Flash 1214",
+      "publishedAt": "2026-12-23T16:18:04Z",
+      "dateOnly": false,
+      "company": "DeepSeek",
+      "source": "Digg",
+      "method": "auto",
+      "alias": "deepseek v4.1 flash",
+      "firstSeenAt": "2026-12-23T19:00:36Z",
+      "firstSeenIn": "0cad81a"
+    },
+    {
       "modelId": "deepseek.deepseek-v4-flash-vision-exp",
       "variantId": null,
       "postId": "2878bgrt01m",
@@ -4980,6 +5010,21 @@
       "alias": "mistral large 4",
       "firstSeenAt": "2026-12-07T15:22:14Z",
       "firstSeenIn": "f8b01d5"
+    },
+    {
+      "modelId": "mistral.mistral-large-4",
+      "variantId": null,
+      "postId": "2cq5bkux4w1",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE51M3g5OURKbmNIb3lvQ2YyTmk1RHVaUVVJVHU1ckpUaGxCOFFENzlaZVo1eV9FNC1KdzJjWW8wWmFBVHNQa2drWldXWm1MNlkxeGNsNlhYcW05R204NS0wR1NlczRNdHJvakRxczZvNV84UQ?oc=5",
+      "title": "Mistral Large 4 vs DeepSeek V4.1 Flash 1017: Which Wins?",
+      "publishedAt": "2026-12-23T11:43:59Z",
+      "dateOnly": false,
+      "company": "DeepSeek",
+      "source": "Emergent",
+      "method": "auto",
+      "alias": "mistral large 4",
+      "firstSeenAt": "2026-12-23T19:00:36Z",
+      "firstSeenIn": "0cad81a"
     },
     {
       "modelId": "mistral.mistral-medium-3-5",
