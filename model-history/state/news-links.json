@@ -3722,6 +3722,36 @@
       "firstSeenIn": "3f09037"
     },
     {
+      "modelId": "deepseek.deepseek-v4-1-flash",
+      "variantId": null,
+      "postId": "pk5mgko4fa",
+      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1kYkVweHlaZERIRHJJbmZ4RXhxdi1Kb1hVV1pNaXBINmpLbmVJc0VDMU5qdDlDY3pZaE5yRjZSOEE1dw?oc=5",
+      "title": "Nutlope reports 1,200+ tokens a second with DeepSeek V4.1 Flash Fast",
+      "publishedAt": "2026-12-25T11:54:59Z",
+      "dateOnly": false,
+      "company": "DeepSeek",
+      "source": "Digg",
+      "method": "auto",
+      "alias": "deepseek v4.1 flash",
+      "firstSeenAt": "2026-12-25T13:48:23Z",
+      "firstSeenIn": "8889742"
+    },
+    {
+      "modelId": "deepseek.deepseek-v4-1-flash",
+      "variantId": null,
+      "postId": "1l799j5xgwh",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBUcmtUVW5Vc3lQa0p6VHlLN2lya0hYNEdJUzcwM2xFdDFZT0lhYUoxRFhETWZyYi01VHF0bGNiV2RPOHV6NWpEMTBvRkVha2NRd0pnc1czX2hXSTE1X0dsQ0NZZEhPZVNacHlqNThoanluc2JveUNN?oc=5",
+      "title": "Ling-3.3-flash vs DeepSeek V4.1 Flash: 41 vs 40 on AA",
+      "publishedAt": "2026-12-25T12:59:48Z",
+      "dateOnly": false,
+      "company": "DeepSeek",
+      "source": "OrcaRouter",
+      "method": "auto",
+      "alias": "deepseek v4.1 flash",
+      "firstSeenAt": "2026-12-25T13:48:23Z",
+      "firstSeenIn": "8889742"
+    },
+    {
       "modelId": "deepseek.deepseek-v4-flash-vision-exp",
       "variantId": null,
       "postId": "2878bgrt01m",
