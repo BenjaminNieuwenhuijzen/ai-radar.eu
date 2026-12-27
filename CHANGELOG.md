@@ -9,6 +9,13 @@ can see exactly what changed between any two versions.
 
 ## [Unreleased]
 
+### Fixed
+
+- Opening search no longer scrolls the search field off screen. Pressing `/` on a computer,
+  or tapping **Search** in the bar at the bottom of a phone, scrolled the page to the filter
+  bar just below the field, so you typed without seeing what you typed. The page now scrolls
+  to the field itself, and stays where it is when the field is already in view.
+
 ## [3.0.0] - 2026-12-27
 
 A complete redesign, "The Paper": AI Radar now reads like a newspaper front page, with a

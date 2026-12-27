@@ -1159,7 +1159,7 @@ function go(nav) {
   if (nav === "search") {
     state.searchOpen = true;
     syncControls();
-    scrollToFeed(true);
+    scrollToSearch();
     el.search.focus({ preventScroll: true });
     return;
   }
@@ -1252,6 +1252,15 @@ function syncSaveButtons(id) {
 function scrollToFeed(force) {
   const top = el.feedWrap.getBoundingClientRect().top + window.scrollY;
   if (force || window.scrollY > top) window.scrollTo({ top, behavior: state.motion ? "smooth" : "auto" });
+}
+
+// To the search field, which sits above the filter bar: scrolling to the feed would push
+// it off screen and leave the reader typing blind. A field already in view stays put.
+function scrollToSearch() {
+  const box = el.search.closest(".search-box") || el.search;
+  const r = box.getBoundingClientRect();
+  if (r.top >= 0 && r.bottom <= window.innerHeight) return;
+  window.scrollTo({ top: Math.max(0, r.top + window.scrollY - 12), behavior: state.motion ? "smooth" : "auto" });
 }
 
 /* ---------- Skeleton (the list, until data.json arrives) ---------- */
