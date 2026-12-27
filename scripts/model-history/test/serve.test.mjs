@@ -52,6 +52,7 @@ before(async () => {
   put(root, "sitemap.xml", "<urlset/>");
   put(root, "robots.txt", "User-agent: *");
   put(root, "img/a.png", "png");
+  put(root, "assets/fonts/a.woff2", "woff2");
   put(root, "img/b.jpg", "jpg");
   put(root, "img/c.webp", "webp");
   put(root, "img/d.gif", "gif");
@@ -124,7 +125,8 @@ test("content types", async () => {
     "/data.json": "application/json; charset=utf-8", "/favicon.svg": "image/svg+xml",
     "/sitemap.xml": "application/xml; charset=utf-8", "/robots.txt": "text/plain; charset=utf-8",
     "/img/a.png": "image/png", "/img/b.jpg": "image/jpeg", "/img/c.webp": "image/webp", "/img/d.gif": "image/gif",
-    "/img/e.bin": "application/octet-stream", "/model-history/README.md": "text/markdown; charset=utf-8"
+    "/img/e.bin": "application/octet-stream", "/model-history/README.md": "text/markdown; charset=utf-8",
+    "/assets/fonts/a.woff2": "font/woff2"
   };
   for (const [path, type] of Object.entries(want)) {
     const r = await get(srv.port, path);

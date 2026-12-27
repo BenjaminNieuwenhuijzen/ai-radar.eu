@@ -7,7 +7,7 @@
 
   var THEME_KEY = "airadar-theme";
   var MOTION_KEY = "airadar-motion";
-  var BG = { light: "#f7f6f2", dark: "#111215" };  // --bg per theme
+  var BG = { light: "#fbf8f1", dark: "#14120f" };  // --bg per theme
   var root = document.documentElement;
 
   function query(q) {

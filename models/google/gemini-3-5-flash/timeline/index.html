@@ -7,8 +7,8 @@
 <title>Gemini 3.5 Flash timeline · Google · Model History · AI Radar</title>
 <meta name="description" content="Timeline of Gemini 3.5 Flash by Google: announcement, release, milestones, related models, source events and AI Radar coverage, with dates at their real…">
 <link rel="canonical" href="https://ai-radar.eu/models/google/gemini-3-5-flash/timeline/">
-<meta name="theme-color" content="#f7f6f2" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#111215" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#fbf8f1" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14120f" media="(prefers-color-scheme: dark)">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="AI Radar">
 <meta property="og:title" content="Gemini 3.5 Flash timeline · Google · Model History · AI Radar">
@@ -36,6 +36,7 @@
     if (m === 'on' || m === 'off') d.setAttribute('data-motion', m);
   })();
 </script>
+<link rel="preload" href="/assets/fonts/playfair-display-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/tokens.css">
 <link rel="stylesheet" href="/assets/pages.css">
 <link rel="stylesheet" href="/assets/models.css">
@@ -49,20 +50,31 @@
 
 <header class="site-header">
   <div class="container">
-    <a class="brand" href="/">
-      <span class="radar" aria-hidden="true"><span class="radar-hand"></span><span class="radar-dot"></span></span>
-      AI Radar
-    </a>
-    <nav class="section-switch" aria-label="Sections">
-      <a href="/">Dashboard</a>
-      <a href="/models/" aria-current="true">Model History</a>
-    </nav>
-    <nav class="site-nav" aria-label="Main">
-      <a class="nav-link" href="/about">About</a>
-      <a class="nav-link" href="/feed.xml">RSS</a>
-      <button class="motion-btn" type="button" data-motion-toggle><span class="motion-is-on">Motion on</span><span class="motion-is-off">Motion off</span></button>
-      <button class="theme-btn" type="button" data-theme-toggle><span class="theme-to-dark">Dark<span class="narrow-hide"> mode</span></span><span class="theme-to-light">Light<span class="narrow-hide"> mode</span></span></button>
-      <a class="subscribe-btn" href="/#subscribe">Subscribe</a>
+    <div class="util">
+      <p class="util-note">The latest from the leading AI companies, on one page</p>
+      <nav class="site-nav" aria-label="Main">
+        <a href="/about">About</a>
+        <a href="/feed.xml">RSS</a>
+        <button type="button" data-motion-toggle><span class="motion-is-on">Motion on</span><span class="motion-is-off">Motion off</span></button>
+        <button type="button" data-theme-toggle><span class="theme-to-dark">Dark edition</span><span class="theme-to-light">Light edition</span></button>
+        <a class="subscribe-btn" href="/#subscribe">Subscribe</a>
+      </nav>
+    </div>
+    <div class="masthead">
+      <a class="brand" href="/">AI <span class="radar" aria-hidden="true"><span class="radar-hand"></span><span class="radar-dot"></span></span> Radar</a>
+      <p class="masthead-note">Model History &middot; a source-based record</p>
+      <a class="subscribe-btn masthead-sub" href="/#subscribe">Subscribe</a>
+    </div>
+    <nav class="section-nav" aria-label="Sections">
+      <a href="/">Front page</a>
+      <a href="/?view=radar">The Radar</a>
+      <a href="/?cat=model-releases">Model releases</a>
+      <a href="/?cat=research">Research</a>
+      <a href="/?cat=business">Business</a>
+      <a href="/?cat=safety-policy">Safety &amp; policy</a>
+      <a href="/#by-company">By company</a>
+      <a href="/?view=timeline">All posts</a>
+      <a class="nav-models" href="/models/" aria-current="true">Model History</a>
     </nav>
   </div>
 </header>
@@ -195,7 +207,7 @@
   <div class="container">
     <span>AI Radar &middot; Made by Benjamin Nieuwenhuijzen</span>
     <nav class="footer-links" aria-label="Footer">
-      <a href="/">Dashboard</a>
+      <a href="/">Front page</a>
       <a href="/models/" aria-current="true">Model History</a>
       <a href="/about">About</a>
       <a href="/contact">Contact</a>
@@ -203,8 +215,20 @@
       <a href="/disclaimer">Disclaimer</a>
       <a href="/feed.xml">RSS</a>
     </nav>
+    <div class="footer-display">
+      <button type="button" data-theme-toggle><span class="theme-to-dark">Dark edition</span><span class="theme-to-light">Light edition</span></button>
+      <button type="button" data-motion-toggle><span class="motion-is-on">Motion on</span><span class="motion-is-off">Motion off</span></button>
+    </div>
   </div>
 </footer>
+
+<nav class="tabbar" aria-label="Quick navigation">
+  <a class="tab tab-front" href="/">Front page</a>
+  <a class="tab tab-radar" href="/?view=radar">Radar</a>
+  <a class="tab tab-models" href="/models/" aria-current="true">Models</a>
+  <a class="tab tab-saved" href="/?saved=1">Saved</a>
+  <a class="tab tab-search" href="/?search=1">Search</a>
+</nav>
 
 </body>
 </html>

@@ -7,8 +7,8 @@
 <meta name="description" content="AI Radar is a live dashboard that aggregates the latest news and updates from the leading AI companies into one page.">
 <link rel="canonical" href="https://ai-radar.eu/">
 <!-- Browser UI colour = page background. The dark variant comes first: the first matching tag wins. -->
-<meta name="theme-color" content="#111215" media="(prefers-color-scheme: dark)">
-<meta name="theme-color" content="#f7f6f2">
+<meta name="theme-color" content="#14120f" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#fbf8f1">
 <!-- Open Graph / social sharing -->
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="AI Radar">
@@ -61,7 +61,11 @@
     d.setAttribute("data-motion", m);
   })();
 </script>
+<!-- The two text faces of the first screen, fetched early (same origin, see assets/fonts/). -->
+<link rel="preload" href="/assets/fonts/playfair-display-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/source-serif-4-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/tokens.css">
+<link rel="stylesheet" href="/assets/pages.css">
 <link rel="stylesheet" href="/assets/app.css">
 <script src="/assets/registry.js" defer></script>
 <script src="/assets/app.js" defer></script>
@@ -70,35 +74,59 @@
 <a class="skip-link" href="#feedTitle">Skip to posts</a>
 
 <header class="site-header">
-  <div class="container header-inner">
-    <div class="brand">
-      <span class="radar" aria-hidden="true"><span class="radar-hand"></span><span class="radar-dot"></span></span>
-      <h1 class="brand-name">AI Radar</h1>
+  <div class="container">
+    <div class="util">
+      <p class="status">
+        <span class="status-live" id="liveState"><span class="live-dot" aria-hidden="true"></span><span id="liveLabel">Live</span></span>
+        <span id="updatedAt">Updated --:-- UTC</span>
+        <span class="tabnum">Next edition in <strong id="countdown">-:--:--</strong></span>
+        <span class="status-sources" id="sources"></span>
+      </p>
+      <nav class="site-nav" aria-label="Site">
+        <a href="/about">About</a>
+        <a href="/feed.xml">RSS</a>
+        <button type="button" data-motion-toggle aria-label="Motion" aria-pressed="true">Motion on</button>
+        <button type="button" data-theme-toggle>Dark edition</button>
+        <button type="button" class="saved-btn" id="savedBtn" aria-pressed="false">Saved</button>
+        <a class="subscribe-btn" href="#subscribe">Subscribe</a>
+      </nav>
     </div>
-    <nav class="section-switch" aria-label="Sections">
-      <a href="/" aria-current="page">Dashboard</a>
-      <a href="/models/">Model History</a>
+    <div class="masthead masthead-front">
+      <p class="edition-box"><strong id="editionName">Today&rsquo;s edition</strong><span id="editionText">13 companies and Across AI, refreshed every two hours.</span></p>
+      <div class="masthead-title">
+        <h1 class="brand">AI<span class="radar" aria-hidden="true"><span class="radar-hand"></span><span class="radar-dot"></span></span>Radar</h1>
+        <p class="tagline">The latest from the leading AI companies, on one page</p>
+        <p class="masthead-status"><span class="live-dot" aria-hidden="true"></span><span id="mastStatus">Loading the latest posts</span></p>
+      </div>
+      <p class="count-box"><strong>Today&rsquo;s count</strong><span><b id="count24">&ndash;</b> new posts in 24 hours</span><span><b id="countModels">&ndash;</b> model stories this week</span></p>
+      <a class="subscribe-btn masthead-sub" href="#subscribe">Subscribe</a>
+    </div>
+    <p class="dateline"><span id="dateLong">&nbsp;</span><span id="dateEdition"></span><span>ai-radar.eu</span></p>
+    <div class="nav-row">
+    <nav class="section-nav" id="sectionNav" aria-label="Sections">
+      <a href="/" data-nav="front" aria-current="page">Front page</a>
+      <a href="/?view=radar" data-nav="radar">The Radar</a>
+      <a href="/?cat=model-releases" data-nav="cat:model">Model releases</a>
+      <a href="/?cat=research" data-nav="cat:onderzoek">Research</a>
+      <a href="/?cat=business" data-nav="cat:funding">Business</a>
+      <a href="/?cat=safety-policy" data-nav="cat:safety_policy">Safety &amp; policy</a>
+      <a href="/#by-company" data-nav="companies">By company</a>
+      <a href="/?view=timeline" data-nav="timeline">All posts</a>
+      <a class="nav-models" href="/models/">Model History</a>
     </nav>
-    <p class="status">
-      <span class="status-live" id="liveState"><span class="live-dot" aria-hidden="true"></span><span id="liveLabel">Live</span></span>
-      <span id="updatedAt">Updated --:-- UTC</span>
-      <span class="tabnum">Next<span class="status-long"> refresh</span> <span id="countdown">-:--:--</span></span>
-      <span class="status-sources" id="sources"></span>
-    </p>
-    <nav class="header-actions" aria-label="Site">
-      <a class="hide-mobile" href="/about">About</a>
-      <a class="hide-mobile" href="/feed.xml">RSS</a>
-      <button type="button" class="hbtn hit" id="motionBtn" aria-label="Motion" aria-pressed="true">Motion on</button>
-      <button type="button" class="hbtn hit" id="themeBtn">Dark<span class="narrow-hide"> mode</span></button>
-      <a class="hbtn-primary hide-mobile" href="#subscribe">Subscribe</a>
-    </nav>
+    <label class="search-box" id="searchBox">
+      <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+      <input class="search" id="search" type="search" placeholder="Search posts or companies" aria-label="Search posts or companies" autocomplete="off" spellcheck="false" enterkeyhint="search">
+      <kbd aria-hidden="true">/</kbd>
+    </label>
+    </div>
   </div>
 </header>
 
 <div class="errbar" id="errorBar" hidden>
   <div class="container errbar-inner">
     <span id="errorText">Couldn't refresh.</span>
-    <button type="button" class="errbar-btn hit" data-retry>Retry</button>
+    <button type="button" class="errbar-btn" data-retry>Retry</button>
   </div>
 </div>
 
@@ -107,98 +135,143 @@
     <div class="container">
       <p class="load-error-title">The latest posts couldn't be loaded.</p>
       <p class="load-error-text">Check your connection and try again. The <a href="/feed.xml">RSS feed</a> has the same posts.</p>
-      <button type="button" class="btn btn-primary hit" id="loadRetry">Retry</button>
+      <button type="button" class="btn btn-primary" id="loadRetry">Retry</button>
     </div>
   </div>
 
   <div class="feed-wrap" id="feedWrap">
-    <div class="filterbar" id="filterbar">
-      <div class="container filter-inner">
-        <div class="filter-row">
-          <div class="segmented" role="group" aria-label="View">
-            <button type="button" class="hit" data-view="company" aria-pressed="true">By company</button>
-            <button type="button" class="hit" data-view="timeline" aria-pressed="false">Timeline</button>
-          </div>
-          <div class="filter-tools">
-            <input class="search" id="search" type="search" placeholder="Search posts or companies" aria-label="Search posts or companies" autocomplete="off" spellcheck="false" enterkeyhint="search">
-            <button type="button" class="saved-btn hit" id="savedBtn" aria-pressed="false">Saved</button>
-          </div>
-        </div>
+    <!-- The category chips come first, right under the menu and the search field: while a
+         filter or a search is on, the front page steps aside and the results start here. -->
+    <div class="toolbar" id="filterbar">
+      <div class="container tool-inner">
         <div class="chips" role="group" aria-label="Category">
-          <button type="button" class="chip hit" data-cat="all" aria-pressed="true">All</button>
-          <button type="button" class="chip hit" data-cat="model" aria-pressed="false">Model releases</button>
-          <button type="button" class="chip hit" data-cat="product" aria-pressed="false">Products</button>
-          <button type="button" class="chip hit" data-cat="onderzoek" aria-pressed="false">Research</button>
-          <button type="button" class="chip hit" data-cat="developer" aria-pressed="false">Developer</button>
-          <button type="button" class="chip hit" data-cat="hardware" aria-pressed="false">Hardware</button>
-          <button type="button" class="chip hit" data-cat="applied" aria-pressed="false">Applied AI</button>
-          <button type="button" class="chip hit" data-cat="funding" aria-pressed="false">Business</button>
-          <button type="button" class="chip hit" data-cat="safety_policy" aria-pressed="false">Safety &amp; policy</button>
-          <button type="button" class="chip hit" data-cat="overig" aria-pressed="false">Other</button>
+          <button type="button" class="chip" data-cat="all" aria-pressed="true">All</button>
+          <button type="button" class="chip" data-cat="model" aria-pressed="false">Model releases</button>
+          <button type="button" class="chip" data-cat="product" aria-pressed="false">Products</button>
+          <button type="button" class="chip" data-cat="onderzoek" aria-pressed="false">Research</button>
+          <button type="button" class="chip" data-cat="funding" aria-pressed="false">Business</button>
+          <button type="button" class="chip" data-cat="safety_policy" aria-pressed="false">Safety &amp; policy</button>
+          <button type="button" class="chip" data-cat="developer" aria-pressed="false">Developer</button>
+          <button type="button" class="chip" data-cat="hardware" aria-pressed="false">Hardware</button>
+          <button type="button" class="chip" data-cat="applied" aria-pressed="false">Applied AI</button>
+          <button type="button" class="chip" data-cat="overig" aria-pressed="false">Other</button>
         </div>
       </div>
     </div>
 
-    <!-- Search and filters come first, right under the header: the highlights below them
-         hide while a filter is on, so the results start right under the bar. -->
-    <!-- Zero-height sticky dock: the pill floats over the feed without moving it. -->
-    <div class="pill-dock"><button type="button" class="new-pill" id="newPill" hidden>↑ <span id="newCount">0 new posts</span></button></div>
+    <!-- Fixed, so it floats over the page without moving what is being read. -->
+    <button type="button" class="new-pill" id="newPill" hidden>&uarr; <span id="newCount">0 new posts</span></button>
 
-    <section class="hero" id="hero" aria-label="Highlights">
-      <div class="container hero-inner">
-        <section class="carousel" id="carousel" aria-roledescription="carousel" aria-labelledby="carouselTitle">
-          <div class="carousel-head">
-            <h2 class="section-label carousel-label"><span id="carouselTitle">Today in AI</span><span class="cl-date" id="carouselDate"></span><span class="visually-hidden"> · </span><span class="badge" id="carouselBadge" hidden></span></h2>
-            <div class="carousel-ctrl" id="carouselCtrl" hidden>
-              <button type="button" class="icon-btn car-toggle hit" id="carToggle" aria-label="Pause automatic slide changes"></button>
-              <span class="carousel-count" id="slideCount">1 / 1</span>
-              <button type="button" class="icon-btn hit" data-car="prev" aria-label="Previous slide" title="Previous">←</button>
-              <button type="button" class="icon-btn hit" data-car="next" aria-label="Next slide" title="Next">→</button>
+    <div class="container">
+      <h2 class="feed-title visually-hidden" id="feedTitle" tabindex="-1">Front page</h2>
+
+      <!-- Front page: lead story, the radar, the wire, then the sections. -->
+      <div class="front" id="front">
+        <nav class="co-strip" id="coStrip" aria-label="Companies"></nav>
+        <div class="front-row">
+          <article class="lead-story" id="leadStory" aria-busy="true">
+            <span class="sk sk-kicker"></span><span class="sk sk-h"></span><span class="sk sk-h"></span><span class="sk sk-h sk-short"></span><span class="media media-lead sk"></span><span class="sk sk-p"></span><span class="sk sk-p"></span><span class="sk sk-p sk-short"></span>
+          </article>
+          <section class="radar-box" id="radar" aria-labelledby="radarTitle">
+            <div class="sec-head sec-head-sm"><h2 id="radarTitle"><a href="/?view=radar" data-nav="radar">The Radar</a></h2><span class="sec-note" id="radarNote">Last 7 days</span></div>
+            <p class="radar-intro">Every dot is a post. The closer to the centre, the newer. One sector per company, busiest first.</p>
+            <div class="scope-wrap" id="scopeFront"><span class="scope-sk sk"></span></div>
+            <p class="radar-legend" aria-hidden="true"><span><i class="lg-dot"></i>Post</span><span><i class="lg-rel"></i>Model release</span><span><i class="lg-now"></i>Now</span></p>
+            <div class="radar-stats" id="radarStats"></div>
+            <div class="cat-bars" id="catBars"></div>
+          </section>
+          <a class="radar-teaser" id="radarTeaser" href="/?view=radar" data-nav="radar">
+            <span class="scope-wrap" id="scopeTeaser"></span>
+            <span class="teaser-text"><span class="teaser-title">The Radar</span><span class="teaser-line" id="teaserLine">Every post of the week on one screen.</span><span class="teaser-more">Open the radar &rarr;</span></span>
+          </a>
+          <section class="wire" aria-labelledby="latestTitle">
+            <div class="sec-head sec-head-sm"><h2 id="latestTitle">The Wire</h2><span class="sec-note">Latest &middot; UTC</span></div>
+            <div class="wire-list" id="latestList">
+              <div class="wire-row sk-row" aria-hidden="true"><span class="sk sk-time"></span><span class="wire-body"><span class="sk sk-meta"></span><span class="sk sk-t"></span><span class="sk sk-t sk-short"></span></span></div>
+              <div class="wire-row sk-row" aria-hidden="true"><span class="sk sk-time"></span><span class="wire-body"><span class="sk sk-meta"></span><span class="sk sk-t"></span><span class="sk sk-t sk-short"></span></span></div>
+              <div class="wire-row sk-row" aria-hidden="true"><span class="sk sk-time"></span><span class="wire-body"><span class="sk sk-meta"></span><span class="sk sk-t"></span><span class="sk sk-t sk-short"></span></span></div>
+              <div class="wire-row sk-row" aria-hidden="true"><span class="sk sk-time"></span><span class="wire-body"><span class="sk sk-meta"></span><span class="sk sk-t"></span><span class="sk sk-t sk-short"></span></span></div>
+              <div class="wire-row sk-row" aria-hidden="true"><span class="sk sk-time"></span><span class="wire-body"><span class="sk sk-meta"></span><span class="sk sk-t"></span><span class="sk sk-t sk-short"></span></span></div>
+              <div class="wire-row sk-row" aria-hidden="true"><span class="sk sk-time"></span><span class="wire-body"><span class="sk sk-meta"></span><span class="sk sk-t"></span><span class="sk sk-t sk-short"></span></span></div>
             </div>
-          </div>
-          <div class="slides" id="slides" aria-live="off">
-            <div class="slide is-active sk-slide" aria-hidden="true">
-              <div class="slide-text"><span class="sk sk-kicker"></span><span class="sk sk-h"></span><span class="sk sk-h sk-short"></span><span class="sk sk-p"></span><span class="sk sk-p"></span><span class="sk sk-p sk-short"></span></div>
-              <span class="media media-slide sk"></span>
-            </div>
-          </div>
-          <div class="progress" id="progress"></div>
+            <a class="more-link" href="/?view=timeline" data-nav="timeline" id="wireMore">All posts &rarr;</a>
+          </section>
+        </div>
+
+        <div class="second-row" id="secondRow"></div>
+
+        <section class="releases" id="releases" aria-labelledby="releasesTitle" hidden>
+          <div class="sec-head"><h2 id="releasesTitle">Model releases</h2><span class="sec-sub">One headline per model, however many outlets report it</span><a class="more-link" href="/?cat=model-releases" data-nav="cat:model">All model releases &rarr;</a></div>
+          <div class="release-grid" id="releaseList"></div>
         </section>
-        <section class="latest" aria-labelledby="latestTitle">
-          <h2 class="section-label latest-label" id="latestTitle">Latest</h2>
-          <div class="latest-list" id="latestList">
-            <div class="latest-row sk-row" aria-hidden="true"><span class="latest-text"><span class="sk sk-meta"></span><span class="sk sk-t"></span><span class="sk sk-t sk-short"></span></span><span class="media media-latest sk"></span></div>
-            <div class="latest-row sk-row" aria-hidden="true"><span class="latest-text"><span class="sk sk-meta"></span><span class="sk sk-t"></span><span class="sk sk-t sk-short"></span></span><span class="media media-latest sk"></span></div>
-            <div class="latest-row sk-row" aria-hidden="true"><span class="latest-text"><span class="sk sk-meta"></span><span class="sk sk-t"></span><span class="sk sk-t sk-short"></span></span><span class="media media-latest sk"></span></div>
-            <div class="latest-row sk-row" aria-hidden="true"><span class="latest-text"><span class="sk sk-meta"></span><span class="sk sk-t"></span><span class="sk sk-t sk-short"></span></span><span class="media media-latest sk"></span></div>
-            <div class="latest-row sk-row" aria-hidden="true"><span class="latest-text"><span class="sk sk-meta"></span><span class="sk sk-t"></span><span class="sk sk-t sk-short"></span></span><span class="media media-latest sk"></span></div>
+
+        <section class="by-company" id="by-company" aria-labelledby="companyTitle">
+          <div class="sec-head"><h2 id="companyTitle">By company</h2><span class="sec-sub">Every desk, ordered by what it published this week</span><a class="more-link" href="/?view=timeline" data-nav="timeline">All posts &rarr;</a></div>
+          <div class="company-grid" id="viewCompany">
+            <div class="card sk-card" aria-hidden="true"><div class="card-head"><span class="logo logo-20 sk"></span><span class="sk sk-name"></span></div><span class="sk sk-t"></span><span class="sk sk-t sk-short"></span><span class="sk sk-meta"></span><span class="sk sk-t"></span><span class="sk sk-meta"></span></div>
+            <div class="card sk-card" aria-hidden="true"><div class="card-head"><span class="logo logo-20 sk"></span><span class="sk sk-name"></span></div><span class="sk sk-t"></span><span class="sk sk-t sk-short"></span><span class="sk sk-meta"></span><span class="sk sk-t"></span><span class="sk sk-meta"></span></div>
+            <div class="card sk-card" aria-hidden="true"><div class="card-head"><span class="logo logo-20 sk"></span><span class="sk sk-name"></span></div><span class="sk sk-t"></span><span class="sk sk-t sk-short"></span><span class="sk sk-meta"></span><span class="sk sk-t"></span><span class="sk sk-meta"></span></div>
+            <div class="card sk-card" aria-hidden="true"><div class="card-head"><span class="logo logo-20 sk"></span><span class="sk sk-name"></span></div><span class="sk sk-t"></span><span class="sk sk-t sk-short"></span><span class="sk sk-meta"></span><span class="sk sk-t"></span><span class="sk sk-meta"></span></div>
+            <div class="card sk-card" aria-hidden="true"><div class="card-head"><span class="logo logo-20 sk"></span><span class="sk sk-name"></span></div><span class="sk sk-t"></span><span class="sk sk-t sk-short"></span><span class="sk sk-meta"></span><span class="sk sk-t"></span><span class="sk sk-meta"></span></div>
           </div>
+        </section>
+
+        <div class="desk-row" id="deskRow"></div>
+
+        <section class="chronicle" id="chronicle" aria-labelledby="chronicleTitle" hidden>
+          <div class="chronicle-text">
+            <p class="chronicle-kicker">Model History</p>
+            <h2 id="chronicleTitle">From <em>The Chronicle</em></h2>
+            <p id="chronicleLead">Which model each organisation released, when, and how the models relate. Every fact links to its source.</p>
+            <a class="btn btn-band" href="/models/">Open Model History &rarr;</a>
+          </div>
+          <ol class="chronicle-list" id="chronicleList"></ol>
         </section>
       </div>
-    </section>
 
-    <div class="container feed" id="feed" aria-busy="true">
-      <h2 class="visually-hidden" id="feedTitle" tabindex="-1">Posts by company</h2>
-      <p class="co-filter" id="coFilter" hidden></p>
-      <div class="company-grid" id="viewCompany">
-        <div class="card sk-card" aria-hidden="true"><div class="card-bar"></div><div class="card-head"><span class="logo logo-34 sk"></span><div class="card-id"><span class="sk sk-name"></span><span class="sk sk-src"></span></div></div><div class="lead"><span class="media media-lead sk"></span><span class="sk sk-t"></span><span class="sk sk-t sk-short"></span></div><div class="row"><span class="row-text"><span class="sk sk-t"></span><span class="sk sk-meta"></span></span></div><div class="row"><span class="row-text"><span class="sk sk-t"></span><span class="sk sk-meta"></span></span></div></div>
-        <div class="card sk-card" aria-hidden="true"><div class="card-bar"></div><div class="card-head"><span class="logo logo-34 sk"></span><div class="card-id"><span class="sk sk-name"></span><span class="sk sk-src"></span></div></div><div class="lead"><span class="media media-lead sk"></span><span class="sk sk-t"></span><span class="sk sk-t sk-short"></span></div><div class="row"><span class="row-text"><span class="sk sk-t"></span><span class="sk sk-meta"></span></span></div><div class="row"><span class="row-text"><span class="sk sk-t"></span><span class="sk sk-meta"></span></span></div></div>
-        <div class="card sk-card" aria-hidden="true"><div class="card-bar"></div><div class="card-head"><span class="logo logo-34 sk"></span><div class="card-id"><span class="sk sk-name"></span><span class="sk sk-src"></span></div></div><div class="lead"><span class="media media-lead sk"></span><span class="sk sk-t"></span><span class="sk sk-t sk-short"></span></div><div class="row"><span class="row-text"><span class="sk sk-t"></span><span class="sk sk-meta"></span></span></div><div class="row"><span class="row-text"><span class="sk sk-t"></span><span class="sk sk-meta"></span></span></div></div>
+      <!-- The Radar on its own screen: the phone tab, and "The Radar" in the menu. -->
+      <section class="radar-view" id="radarView" aria-labelledby="radarViewTitle" hidden>
+        <div class="radar-view-head">
+          <h2 id="radarViewTitle">The Radar</h2>
+          <div class="segmented" role="group" aria-label="Range">
+            <button type="button" data-range="24h" aria-pressed="false">24h</button>
+            <button type="button" data-range="7d" aria-pressed="true">7 days</button>
+            <button type="button" data-range="30d" aria-pressed="false">30 days</button>
+          </div>
+        </div>
+        <div class="radar-view-body">
+          <div class="radar-view-scope">
+            <p class="radar-intro">Every dot is a post. The closer to the centre, the newer. One sector per company, busiest first. Pick a company name to see only its posts.</p>
+            <div class="scope-wrap scope-big" id="scopeBig"></div>
+            <p class="radar-legend" aria-hidden="true"><span><i class="lg-dot"></i>Post</span><span><i class="lg-rel"></i>Model release</span><span><i class="lg-now"></i>Now</span></p>
+            <div class="radar-stats" id="radarStatsBig"></div>
+          </div>
+          <div class="radar-view-list">
+            <div class="sec-head sec-head-sm"><h3>Last contacts</h3><span class="sec-note">Newest first</span></div>
+            <div class="wire-list" id="contactList"></div>
+            <a class="more-link" href="/?view=timeline" data-nav="timeline">All posts &rarr;</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Results: the day-by-day list for "All posts", a category, a company, Saved or a search. -->
+      <div class="feed" id="feed" aria-busy="true" hidden>
+        <p class="co-filter" id="coFilter" hidden></p>
+        <div class="timeline" id="viewTimeline"></div>
+        <div class="empty" id="empty" hidden><p>Nothing matches these filters.</p><button type="button" class="btn btn-primary" data-nav="front">Back to the front page</button></div>
       </div>
-      <div class="timeline" id="viewTimeline" hidden></div>
-      <p class="empty" id="empty" hidden>Nothing matches these filters.</p>
     </div>
   </div>
 
   <section class="subscribe" id="subscribe" aria-labelledby="subscribeTitle">
     <div class="container subscribe-inner">
       <div class="subscribe-text">
-        <h2 id="subscribeTitle">Updates in your inbox</h2>
+        <h2 id="subscribeTitle">The paper in your inbox</h2>
         <p>Subscribe for free via Blogtrottr: instantly per post, or bundled as a daily digest. Your address is handled by Blogtrottr, never reaches AI Radar, and you can unsubscribe from any email.</p>
       </div>
       <div class="subscribe-actions">
-        <a class="btn btn-primary hit" href="https://blogtrottr.com/?subscribe=https%3A%2F%2Fai-radar.eu%2Ffeed.xml" target="_blank" rel="noopener">Subscribe via Blogtrottr</a>
-        <a class="btn btn-outline hit" href="/feed.xml">RSS feed</a>
+        <a class="btn btn-primary" href="https://blogtrottr.com/?subscribe=https%3A%2F%2Fai-radar.eu%2Ffeed.xml" target="_blank" rel="noopener">Subscribe via Blogtrottr</a>
+        <a class="btn btn-outline" href="/feed.xml">RSS feed</a>
       </div>
     </div>
   </section>
@@ -206,17 +279,31 @@
 
 <footer class="site-footer">
   <div class="container footer-inner">
-    <span>AI Radar · Made by Benjamin Nieuwenhuijzen</span>
+    <span>AI Radar &middot; Made by Benjamin Nieuwenhuijzen</span>
     <nav class="footer-links" aria-label="Footer">
-      <a class="hit" href="/models/">Model History</a>
-      <a class="hit" href="/about">About</a>
-      <a class="hit" href="/contact">Contact</a>
-      <a class="hit" href="/privacy">Privacy</a>
-      <a class="hit" href="/disclaimer">Disclaimer</a>
+      <a href="/models/">Model History</a>
+      <a href="/about">About</a>
+      <a href="/contact">Contact</a>
+      <a href="/privacy">Privacy</a>
+      <a href="/disclaimer">Disclaimer</a>
+      <a href="/feed.xml">RSS</a>
     </nav>
+    <div class="footer-display">
+      <button type="button" data-theme-toggle>Dark edition</button>
+      <button type="button" data-motion-toggle aria-label="Motion" aria-pressed="true">Motion on</button>
+    </div>
   </div>
 </footer>
 
+<nav class="tabbar" id="tabbar" aria-label="Quick navigation">
+  <a class="tab tab-front" href="/" data-nav="front" aria-current="page">Front page</a>
+  <a class="tab tab-radar" href="/?view=radar" data-nav="radar">Radar</a>
+  <a class="tab tab-models" href="/models/">Models</a>
+  <a class="tab tab-saved" href="/?saved=1" data-nav="saved">Saved<span class="tab-badge" id="savedBadge"></span></a>
+  <a class="tab tab-search" href="/?search=1" data-nav="search">Search</a>
+</nav>
+
+<div class="radar-tip" id="radarTip" hidden></div>
 <div class="visually-hidden" id="announcer" aria-live="polite"></div>
 <noscript><p class="noscript">AI Radar needs JavaScript to show the latest posts. The same posts are in the <a href="/feed.xml">RSS feed</a>.</p></noscript>
 </body>

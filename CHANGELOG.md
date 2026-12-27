@@ -9,7 +9,57 @@ can see exactly what changed between any two versions.
 
 ## [Unreleased]
 
-### Changed
+## [3.0.0] - 2026-12-27
+
+A complete redesign, "The Paper": AI Radar now reads like a newspaper front page, with a
+radar screen and a per-organisation timeline, a dark edition and a tab bar on phones. The
+data, the feeds, the URLs of all pages and the privacy promises are unchanged.
+
+### Changed — redesign
+- **A newspaper front page.** Masthead with edition, date and today's count; a lead story with
+  four more top stories (the same automatic selection as the old carousel, which is gone);
+  The Wire with the eight newest posts; sections for Model releases, each company, Research,
+  Business and Safety & policy; and the newest entries of Model History.
+- **The Radar.** The last seven days as a radar screen: one sector per company, one dot per
+  post, the newest closest to the centre, model releases ringed in red. On the front page and
+  as a screen of its own (`?view=radar`) with 24 hours, 7 days and 30 days.
+- **One menu for everything.** Front page, The Radar, the sections, By company, All posts and
+  Model History, with search beside it and the category chips under it. A section, chip,
+  search, company or Saved replaces the front page with the day-by-day list (the former
+  Timeline view; `?view=timeline` and the `cat` and `company` parameters still work).
+- **Phones** get a tab bar at the bottom (Front page, Radar, Models, Saved, Search), a strip
+  of company marks with today's count, and the theme and motion buttons in the footer.
+- **Typefaces.** Playfair Display, Source Serif 4 and Inter replace the system fonts. They are
+  open source (SIL OFL) and served from ai-radar.eu itself (`assets/fonts/`, about 430 KB as
+  variable WOFF2, loaded on demand), so the site still makes no third-party requests.
+- **Colours.** Paper, ink and one red, in a light and a dark edition. Company names are set in
+  ink; the logos carry the brand colour. The theme button still follows the system setting
+  until you choose.
+- **Model History** has the same masthead and menu and opens as "The Chronicle": key figures
+  (models, organisations, families, milestones, open weights, first entry) and a timeline with
+  one lane per organisation and one dot per model, above the Explorer's search, filters and
+  list. Milestones are marked in the list. The organisation, model and timeline pages are
+  restyled; their content, addresses and data files are the same.
+- **About, Contact, Privacy, Disclaimer and the 404 page** use the new shell; About describes
+  the new front page and names the typefaces, and the Privacy Statement says the typefaces
+  come from ai-radar.eu.
+- **Motion** now governs the radar sweep, the mark in the masthead and the entrance of new
+  content.
+- New favicon in the paper's colours.
+
+### Added
+- **Model releases** on the front page: one headline per model, however many outlets report
+  it, with the number of other reports and a link to the organisation in Model History.
+- **Category counts** on the chips and "This week by category" next to the radar.
+- `scripts/model-history/serve.mjs` serves `.woff2` files.
+
+### Removed
+- The "Today in AI" carousel (its stories are now the lead story and the stories under it) and
+  the By company / Timeline view switch (now menu items).
+
+The changes below were made after 2.1.0 and before the redesign, and ship with this version.
+
+### Changed — before the redesign
 - **Search and filters first.** The view switch, search, Saved and the category chips now sit right
   under the header. The carousel and Latest come below them and step aside while a search or
   filter is on, so the newest model releases are one click away and right under the bar.
@@ -293,7 +343,8 @@ scheduled GitHub Action.
 - English README, MIT license, `.gitignore`, and all code comments translated to
   English.
 
-[Unreleased]: https://github.com/BenjaminNieuwenhuijzen/ai-radar.eu/compare/v2.1.0...HEAD
+[Unreleased]: https://github.com/BenjaminNieuwenhuijzen/ai-radar.eu/compare/v3.0.0...HEAD
+[3.0.0]: https://github.com/BenjaminNieuwenhuijzen/ai-radar.eu/compare/v2.1.0...v3.0.0
 [2.1.0]: https://github.com/BenjaminNieuwenhuijzen/ai-radar.eu/compare/v2.0.0...v2.1.0
 [2.0.0]: https://github.com/BenjaminNieuwenhuijzen/ai-radar.eu/compare/v1.0.0...v2.0.0
 [1.0.0]: https://github.com/BenjaminNieuwenhuijzen/ai-radar.eu/releases/tag/v1.0.0

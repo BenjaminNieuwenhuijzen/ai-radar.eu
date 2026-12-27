@@ -12,7 +12,7 @@
 
    Sections: labels · small helpers · page shell · Explorer · Company · Model Detail ·
    Model Timeline · redirect stub. */
-import { SITE, escapeHtml as esc, formatDate, datetimeAttr, parseDate, normalize } from "./lib.mjs";
+import { SITE, escapeHtml as esc, formatDate, datetimeAttr, parseDate, interval, normalize } from "./lib.mjs";
 import { layoutTimeline, ZOOMS, LABEL_W, LABEL_H, PAD_X, UNKNOWN_DX } from "./timeline.mjs";
 
 /* ---------- Labels (English site text, spec §16.4, §21.4; design 1c/1e) ---------- */
@@ -187,33 +187,49 @@ const PREPAINT = `<script>
   })();
 </script>`;
 
-// aria-current="page" only on /models/ itself; the other pages are inside the section.
+// The shell of every page (assets/pages.css): utility bar, masthead, section menu, footer
+// and the phone tab bar. aria-current="page" only on /models/ itself; the other pages are
+// inside the section. The theme and motion labels are switched by CSS on <html>.
+const THEME_LABEL = `<span class="theme-to-dark">Dark edition</span><span class="theme-to-light">Light edition</span>`;
+const MOTION_LABEL = `<span class="motion-is-on">Motion on</span><span class="motion-is-off">Motion off</span>`;
 const header = current => `<header class="site-header">
   <div class="container">
-    <a class="brand" href="/">
-      <span class="radar" aria-hidden="true"><span class="radar-hand"></span><span class="radar-dot"></span></span>
-      AI Radar
-    </a>
-    <nav class="section-switch" aria-label="Sections">
-      <a href="/">Dashboard</a>
-      <a href="/models/" aria-current="${current}">Model History</a>
-    </nav>
-    <nav class="site-nav" aria-label="Main">
-      <a class="nav-link" href="/about">About</a>
-      <a class="nav-link" href="/feed.xml">RSS</a>
-      <button class="motion-btn" type="button" data-motion-toggle><span class="motion-is-on">Motion on</span><span class="motion-is-off">Motion off</span></button>
-      <button class="theme-btn" type="button" data-theme-toggle><span class="theme-to-dark">Dark<span class="narrow-hide"> mode</span></span><span class="theme-to-light">Light<span class="narrow-hide"> mode</span></span></button>
-      <a class="subscribe-btn" href="/#subscribe">Subscribe</a>
+    <div class="util">
+      <p class="util-note">The latest from the leading AI companies, on one page</p>
+      <nav class="site-nav" aria-label="Main">
+        <a href="/about">About</a>
+        <a href="/feed.xml">RSS</a>
+        <button type="button" data-motion-toggle>${MOTION_LABEL}</button>
+        <button type="button" data-theme-toggle>${THEME_LABEL}</button>
+        <a class="subscribe-btn" href="/#subscribe">Subscribe</a>
+      </nav>
+    </div>
+    <div class="masthead">
+      <a class="brand" href="/">AI <span class="radar" aria-hidden="true"><span class="radar-hand"></span><span class="radar-dot"></span></span> Radar</a>
+      <p class="masthead-note">Model History &middot; a source-based record</p>
+      <a class="subscribe-btn masthead-sub" href="/#subscribe">Subscribe</a>
+    </div>
+    <nav class="section-nav" aria-label="Sections">
+      <a href="/">Front page</a>
+      <a href="/?view=radar">The Radar</a>
+      <a href="/?cat=model-releases">Model releases</a>
+      <a href="/?cat=research">Research</a>
+      <a href="/?cat=business">Business</a>
+      <a href="/?cat=safety-policy">Safety &amp; policy</a>
+      <a href="/#by-company">By company</a>
+      <a href="/?view=timeline">All posts</a>
+      <a class="nav-models" href="/models/" aria-current="${current}">Model History</a>
     </nav>
   </div>
 </header>`;
 
-// The header links are hidden on phones (pages.css), so Model History is in the footer too.
+// The menus are hidden on phones (pages.css): there the tab bar and the footer take over,
+// and the footer carries the theme and motion buttons.
 const footer = current => `<footer class="site-footer">
   <div class="container">
     <span>AI Radar &middot; Made by Benjamin Nieuwenhuijzen</span>
     <nav class="footer-links" aria-label="Footer">
-      <a href="/">Dashboard</a>
+      <a href="/">Front page</a>
       <a href="/models/" aria-current="${current}">Model History</a>
       <a href="/about">About</a>
       <a href="/contact">Contact</a>
@@ -221,8 +237,20 @@ const footer = current => `<footer class="site-footer">
       <a href="/disclaimer">Disclaimer</a>
       <a href="/feed.xml">RSS</a>
     </nav>
+    <div class="footer-display">
+      <button type="button" data-theme-toggle>${THEME_LABEL}</button>
+      <button type="button" data-motion-toggle>${MOTION_LABEL}</button>
+    </div>
   </div>
-</footer>`;
+</footer>
+
+<nav class="tabbar" aria-label="Quick navigation">
+  <a class="tab tab-front" href="/">Front page</a>
+  <a class="tab tab-radar" href="/?view=radar">Radar</a>
+  <a class="tab tab-models" href="/models/" aria-current="${current}">Models</a>
+  <a class="tab tab-saved" href="/?saved=1">Saved</a>
+  <a class="tab tab-search" href="/?search=1">Search</a>
+</nav>`;
 
 // JSON-LD: WebPage + BreadcrumbList; schema.org has no AI-model type, none is claimed (spec §30).
 function jsonLd(p, canonical) {
@@ -237,7 +265,7 @@ function jsonLd(p, canonical) {
 
 /* p: { path, title, description, indexable, main, crumbs, scripts?, redirectTo? }.
    Head order follows about.html: charset, viewport, robots, title, description, canonical,
-   theme-color, Open Graph/Twitter, favicon, pre-paint, styles, pages.js. */
+   theme-color, Open Graph/Twitter, favicon, pre-paint, font preload, styles, pages.js. */
 export function page(p) {
   const canonical = SITE + (p.redirectTo || p.path);
   const robots = p.indexable ? "index, follow" : p.redirectTo ? "noindex" : "noindex, follow";
@@ -250,8 +278,8 @@ export function page(p) {
     `<meta name="description" content="${esc(p.description)}">`,
     `<link rel="canonical" href="${esc(canonical)}">`,
     p.redirectTo ? `<meta http-equiv="refresh" content="0; url=${esc(p.redirectTo)}">` : null,
-    `<meta name="theme-color" content="#f7f6f2" media="(prefers-color-scheme: light)">`,
-    `<meta name="theme-color" content="#111215" media="(prefers-color-scheme: dark)">`,
+    `<meta name="theme-color" content="#fbf8f1" media="(prefers-color-scheme: light)">`,
+    `<meta name="theme-color" content="#14120f" media="(prefers-color-scheme: dark)">`,
     `<meta property="og:type" content="website">`,
     `<meta property="og:site_name" content="AI Radar">`,
     `<meta property="og:title" content="${esc(p.title)}">`,
@@ -262,6 +290,8 @@ export function page(p) {
     `<meta name="twitter:description" content="${esc(p.description)}">`,
     `<link rel="icon" type="image/svg+xml" href="/favicon.svg">`,
     PREPAINT,
+    // The masthead's typeface, fetched early; a redirect stub shows no text.
+    p.redirectTo ? null : `<link rel="preload" href="/assets/fonts/playfair-display-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>`,
     `<link rel="stylesheet" href="/assets/tokens.css">`,
     `<link rel="stylesheet" href="/assets/pages.css">`,
     `<link rel="stylesheet" href="/assets/models.css">`,
@@ -314,7 +344,7 @@ function explorerRow(site, i) {
   return `<li${coAttrs(site, i.org, "mh-row")} data-mh-model="${esc(i.id)}" data-mh-prominence="${esc(m.prominence || "")}">
 <div class="mh-row-model">
 <span class="mh-kicker">${kicker}</span>
-<a class="mh-row-name" href="${esc(i.url)}">${esc(m.name)}</a>
+<span><a class="mh-row-name" href="${esc(i.url)}">${esc(m.name)}</a>${m.prominence === "milestone" ? `<span class="mh-tag">Milestone</span>` : ""}</span>
 <span class="mh-row-cats">${esc(catsText(m))}</span>
 </div>
 <div class="mh-row-date"><span class="mh-date">${timelineHtml(i.td)}</span><span class="mh-prec">${esc(precNote(i.td))}</span></div>
@@ -322,16 +352,100 @@ function explorerRow(site, i) {
 <div class="mh-row-ev">${evShort(i.ev.evidence)}${flagsOf(i)}</div>
 </li>`;
 }
+/* The Timeline on /models/: one lane per organisation, one dot per model, plus the releases
+   per month. A static picture of what the list below holds: positions come from the stored
+   dates (a month-only date sits mid-month; a year-only or missing date is not drawn and is
+   counted in the note). The window is the four calendar years up to the as-of day. */
+const pct = v => (Math.round(v * 100) / 100).toString();
+function lanesHtml(site, orgs) {
+  const end = interval(site.asOf || "");
+  if (!end) return "";
+  const endYear = parseDate(site.asOf).y, startYear = endYear - 3;
+  const d0 = interval(String(startYear))[0], d1 = end[1], span = d1 - d0 || 1;
+  const x = day => pct(((day - d0) / span) * 100);
+  let earlier = 0, undrawn = 0;
+  const months = new Map();
+  const lanes = orgs.map(o => {
+    const dots = [];
+    for (const i of site.chrono(o.routed)) {
+      const p = i.td && parseDate(i.td.dv.value);
+      if (!p || p.precision === "year") { undrawn++; continue; }
+      const iv = interval(p), day = (iv[0] + iv[1]) / 2;
+      if (day < d0) { earlier++; continue; }
+      if (day > d1) continue;
+      const key = `${p.y}-${p.m}`;
+      months.set(key, (months.get(key) || 0) + 1);
+      dots.push(i.m.prominence === "milestone"
+        ? `<circle class="mh-lane-mile" cx="${x(day)}%" cy="11" r="4.5"><title>${esc(i.m.name)} · ${esc(formatDate(i.td.dv))}</title></circle>`
+        : `<circle cx="${x(day)}%" cy="11" r="2.5"/>`);
+    }
+    // Milestones are drawn last, on top of the other dots.
+    dots.sort((a, b) => a.includes("mh-lane-mile") - b.includes("mh-lane-mile"));
+    const ctx = newCtx();
+    return `<li class="mh-lane">
+<a class="mh-lane-org" href="${esc(o.url)}">${logoHtml(site, ctx, o.o.id)}<span class="mh-lane-name">${esc(o.o.name)}</span> <span class="mh-num">${o.routed.length}</span></a>
+<svg class="mh-lane-dots" height="22" aria-hidden="true" focusable="false">${dots.join("")}</svg>
+</li>`;
+  });
+  const peak = Math.max(1, ...months.values());
+  const bars = [], ticks = [];
+  for (let y = startYear; y <= endYear; y++) {
+    ticks.push(`<span class="mh-lanes-year" style="left:${x(interval(String(y))[0])}%">${y}</span>`);
+    for (let m = 1; m <= 12; m++) {
+      const iv = interval({ y, m, d: null, precision: "month" }), n = months.get(`${y}-${m}`) || 0;
+      if (!n || iv[0] > d1) continue;
+      const w = ((Math.min(iv[1], d1) + 1 - iv[0]) / span) * 100, h = (n / peak) * 100;
+      bars.push(`<rect x="${x(iv[0])}%" y="${pct(100 - h)}%" width="${pct(Math.max(w - 0.35, 0.2))}%" height="${pct(h)}%"/>`);
+    }
+  }
+  const notes = [earlier ? `${plural(earlier, "earlier model", "earlier models")}, before ${startYear}, and` : "",
+    undrawn ? `${plural(undrawn, "model", "models")} without a month` : ""].filter(Boolean).join(" ").replace(/,? and$/, "");
+  return `<section class="mh-lanes container" aria-labelledby="mh-lanes-title">
+<div class="mh-lanes-head">
+<h2 id="mh-lanes-title" class="mh-lanes-title">The Timeline</h2>
+<p class="mh-lanes-sub">Who released what, and when. One lane per organisation, one dot per model.</p>
+<ul class="mh-lanes-key"><li><span class="mh-key-dot"></span>Model</li><li><span class="mh-key-mile"></span>Milestone</li><li><span class="mh-key-bar"></span>Releases per month</li></ul>
+</div>
+<div class="mh-lanes-chart">
+<div class="mh-lanes-top">
+<p class="mh-legend">Releases per month · peak ${peak}</p>
+<svg class="mh-lanes-bars" height="44" aria-hidden="true" focusable="false">${bars.join("")}</svg>
+<div class="mh-lanes-years" aria-hidden="true">${ticks.join("")}</div>
+</div>
+<ol class="mh-lanes-list">
+${lanes.join("\n")}
+</ol>
+</div>
+<p class="mh-lanes-note">${notes ? `${esc(notes)} ${earlier + undrawn === 1 ? "is" : "are"} in the list below, not in this picture. ` : ""}As of ${esc(formatDate({ value: site.asOf }))}.</p>
+</section>`;
+}
 export function explorerPage(site) {
   const orgs = site.orgs.filter(o => o.routed.length);
   const n = site.models.length;
   // Not one full record yet: the page says so and is not indexed (see sitemapXml).
   const hasFull = site.models.some(i => i.m.coverage === "full");
   const notice = hasFull ? "" : `\n<p class="mh-notice">Model History is being prepared: ${n ? "the records below are not complete yet" : "no model records are published yet"}.</p>`;
+  // Key figures of the record, counted from the same models the list shows.
+  const years = site.models.map(i => i.td && parseDate(i.td.dv.value)).filter(Boolean).map(p => p.y);
+  const openWeights = site.models.filter(i => { const ow = i.m.capabilities && i.m.capabilities.openWeights; return ow && ow.value === true; }).length;
+  const figures = [[n, n === 1 ? "Model" : "Models"], [orgs.length, orgs.length === 1 ? "Organisation" : "Organisations"],
+    [new Set(site.models.map(i => i.m.familyId).filter(Boolean)).size, "Families"],
+    [site.models.filter(i => i.m.prominence === "milestone").length, "Milestones", " mh-figure-red"],
+    [openWeights, "Open weights"], [years.length ? Math.min(...years) : "–", "First entry"]];
+  const byCount = [...orgs].sort((a, b) => b.routed.length - a.routed.length || (a.o.name < b.o.name ? -1 : 1));
   const main = `<main id="main" class="mh mh-explorer" data-mh-view="explorer">
 <header class="mh-hero container">
-<h1 class="mh-title">Model History</h1>
-<p class="mh-lead">Which models each organisation released, when, and what changed. Every claim links to its sources.</p>${notice}
+<div class="mh-head-main">
+<p class="mh-kicker"><span class="mh-kicker-red">Model History</span> A source-based record, not a ranking</p>
+<h1 class="mh-title">The <em>Chronicle</em></h1>
+<p class="mh-lead">Which models each organisation released, when, and what changed. Dates keep the precision their source gives, and every claim links to its sources.</p>${notice}
+</div>
+<dl class="mh-figures">
+${figures.map(([v, l, c]) => `<div class="mh-figure${c || ""}"><dt>${esc(l)}</dt><dd>${esc(v)}</dd></div>`).join("\n")}
+</dl>
+</header>
+${n ? lanesHtml(site, byCount) : ""}
+<div class="mh-explorer-top container">
 <div id="mh-controls" class="mh-controls" hidden>
 <input type="search" id="mh-search" aria-label="Search models" autocomplete="off" spellcheck="false" placeholder="Search models, aliases, families or organisations">
 <div id="mh-sort" class="mh-seg" role="group" aria-label="Sort">
@@ -342,7 +456,7 @@ export function explorerPage(site) {
 </div>
 <button type="button" id="mh-filter-toggle" class="mh-filter-toggle" aria-expanded="false" aria-controls="mh-facets">Filters</button>
 </div>
-</header>
+</div>
 <div class="mh-explorer-body container">
 <aside class="mh-facets-col" aria-label="Filters">
 <div id="mh-facets" class="mh-facets"></div>
