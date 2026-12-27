@@ -153,8 +153,8 @@ test("the page shell follows about.html: head order, header, footer, Model Histo
   assert.match(html, /<html lang="en">/);
   assert.match(html, /<a class="skip-link" href="#main">Skip to content<\/a>/);
   // The Dashboard | Model History switch next to the logo, the same on every page of the site.
-  assert.match(html, /<nav class="section-switch" aria-label="Sections">\s*<a href="\/">Dashboard<\/a>\s*<a href="\/models\/" aria-current="true">Model History<\/a>\s*<\/nav>/);
-  assert.match(page("index.html"), /<nav class="section-switch" aria-label="Sections">\s*<a href="\/">Dashboard<\/a>\s*<a href="\/models\/" aria-current="page">Model History<\/a>/);
+  assert.match(html, /<nav class="section-nav" aria-label="Sections">\s*<a href="\/">Front page<\/a>[\s\S]*?<a class="nav-models" href="\/models\/" aria-current="true">Model History<\/a>\s*<\/nav>/);
+  assert.match(page("index.html"), /<nav class="section-nav" aria-label="Sections">\s*<a href="\/">Front page<\/a>[\s\S]*?<a class="nav-models" href="\/models\/" aria-current="page">Model History<\/a>/);
   assert.ok(!/class="nav-link" href="\/(models\/)?"/.test(html), "not twice: the section links left the main nav");
   assert.match(html, /<footer class="site-footer">[\s\S]*?<a href="\/models\/" aria-current="true">Model History<\/a>/, "also in the footer: the header links are hidden on phones");
   assert.match(html, /<title>Orbit 2 · Example Lab · Model History · AI Radar<\/title>/);
@@ -722,8 +722,9 @@ test("the dashboard link appears only for organisations with a radarCompanyId", 
   const link = 'href="/?view=timeline&amp;cat=model-releases&amp;company=acme"';
   assert.ok(tpage("acme/index.html").includes(link));
   assert.ok(tpage("acme/rocket-2/index.html").includes(link));
-  assert.ok(!tpage("quiet-lab/index.html").includes("?view=timeline"));
-  assert.ok(!tpage("quiet-lab/whisper-1/index.html").includes("?view=timeline"));
+  // The section menu links to "/?view=timeline" on every page; the company link is the one with company=.
+  assert.ok(!tpage("quiet-lab/index.html").includes("company="));
+  assert.ok(!tpage("quiet-lab/whisper-1/index.html").includes("company="));
 });
 
 test("a company page without a full model is noindex and not in the sitemap", () => {

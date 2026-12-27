@@ -1,11 +1,15 @@
-/* AI Radar dashboard (redesign 1c "Hybrid").
+/* AI Radar front page (redesign 3 "The Paper").
    Plain JS, no dependencies, no build step. The page reads /data.json (rebuilt every two
-   hours by a GitHub Action) and, when the build has an API key, /digest.json for the
-   "Today in AI" carousel. Everything is same-origin: no CDNs, proxies or analytics.
+   hours by a GitHub Action), when the build has an API key /digest.json for the lead
+   stories, and /models/index.json for the Model History band. Everything is same-origin:
+   no CDNs, proxies or analytics.
 
-   Sections: config · logos · companies & categories · helpers · taxonomy · storage ·
-   state · data · render helpers · header · carousel · latest · feed · live updates ·
-   theme & motion · events · init. */
+   Three screens share the page: the front page (lead story, radar, wire and the sections),
+   the radar on its own, and the day-by-day list of results.
+
+   Sections: config · companies & categories · helpers · taxonomy · storage · state · data ·
+   render helpers · header · top stories · wire · radar · model releases · by company ·
+   desks · chronicle · results · dispatcher · live updates · theme & motion · events · init. */
 (function () {
 "use strict";
 
@@ -23,12 +27,14 @@ if (!window.AIRadarRegistry) {
 }
 
 /* ---------- Config ---------- */
-const SLIDE_SECONDS = 7;          // carousel autoplay interval
-const MAX_SLIDES = 5;
-const POSTS_PER_CARD = 4;         // collapsed card: lead + 3 rows (mobile: lead + 2)
-const CARD_MAX = 12;              // posts in an expanded card
-const TIMELINE_PAGE = 50;         // timeline rows per "Load more"
-const LATEST_COUNT = 5;
+const TOP_STORIES = 5;            // the lead story and the four under it
+const POSTS_PER_CARD = 4;         // a company desk: lead + 3 rows (phones: lead + 2)
+const CARD_MAX = 12;              // posts in an expanded desk
+const TIMELINE_PAGE = 50;         // list rows per "Load more"
+const LATEST_COUNT = 8;           // rows in The Wire
+const CONTACTS = 10;              // rows next to the big radar
+const RELEASES = 4;               // cards under "Model releases"
+const CHRONICLE = 9;              // models in the Model History band
 const POLL_MS = 5 * 60 * 1000;    // background check for a new build
 const FRESH_MS = 3500;            // how long new posts keep their highlight class
 const HOUR = 3600000, DAY = 86400000, WEEK = 7 * DAY;
@@ -290,14 +296,17 @@ const state = {
   pendingIds: [],
   fresh: new Set(),       // ids highlighted after the pill click
   digest: null,           // valid, recent digest.json v2 or null
-  view: "company",        // "company" | "timeline" (URL)
+  view: "front",          // "front" | "radar" | "timeline" (URL)
   cat: "all",             // category key (URL)
-  company: "",            // company id: timeline limited to one company (URL)
+  company: "",            // company id: the list limited to one company (URL)
   query: "",
-  savedOnly: false,
+  savedOnly: false,       // (URL)
+  searchOpen: false,      // phones: the search field is on screen
+  range: "7d",            // the big radar's range
+  chronicle: undefined,   // the Model History band: undefined = not asked yet, null = not there
   saved: new Set(),
-  expanded: {},           // company id -> expanded card
-  shown: TIMELINE_PAGE,   // timeline rows rendered
+  expanded: {},           // company id -> expanded desk
+  shown: TIMELINE_PAGE,   // list rows rendered
   motion: true,
   loaded: false,
   failed: false,          // last refresh failed
@@ -382,6 +391,7 @@ function applyData(data, posts) {
   const next = Date.parse(data.nextFetchAt), now = Date.now();
   state.nextRefreshAt = next > now ? next : nextSlot(now);
   renderStatus();
+  renderChipCounts();
   updateSavedBtn();
 }
 
@@ -395,11 +405,15 @@ function filtered() {
 }
 
 /* ---------- Render helpers ---------- */
-const BOOKMARK = '<svg viewBox="0 0 24 24" width="13" height="13" aria-hidden="true" focusable="false"><path d="M6 3h12v18l-6-4-6 4z"/></svg>';
-const coClass = co => (co.hue == null ? " co-neutral" : "");
-const coStyle = co => (co.hue == null ? "" : ` style="--h:${co.hue}"`);
+const BOOKMARK = '<svg class="bm" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><path d="M6 3h12v18l-6-4.5L6 21z"/></svg>';
 const freshClass = p => (state.fresh.has(p.id) ? " is-fresh" : "");
 const fullDate = p => shortDate(p.t) + " " + new Date(p.t).getUTCFullYear() + (p.dateOnly ? "" : ", " + hhmm(p.t) + " UTC");
+
+// Google News posts name their outlet; a company's own post shows the site it is on.
+function sourceOf(p) {
+  if (p.thirdParty && p.via) return p.via;
+  try { return new URL(p.link).hostname.replace(/^www\./, ""); } catch (e) { return p.via || p.co.display; }
+}
 
 // Metadata label: the post's primary category, or the active chip when the post has it.
 function catLabel(p) {
@@ -446,23 +460,42 @@ const metaHtml = p => `<span class="meta">${esc(catLabel(p))} · ${relHtml(p)}</
 const saveTip = on => (on ? "Remove from saved" : "Save post");
 function saveHtml(p) {
   const on = state.saved.has(p.id);
-  return `<button type="button" class="save hit" data-save="${p.id}" aria-pressed="${on}" aria-label="Save: ${esc(p.title)}" title="${saveTip(on)}">${BOOKMARK}</button>`;
+  return `<button type="button" class="save" data-save="${p.id}" aria-pressed="${on}" aria-label="Save: ${esc(p.title)}" title="${saveTip(on)}">${BOOKMARK}</button>`;
 }
 
 /* ---------- Header ---------- */
+// The masthead reads like a paper's: an edition per six hours of UTC, numbered by the day.
+const EDITIONS = ["Night edition", "Morning edition", "Afternoon edition", "Evening edition"];
+const dayOfYear = t => Math.floor((t - Date.UTC(new Date(t).getUTCFullYear(), 0, 0)) / DAY);
+const plural = (n, one, many) => n + " " + (n === 1 ? one : many);
 function renderStatus() {
-  const d = state.data;
+  const d = state.data, now = Date.now();
   const at = d ? Date.parse(d.lastFetchedAt || d.generated) : NaN;
-  el.updated.textContent = "Updated " + (isFinite(at) ? hhmm(at) : "--:--") + " UTC";
+  const time = isFinite(at) ? hhmm(at) : "--:--";
+  el.updated.innerHTML = "Updated <strong>" + time + " UTC</strong>";
   // "Sources" = the build's feed count (data.json "sources"); older data lacks it,
-  // then the number of cards stands in.
+  // then the number of company desks stands in.
   const feeds = d && d.sources > 0 ? d.sources : COMPANIES.length;
   el.sources.textContent = feeds + " sources";
   el.sources.title = d && d.sources > 0
-    ? d.sources + " source feeds behind " + (COMPANIES.length - 1) + " company cards and Across AI"
+    ? d.sources + " source feeds behind " + (COMPANIES.length - 1) + " companies and Across AI"
     : (COMPANIES.length - 1) + " companies plus Across AI";
   el.live.classList.toggle("is-offline", state.failed);
   el.liveLabel.textContent = state.failed ? "Offline" : "Live";
+
+  const ref = isFinite(at) ? at : now, dt = new Date(ref), today = new Date(now);
+  const edition = EDITIONS[Math.floor(dt.getUTCHours() / 6)];
+  el.editionName.textContent = edition;
+  el.editionText.textContent = "No. " + dayOfYear(ref) + " of " + dt.getUTCFullYear() + " · " + (COMPANIES.length - 1) + " companies, " +
+    (d && d.sources > 0 ? d.sources + " feeds, " : "") + "refreshed every two hours.";
+  el.dateLong.textContent = DAYS[today.getUTCDay()] + ", " + today.getUTCDate() + " " + MONTHS[today.getUTCMonth()] + " " + today.getUTCFullYear();
+  el.dateEdition.textContent = isFinite(at) ? edition + " · " + time + " UTC" : "";
+  el.mastStatus.textContent = state.failed ? "Offline · showing " + time + " UTC" : shortDate(now) + " · Updated " + time + " UTC";
+  el.mastStatus.parentElement.classList.toggle("is-offline", state.failed);
+  if (d) {
+    el.count24.textContent = state.posts.filter(p => p.t <= now + HOUR && now - p.t <= DAY).length;
+    el.countModels.textContent = state.posts.filter(p => p.model && now - p.t <= WEEK).length;
+  }
 }
 
 // Every second: the countdown. At zero, check for the new build and move to the next slot.
@@ -484,41 +517,40 @@ function refreshRelTimes() {
   });
 }
 
-/* ---------- Carousel ---------- */
-// stopped = autoplay switched off for this carousel with its pause button.
-const car = { slides: [], index: 0, hover: false, focus: false, stopped: false, key: "" };
-
-// Slides come from the digest (AI-written text) when there is a recent one, else they
+/* ---------- Top stories: the lead and the four stories under it ---------- */
+// Stories come from the digest (AI-written text) when there is a recent one, else they
 // are picked automatically: recent model releases first, then research and product news,
 // one per company, with image. Only a company's own feeds, and only those three kinds of
 // update: a celebrity event, a conference teaser or an outlet's headline is not a top story,
-// so fewer than five slides is fine.
-function pickSlides() {
+// so fewer than five stories is fine.
+function pickTop() {
   const d = state.digest;
   if (d) {
-    const slides = [];
+    const stories = [];
     for (const it of d.items) {
       const p = it && state.byId.get(it.sourcePostId);
-      if (!p || slides.length >= MAX_SLIDES) continue;
-      slides.push({ post: p, title: String(it.title || p.title), text: String(it.text || "") });
+      if (!p || stories.length >= TOP_STORIES) continue;
+      stories.push({ post: p, title: String(it.title || p.title), text: String(it.text || "") });
     }
-    if (slides.length) return { digest: true, date: Date.parse(d.date + "T12:00:00Z"), slides };
+    if (stories.length) return { digest: true, stories };
   }
   const now = Date.now(), picks = [], used = new Set();
   const withImage = state.posts.filter(p => p.image && p.t <= now + HOUR && isTopStory(p));
   const take = (list, pred) => {
     for (const p of list) {
-      if (picks.length >= MAX_SLIDES) return;
+      if (picks.length >= TOP_STORIES) return;
       if (!used.has(p.co.id) && pred(p)) { picks.push(p); used.add(p.co.id); }
     }
   };
   for (const hours of [72, 168]) {        // widen to 7 days only when 72 hours is too thin
-    if (picks.length >= MAX_SLIDES) break;
+    if (picks.length >= TOP_STORIES) break;
     const recent = withImage.filter(p => now - p.t <= hours * HOUR);
     take(recent, p => p.model);
     take(recent, () => true);
   }
-  return { digest: false, date: now, slides: picks.map(p => ({ post: p, title: p.title, text: p.desc })) };
+  // A week without a single top story: the newest post leads, so the page never opens empty.
+  if (!picks.length && state.posts.length) picks.push(state.posts[0]);
+  return { digest: false, stories: picks.map(p => ({ post: p, title: p.title, text: p.desc })) };
 }
 
 // A top story, from the company's own feed (not Google News, not Across AI): a model release,
@@ -532,104 +564,54 @@ function isTopStory(p) {
   return p.cats[0] === "onderzoek" || (p.cats[0] === "product" && ANNOUNCES.test(p.title));
 }
 
-function slideHtml(s, i, n) {
+const linkAttrs = p => `href="${esc(p.link)}" target="_blank" rel="noopener"`;
+const kickerHtml = (red, p) => `<p class="kicker"><span class="kicker-red">${esc(red)}</span><span class="kicker-co">${esc(p.co.display)}</span></p>`;
+const longDay = p => { const d = new Date(p.t); return DAYS[d.getUTCDay()] + " " + d.getUTCDate() + " " + MONTHS[d.getUTCMonth()]; };
+
+function leadStoryHtml(s, pick) {
+  const p = s.post, text = s.text.trim(), long = text.length > 170;
+  const badge = pick.digest
+    ? `<span class="badge" title="Written by an AI model from the linked posts. Check the original before relying on it.">AI-generated</span>`
+    : `<span class="badge" title="Picked automatically from the companies' own posts: recent model releases first, then research and product news, one per company. Not AI-generated.">Auto-selected</span>`;
+  const words = storyWords(p.title);
+  const more = state.posts.filter(q => q.co.id === p.co.id && q.id !== p.id && !sameStory(words, storyWords(q.title))).slice(0, 3);
+  return `<p class="kicker"><span class="kicker-red">Lead story · ${esc(CAT_BY_KEY[p.cats[0]].label)}</span><span class="kicker-co">${esc(p.co.display)}</span>${badge}</p>
+<h2 class="lead-title"><a ${linkAttrs(p)}>${esc(s.title)}</a></h2>
+${text && !long ? `<p class="lead-deck">${esc(text)}</p>` : ""}
+<p class="byline">${postLogo(p, 16)}<strong>${esc(p.co.display)}</strong><span>${esc(sourceOf(p))}</span><span>${longDay(p)}</span>${relHtml(p, true)}${saveHtml(p)}</p>
+${p.image ? mediaHtml(p, "media-lead", { link: true, eager: true }) : ""}
+${long ? `<p class="lead-text">${esc(text)}</p>` : ""}
+<p class="lead-read"><a class="more-link" ${linkAttrs(p)}>Read at ${esc(sourceOf(p))}<span class="visually-hidden">: ${esc(p.title)}</span> →</a></p>
+${more.length ? `<div class="more-on"><h3 class="label">More from ${esc(p.co.display)}</h3>${more.map(q =>
+    `<a class="more-on-row post${freshClass(q)}" ${linkAttrs(q)}><span class="more-on-title">${esc(q.title)}</span>${metaHtml(q)}</a>`).join("")}</div>` : ""}`;
+}
+
+function storyHtml(s) {
   const p = s.post;
-  // A div: ARIA in HTML does not allow role="group" on <article>.
-  return `<div class="slide${coClass(p.co)}"${coStyle(p.co)} role="group" aria-roledescription="slide" aria-label="${i + 1} of ${n}">
-  <div class="slide-text">
-    <p class="slide-kicker">${postLogo(p, 28)}<span class="co-name">${esc(p.co.display)}</span><span class="slide-cat">${esc(CAT_BY_KEY[p.cats[0]].label)}</span></p>
-    <h3 class="slide-title">${esc(s.title)}</h3>
-    ${s.text ? `<p class="slide-desc">${esc(s.text)}</p>` : ""}
-    <p class="slide-foot"><a class="slide-link hit" href="${esc(p.link)}" target="_blank" rel="noopener">Read the original<span class="visually-hidden">: ${esc(p.title)}</span> →</a><span class="slide-meta">${p.via ? `<span class="slide-via">${esc(p.via)}</span>&nbsp;·&nbsp;` : ""}${relHtml(p, true)}</span></p>
-  </div>
-  ${mediaHtml(p, "media-slide", { link: true, eager: i === 0 })}
-</div>`;
+  return `<article class="story post${freshClass(p)}">
+  ${mediaHtml(p, "media-story", { link: true })}
+  ${kickerHtml(CAT_BY_KEY[p.cats[0]].label, p)}
+  <h3 class="story-title"><a ${linkAttrs(p)}>${esc(s.title)}</a></h3>
+  ${s.text ? `<p class="story-desc">${esc(s.text)}</p>` : ""}
+  <p class="story-foot"><span class="meta">${esc(sourceOf(p))} · ${relHtml(p, true)}</span>${saveHtml(p)}</p>
+</article>`;
 }
 
-function renderCarousel() {
-  const pick = pickSlides(), n = pick.slides.length;
-  const key = pick.slides.map(s => s.post.id + s.title).join("|") + pick.digest;
-  el.hero.classList.toggle("no-carousel", !n);
-  el.carousel.hidden = !n;
-  el.carouselTitle.textContent = "Today in AI";
-  el.carouselDate.textContent = " · " + shortDate(pick.date);
-  el.carouselBadge.hidden = false;
-  el.carouselBadge.textContent = pick.digest ? "AI-generated" : "Auto-selected";
-  el.carouselBadge.title = pick.digest
-    ? "Written by an AI model from the linked posts. Check the original before relying on it."
-    : "Picked automatically from the companies' own posts: recent model releases first, then research and product news, one per company. Not AI-generated.";
-  el.carouselCtrl.hidden = n < 2;
-  el.progress.hidden = n < 2;
-  if (key === car.key) return;             // same slides: keep position and progress
-  car.key = key;
-  car.slides = pick.slides;
-  car.index = 0;
-  el.slides.innerHTML = pick.slides.map((s, i) => slideHtml(s, i, n)).join("");
-  el.progress.innerHTML = pick.slides.map((s, i) =>
-    `<button type="button" class="seg" data-seg="${i}" aria-label="Slide ${i + 1} of ${n}: ${esc(s.title)}" title="${esc(s.title)}"><span class="seg-track"><span class="seg-fill"></span></span></button>`).join("");
-  goSlide(0, false);
+let topKey = "";
+function renderTop() {
+  const pick = pickTop(), [lead, ...rest] = pick.stories;
+  const key = pick.stories.map(s => s.post.id + s.title).join("|") + pick.digest + [...state.fresh].join();
+  if (key === topKey) return;               // same stories: keep the images on screen
+  topKey = key;
+  el.leadStory.removeAttribute("aria-busy");
+  el.leadStory.hidden = !lead;
+  el.leadStory.innerHTML = lead ? leadStoryHtml(lead, pick) : "";
+  el.secondRow.hidden = !rest.length;
+  el.secondRow.innerHTML = rest.map(storyHtml).join("");
 }
 
-function goSlide(i, manual) {
-  const n = car.slides.length;
-  if (!n) return;
-  car.index = ((i % n) + n) % n;
-  // Announce slide changes the reader asked for, not the ones autoplay makes.
-  el.slides.setAttribute("aria-live", manual ? "polite" : "off");
-  // Focus on the outgoing slide's link would fall to <body> once that slide is inert:
-  // it moves to the new slide's link instead, so arrow keys keep working.
-  const hadFocus = el.slides.contains(document.activeElement);
-  [...el.slides.children].forEach((s, k) => {
-    const on = k === car.index;
-    s.classList.toggle("is-active", on);
-    s.inert = !on;
-    if (on) s.removeAttribute("aria-hidden"); else s.setAttribute("aria-hidden", "true");
-  });
-  if (hadFocus) {
-    const link = el.slides.children[car.index].querySelector(".slide-link");
-    if (link) link.focus({ preventScroll: true });
-  }
-  [...el.progress.children].forEach((b, k) => {
-    b.classList.toggle("is-past", k < car.index);
-    b.classList.toggle("is-active", k === car.index);
-    if (k === car.index) {
-      b.setAttribute("aria-current", "true");
-      // A fresh element restarts the fill animation from zero (manual navigation resets progress).
-      const f = b.firstElementChild.firstElementChild;
-      f.replaceWith(f.cloneNode(false));
-    } else b.removeAttribute("aria-current");
-  });
-  syncCarousel();
-}
-
-// Autoplay runs as a CSS animation on the active segment; pausing only flips its
-// play-state, and the slide advances on animationend.
-const PAUSE_ICON = '<svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><rect x="2" y="1.5" width="2.8" height="9"/><rect x="7.2" y="1.5" width="2.8" height="9"/></svg>';
-const PLAY_ICON = '<svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M3 1.5v9l7.5-4.5z"/></svg>';
-function syncCarousel() {
-  const n = car.slides.length, auto = state.motion && n > 1 && !car.stopped;
-  const paused = car.hover || car.focus || document.hidden;
-  el.carousel.classList.toggle("no-autoplay", !auto);
-  el.carousel.classList.toggle("is-paused", auto && paused);
-  el.slideCount.textContent = (n ? car.index + 1 : 0) + " / " + n + (!auto || paused ? " · paused" : "");
-  // The pause button only matters while autoplay is possible (Motion on). With Motion off
-  // nothing moves, so it is hidden on phones too: there is nothing to stop.
-  el.carToggle.hidden = !state.motion;
-  const label = car.stopped ? "Start automatic slide changes" : "Pause automatic slide changes";
-  if (el.carToggle.getAttribute("aria-label") !== label || !el.carToggle.firstChild) {
-    el.carToggle.setAttribute("aria-label", label);
-    el.carToggle.title = label;
-    el.carToggle.innerHTML = car.stopped ? PLAY_ICON : PAUSE_ICON;
-  }
-}
-function toggleRotation() {
-  car.stopped = !car.stopped;
-  if (!car.stopped) goSlide(car.index, false);   // resume: the active segment fills from zero
-  else syncCarousel();
-}
-
-/* ---------- Latest ---------- */
-// Clock time like the design; date-only posts show their day instead of a fake 00:00.
+/* ---------- The Wire (latest) ---------- */
+// Clock time like a wire feed; date-only posts show their day instead of a fake 00:00.
 function latestTime(p) {
   const d = new Date(p.t);
   return p.dateOnly ? d.getUTCDate() + " " + MONTHS[d.getUTCMonth()].slice(0, 3) : hhmm(p.t);
@@ -650,15 +632,206 @@ function pickLatest(posts) {
   return picks.map(x => x.p);
 }
 function renderLatest() {
-  el.latestList.innerHTML = pickLatest(state.posts).map(p =>
-    `<a class="latest-row post${freshClass(p)}${coClass(p.co)}"${coStyle(p.co)} href="${esc(p.link)}" target="_blank" rel="noopener">
-  <span class="latest-text"><span class="latest-meta">${postLogo(p, 18)}<span class="co-name">${esc(p.co.display)}</span><time datetime="${new Date(p.t).toISOString()}" title="${esc(fullDate(p))}">${latestTime(p)}</time></span><span class="latest-title">${esc(p.title)}</span></span>
-  ${mediaHtml(p, "media-latest")}
-</a>`).join("");
+  el.latestList.innerHTML = pickLatest(state.posts).map(wireRowHtml).join("");
+}
+function wireRowHtml(p) {
+  return `<a class="wire-row post${freshClass(p)}" ${linkAttrs(p)}>
+  <time class="wire-time" datetime="${new Date(p.t).toISOString()}" title="${esc(fullDate(p))}">${latestTime(p)}</time>
+  <span class="wire-body"><span class="wire-co">${esc(p.co.display)}${p.about ? " · " + esc(p.about.display) : ""}</span><span class="wire-title">${esc(p.title)}</span><span class="meta">${esc(sourceOf(p))} · ${relHtml(p, true)}</span></span>
+</a>`;
 }
 
-/* ---------- Feed: by company ---------- */
-// Cards: most posts this week first, then the most recent post, then config order.
+/* ---------- The Radar ---------- */
+/* Every post in the range is a dot: the angle is its company's sector (busiest company
+   first, clockwise from the top), the distance from the centre its age. The three rings
+   are not linear: the newest part of the range gets the most room. A post keeps its place
+   within its sector from one build to the next (the offset comes from its id). */
+const RANGES = {
+  "24h": { ms: DAY, rings: [[6 * HOUR, "6h"], [12 * HOUR, "12h"], [DAY, "24h"]], label: "Last 24 hours", words: "the last 24 hours" },
+  "7d": { ms: WEEK, rings: [[DAY, "24h"], [3 * DAY, "3d"], [WEEK, "7d"]], label: "Last 7 days", words: "the last 7 days" },
+  "30d": { ms: 30 * DAY, rings: [[WEEK, "7d"], [14 * DAY, "14d"], [30 * DAY, "30d"]], label: "Last 30 days", words: "the last 30 days" }
+};
+const unit = s => cyrb53(s) / 9007199254740992;          // 0..1, stable per string
+const shortName = co => co.display.replace(/ AI$/, "");
+function radarModel(rangeKey) {
+  const range = RANGES[rangeKey], now = Date.now();
+  const posts = state.posts.filter(p => p.t <= now + HOUR && now - p.t <= range.ms);
+  const count = new Map();
+  posts.forEach(p => count.set(p.co.id, (count.get(p.co.id) || 0) + 1));
+  const order = [...COMPANIES].sort((a, b) => (count.get(b.id) || 0) - (count.get(a.id) || 0) || a.order - b.order);
+  const slot = new Map(order.map((c, k) => [c.id, k])), n = order.length;
+  const [b1, b2, b3] = range.rings.map(r => r[0]);
+  const rOf = age => (age <= b1 ? 0.06 + 0.34 * (age / b1) : age <= b2 ? 0.40 + 0.30 * ((age - b1) / (b2 - b1)) : 0.70 + 0.27 * ((age - b2) / (b3 - b2)));
+  const dots = posts.map(p => {
+    const age = Math.max(0, now - p.t);
+    const a = ((slot.get(p.co.id) + 0.14 + 0.72 * unit(p.id)) / n) * 2 * Math.PI - Math.PI / 2;
+    const r = Math.min(0.97, Math.max(0.05, rOf(age) + (unit(p.id + "r") - 0.5) * 0.03));
+    return { p, x: r * Math.cos(a), y: r * Math.sin(a), tier: age <= b1 ? 0 : age <= b2 ? 1 : 2 };
+  });
+  return { range, posts, order, count, dots, n };
+}
+
+// The scope as SVG, 400 x 400 user units. bare = the small teaser: no labels, no links.
+function scopeSvg(m, bare) {
+  const C = 200, S = bare ? 196 : 138, f = v => v.toFixed(1);
+  const posts = m.posts.length;
+  let s = `<svg class="scope${bare ? " scope-bare" : ""}" viewBox="0 0 400 400" ${bare ? 'aria-hidden="true"' : `role="group" aria-label="Radar of ${m.range.words}: ${plural(posts, "post", "posts")}, newest in the centre, one sector per company. The same posts are listed next to it."`} focusable="false">`;
+  s += `<circle class="sc-face" cx="200" cy="200" r="${S}"/><circle class="sc-ring" cx="200" cy="200" r="${f(S * 0.7)}"/><circle class="sc-ring sc-core" cx="200" cy="200" r="${f(S * 0.4)}"/>`;
+  for (let k = 0; k < m.n; k++) {
+    const a = (k / m.n) * 2 * Math.PI - Math.PI / 2;
+    s += `<line class="sc-sector" x1="200" y1="200" x2="${f(C + S * Math.cos(a))}" y2="${f(C + S * Math.sin(a))}"/>`;
+  }
+  // The sweep: a fading trail behind the hand, eight slices of 8.5 degrees.
+  const at = deg => { const r = (deg * Math.PI) / 180; return f(C + S * Math.sin(r)) + " " + f(C - S * Math.cos(r)); };
+  s += `<g class="sc-sweep" aria-hidden="true">`;
+  for (let i = 0; i < 8; i++) s += `<path d="M200 200L${at(-(i + 1) * 8.5)}A${S} ${S} 0 0 1 ${at(-i * 8.5)}Z" fill-opacity="${(0.26 * (1 - (i + 0.5) / 8)).toFixed(3)}"/>`;
+  s += `<line x1="200" y1="200" x2="200" y2="${C - S}"/></g>`;
+  // Model releases last, so they sit on top of the ordinary dots.
+  const dots = [...m.dots].sort((a, b) => Number(a.p.model) - Number(b.p.model) || b.tier - a.tier);
+  for (const d of dots) {
+    const cx = f(C + S * d.x), cy = f(C + S * d.y);
+    const shape = d.p.model
+      ? `<circle class="sc-rel-ring" cx="${cx}" cy="${cy}" r="${bare ? 4.5 : 6}"/><circle class="sc-rel-core" cx="${cx}" cy="${cy}" r="${bare ? 1.7 : 2.4}"/>`
+      : `<circle cx="${cx}" cy="${cy}" r="${bare ? 2.2 : 3}"/>`;
+    s += bare
+      ? `<g class="sc-dot sc-t${d.tier}${d.p.model ? " sc-rel" : ""}">${shape}</g>`
+      : `<a class="sc-dot sc-t${d.tier}${d.p.model ? " sc-rel" : ""}" ${linkAttrs(d.p)} tabindex="-1" aria-hidden="true" data-dot="${d.p.id}">${shape}</a>`;
+  }
+  s += `<circle class="sc-now-halo" cx="200" cy="200" r="${bare ? 6 : 7.5}"/><circle class="sc-now" cx="200" cy="200" r="${bare ? 3.5 : 4.5}"/>`;
+  if (!bare) {
+    m.range.rings.forEach(([, text], i) => {
+      const r = [0.4, 0.7, 1][i];
+      s += `<text class="sc-ringlabel${i ? "" : " sc-ringlabel-core"}" x="200" y="${f(C - S * r + (i === 2 ? 13 : 3.5))}" text-anchor="middle" aria-hidden="true">${text}</text>`;
+    });
+    m.order.forEach((co, k) => {
+      const a = ((k + 0.5) / m.n) * 2 * Math.PI - Math.PI / 2, cx = Math.cos(a), sy = Math.sin(a), n = m.count.get(co.id) || 0;
+      const x = f(C + (S + 9) * cx), y = C + (S + 9) * sy + (sy < -0.3 ? -16 : sy > 0.3 ? 12 : -2);
+      const anchor = cx > 0.3 ? "start" : cx < -0.3 ? "end" : "middle";
+      s += `<a class="sc-label" href="/?company=${co.id}" data-company="${co.id}" aria-label="${esc(co.display)}: ${plural(n, "post", "posts")}. Show only these."><text x="${x}" y="${f(y)}" text-anchor="${anchor}"><tspan class="sc-name">${esc(shortName(co))}</tspan><tspan class="sc-n" x="${x}" dy="13">${n}</tspan></text></a>`;
+    });
+  }
+  return s + "</svg>";
+}
+
+function radarStatsHtml(m) {
+  const now = Date.now(), top = m.order[0], topN = m.count.get(top.id) || 0;
+  const day = state.posts.filter(p => p.t <= now + HOUR && now - p.t <= DAY).length;
+  const models = m.posts.filter(p => p.model).length;
+  return `<div><strong>${day}</strong><span>posts in 24 hours</span></div>
+<div><strong class="is-red">${models}</strong><span>model ${models === 1 ? "story" : "stories"} · ${esc(m.range.label.toLowerCase())}</span></div>
+<div><strong class="is-name">${topN ? esc(shortName(top)) : "–"}</strong><span>busiest desk · ${topN}</span></div>`;
+}
+
+// "This week by category": a post counts under each of its categories; a row filters the page.
+function renderCatBars() {
+  const now = Date.now(), counts = new Map();
+  for (const p of state.posts) if (now - p.t <= WEEK && p.t <= now + HOUR) for (const c of p.cats) counts.set(c, (counts.get(c) || 0) + 1);
+  const rows = CATEGORIES.filter(c => c.key !== "all" && counts.get(c.key)).sort((a, b) => counts.get(b.key) - counts.get(a.key));
+  const max = rows.length ? counts.get(rows[0].key) : 1;
+  el.catBars.hidden = !rows.length;
+  el.catBars.innerHTML = `<h3 class="label">This week by category</h3>` + rows.map(c => {
+    const n = counts.get(c.key);
+    return `<button type="button" class="bar-row${c.key === "model" ? " is-red" : ""}" data-cat="${c.key}" title="Show ${esc(c.label)}"><span class="bar-name">${esc(c.label)}</span><span class="bar-track"><span class="bar-fill" style="width:${Math.max(3, Math.round((100 * n) / max))}%"></span></span><span class="bar-n">${n}</span></button>`;
+  }).join("");
+}
+
+function renderRadarFront() {
+  const m = radarModel("7d");
+  el.scopeFront.innerHTML = scopeSvg(m, false);
+  el.scopeTeaser.innerHTML = scopeSvg(m, true);
+  el.radarStats.innerHTML = radarStatsHtml(m);
+  el.radarNote.textContent = m.range.label + " · " + plural(m.posts.length, "post", "posts");
+  const now = Date.now(), models = m.posts.filter(p => p.model).length;
+  const day = m.posts.filter(p => now - p.t <= DAY).length;
+  el.teaserLine.innerHTML = `<strong>${plural(day, "post", "posts")}</strong> in 24 hours, <strong class="is-red">${models} model ${models === 1 ? "story" : "stories"}</strong> this week.`;
+  renderCatBars();
+}
+
+function renderRadarView() {
+  const m = radarModel(state.range);
+  el.scopeBig.innerHTML = scopeSvg(m, false);
+  el.radarStatsBig.innerHTML = radarStatsHtml(m);
+  el.rangeButtons.forEach(b => b.setAttribute("aria-pressed", String(b.dataset.range === state.range)));
+  // "Last contacts": the same posts as text, newest first, one headline per story.
+  const picks = [];
+  for (const p of m.posts) {
+    if (picks.length >= CONTACTS) break;
+    const words = storyWords(p.title);
+    if (!picks.some(q => sameStory(words, q.words))) picks.push({ p, words });
+  }
+  el.contactList.innerHTML = picks.length ? picks.map(x => wireRowHtml(x.p)).join("") : `<p class="empty-note">No posts in ${esc(m.range.words)}.</p>`;
+}
+function setRange(r) {
+  if (!own(RANGES, r) || r === state.range) return;
+  state.range = r;
+  renderRadarView();
+  announce("Radar: " + RANGES[r].words);
+}
+
+// A small label next to the dot under the pointer: who, when, and the headline.
+function showTip(dot) {
+  const p = state.byId.get(dot.dataset.dot);
+  if (!p) return;
+  el.radarTip.innerHTML = `<span class="tip-co">${esc(p.co.display)} · ${esc(relText(p.t, Date.now(), true, p.dateOnly))}</span><span class="tip-title">${esc(p.title)}</span>`;
+  el.radarTip.hidden = false;
+  const r = dot.getBoundingClientRect(), w = el.radarTip.offsetWidth, h = el.radarTip.offsetHeight;
+  const left = Math.max(8, Math.min(window.innerWidth - w - 8, r.left + r.width / 2 - w / 2));
+  const above = r.top - h - 10;
+  el.radarTip.style.left = left + window.scrollX + "px";
+  el.radarTip.style.top = (above < 8 ? r.bottom + 10 : above) + window.scrollY + "px";
+}
+function hideTip() { el.radarTip.hidden = true; }
+
+/* ---------- Model releases ---------- */
+// One card per model story: several outlets on the same release are one card that says how
+// many more reported it. The company's own post represents the story when there is one.
+// The model a title names ("kimi k3.2"), or "" when it names none.
+const modelKey = title => { const m = VERSION_PAT.exec(title) || NAMED_MODEL.exec(title); return m ? m[0].toLowerCase().replace(/[\s-]+/g, " ") : ""; };
+// Who a post is about: an outlet's report in one company's feed may lead with another company.
+const subjectOf = p => p.about || (p.thirdParty && COMPANY_BY_NAME.get(aboutCompany(p.title, ""))) || p.co;
+function pickReleases(max) {
+  const now = Date.now();
+  let groups = [];
+  // The same release: the same story in words, the same model name, or an outlet's report
+  // about the same company within three days that does not name another model.
+  const same = (g, p, words, key, subject) => sameStory(words, g.words) || (key && key === g.key) ||
+    (subject === g.subject && (p.thirdParty || g.p.thirdParty) && Math.abs(g.last - p.t) <= 3 * DAY && !(key && g.key && key !== g.key));
+  for (const days of [7, 30]) {            // a quiet week: look back a month
+    groups = [];
+    for (const p of state.posts) {
+      if (!p.model || p.t > now + HOUR || now - p.t > days * DAY) continue;
+      const words = storyWords(p.title), key = modelKey(p.title), subject = subjectOf(p);
+      const g = groups.find(x => same(x, p, words, key, subject));
+      if (!g) groups.push({ p, words, key, subject, last: p.t, more: 0 });
+      else {
+        g.more++;
+        g.last = p.t;                      // posts come newest first: a chain of reports stays one story
+        // The company's own post speaks for the story; else the report that names the model.
+        if ((g.p.thirdParty && !p.thirdParty) || (!g.key && key && p.thirdParty === g.p.thirdParty)) { g.p = p; g.words = words; g.key = key || g.key; }
+      }
+    }
+    if (groups.length >= 2) break;
+  }
+  return groups.slice(0, max);
+}
+function renderReleases() {
+  const picks = pickReleases(RELEASES);
+  el.releases.hidden = !picks.length;
+  el.releaseList.innerHTML = picks.map((g, i) => {
+    const p = g.p, org = g.subject;
+    return `<article class="release post${freshClass(p)}">
+  <span class="release-n" aria-hidden="true">${i + 1}</span>
+  <p class="kicker"><span class="kicker-red">Model release</span><span class="kicker-co">${esc(org.display)}</span></p>
+  <h3 class="release-title"><a ${linkAttrs(p)}>${esc(p.title)}</a></h3>
+  ${p.desc ? `<p class="story-desc">${esc(p.desc)}</p>` : ""}
+  <p class="meta">${esc(sourceOf(p))} · ${relHtml(p, true)}</p>
+  <p class="release-foot"><span>${g.more ? "+" + plural(g.more, "more report", "more reports") : "Only report so far"}</span><a class="more-link" href="/models/${org.aggregate ? "" : org.id + "/"}">Model History →</a></p>
+</article>`;
+  }).join("");
+}
+
+/* ---------- By company ---------- */
+// Desks: most posts this week first, then the most recent post, then config order.
 function buildCards(list) {
   const weekAgo = Date.now() - WEEK, groups = new Map();
   for (const p of list) {
@@ -673,36 +846,34 @@ function buildCards(list) {
 
 function leadHtml(p) {
   return `<div class="lead post${freshClass(p)}">
-    ${mediaHtml(p, "media-lead", { link: true })}
-    <div class="lead-body"><a class="lead-link" href="${esc(p.link)}" target="_blank" rel="noopener"><span class="lead-title">${esc(p.title)}</span>${metaHtml(p)}</a>${saveHtml(p)}</div>
+    <a class="lead-link" ${linkAttrs(p)}><span class="lead-name">${esc(p.title)}</span>${metaHtml(p)}</a>${saveHtml(p)}
   </div>`;
 }
 function rowHtml(p, extra) {
   return `<div class="row post${extra ? " is-extra" : ""}${freshClass(p)}">
-    <a class="row-link" href="${esc(p.link)}" target="_blank" rel="noopener"><span class="row-text"><span class="row-title">${esc(p.title)}</span>${metaHtml(p)}</span>${mediaHtml(p, "media-thumb")}</a>${saveHtml(p)}
+    <a class="row-link" ${linkAttrs(p)}><span class="row-title">${esc(p.title)}</span>${metaHtml(p)}</a>${saveHtml(p)}
   </div>`;
 }
 
 function cardHtml({ co, posts, week }) {
   const open = !!state.expanded[co.id], total = posts.length;
   const [lead, ...rest] = posts.slice(0, open ? CARD_MAX : POSTS_PER_CARD);
-  const count = week ? week + " this week" : total + (total === 1 ? " post" : " posts");
+  const count = week ? week + " this week" : plural(total, "post", "posts");
   let more = "";
-  // Mobile collapses to lead + 2 rows, so a card with exactly 4 posts only needs the
+  // Phones collapse to lead + 2 rows, so a card with exactly 4 posts only needs the
   // button there.
   if (total > POSTS_PER_CARD - 1) {
     const label = open ? "Show less" : total <= CARD_MAX ? `View all ${total} posts →` : `View ${CARD_MAX} latest posts →`;
     const mobileOnly = !open && total === POSTS_PER_CARD ? " only-mobile" : "";
     const toTimeline = open && total > CARD_MAX
-      ? `<button type="button" class="more-tl" data-tl="${co.id}">All ${total} in Timeline →</button>` : "";
+      ? `<button type="button" class="more-tl" data-tl="${co.id}">All ${total} posts →</button>` : "";
     more = `<div class="card-more${mobileOnly}"><button type="button" class="more-btn" data-more="${co.id}" aria-expanded="${open}">${label}</button>${toTimeline}</div>`;
   }
-  return `<article class="card${coClass(co)}"${coStyle(co)} data-co="${co.id}">
-  <div class="card-bar"></div>
+  return `<article class="card" data-co="${co.id}">
   <div class="card-head">
-    ${logoBox(co, 34)}
-    <div class="card-id"><h3 class="card-name">${esc(co.display)}</h3><span class="card-src"><span title="${esc(co.srcTitle)}">${esc(co.srcLabel)}</span> · ${count}</span></div>
-    <span class="card-count" aria-hidden="true">${week || total}</span>
+    ${logoBox(co, 20)}
+    <h3 class="card-name">${esc(co.display)}</h3>
+    <span class="card-src" title="${esc(co.srcLabel + ": " + co.srcTitle)}">${count}</span>
   </div>
   ${leadHtml(lead)}
   ${rest.map((p, i) => rowHtml(p, !open && i >= POSTS_PER_CARD - 2)).join("")}
@@ -710,15 +881,24 @@ function cardHtml({ co, posts, week }) {
 </article>`;
 }
 
-function renderCompany(list) {
-  el.viewCompany.innerHTML = buildCards(list).map(cardHtml).join("");
+// "The week in numbers": every desk with its posts of the last seven days.
+function tallyHtml(cards) {
+  const rows = cards.filter(c => c.week).slice(0, 14), max = rows.length ? rows[0].week : 1;
+  if (!rows.length) return "";
+  return `<aside class="card tally" aria-label="The week in numbers"><h3 class="label">The week in numbers</h3>${rows.map(c =>
+    `<button type="button" class="bar-row" data-tl="${c.co.id}" title="Show only ${esc(c.co.display)}"><span class="bar-name">${esc(c.co.display)}</span><span class="bar-track"><span class="bar-fill" style="width:${Math.max(3, Math.round((100 * c.week) / max))}%"></span></span><span class="bar-n">${c.week}</span></button>`).join("")}</aside>`;
+}
+
+function renderCompany() {
+  const cards = buildCards(state.posts);
+  el.viewCompany.innerHTML = cards.map(cardHtml).join("") + tallyHtml(cards);
 }
 
 // View all / Show less: re-render just that card (order doesn't change) and keep focus.
 function toggleCard(id) {
   state.expanded[id] = !state.expanded[id];
   const node = el.viewCompany.querySelector(`.card[data-co="${id}"]`);
-  const card = buildCards(filtered()).find(c => c.co.id === id);
+  const card = buildCards(state.posts).find(c => c.co.id === id);
   if (!node || !card) return render();
   const wasAbove = node.getBoundingClientRect().top < 0;
   node.outerHTML = cardHtml(card);
@@ -728,18 +908,96 @@ function toggleCard(id) {
   if (btn) btn.focus({ preventScroll: true });
 }
 
-/* ---------- Feed: timeline ---------- */
+// Phones: a row of company marks above the lead story, with today's count on each.
+function renderStrip() {
+  const now = Date.now(), day = new Map(), week = new Map();
+  for (const p of state.posts) {
+    if (p.t > now + HOUR) continue;
+    if (now - p.t <= DAY) day.set(p.co.id, (day.get(p.co.id) || 0) + 1);
+    if (now - p.t <= WEEK) week.set(p.co.id, (week.get(p.co.id) || 0) + 1);
+  }
+  const order = [...COMPANIES].sort((a, b) => (day.get(b.id) || 0) - (day.get(a.id) || 0) || (week.get(b.id) || 0) - (week.get(a.id) || 0) || a.order - b.order);
+  el.coStrip.innerHTML = `<a class="strip-item is-all" href="/?view=timeline" data-nav="timeline"><span class="strip-logo">All</span><span class="strip-name">All posts</span></a>` + order.map(c => {
+    const n = day.get(c.id) || 0;
+    return `<a class="strip-item${n ? " has-new" : ""}" href="/?company=${c.id}" data-company="${c.id}" aria-label="${esc(c.display)}: ${plural(n, "post", "posts")} in 24 hours"><span class="strip-logo" aria-hidden="true">${logoFor(c.logo)}</span>${n ? `<span class="strip-n" aria-hidden="true">${n}</span>` : ""}<span class="strip-name" aria-hidden="true">${esc(shortName(c))}</span></a>`;
+  }).join("");
+}
+
+/* ---------- Research, Business, Safety & policy ---------- */
+const DESKS = ["onderzoek", "funding", "safety_policy"];
+function deskHtml(key) {
+  const cat = CAT_BY_KEY[key], list = state.posts.filter(p => p.cats.includes(key));
+  if (!list.length) return "";
+  const picks = [];
+  for (const p of list) {                  // one headline per story
+    if (picks.length >= 5) break;
+    const words = storyWords(p.title);
+    if (!picks.some(q => sameStory(words, q.words))) picks.push({ p, words });
+  }
+  const posts = picks.map(x => x.p), fi = posts.findIndex(p => p.image), feat = posts[fi < 0 ? 0 : fi];
+  const rest = posts.filter(p => p !== feat).slice(0, 4);
+  return `<section class="desk" aria-labelledby="desk-${key}">
+  <div class="sec-head sec-head-sm"><h2 id="desk-${key}">${esc(cat.label)}</h2><a class="more-link" href="/?cat=${cat.slug}" data-nav="cat:${key}">All ${list.length} →</a></div>
+  <article class="desk-feature post${freshClass(feat)}">
+    ${feat.image ? mediaHtml(feat, "media-desk", { link: true }) : ""}
+    <p class="kicker"><span class="kicker-red">${esc(feat.co.display)}</span></p>
+    <h3 class="desk-title"><a ${linkAttrs(feat)}>${esc(feat.title)}</a></h3>
+    ${feat.desc ? `<p class="story-desc">${esc(feat.desc)}</p>` : ""}
+    <p class="story-foot"><span class="meta">${esc(sourceOf(feat))} · ${relHtml(feat, true)}</span>${saveHtml(feat)}</p>
+  </article>
+  ${rest.map(p => `<a class="desk-item post${freshClass(p)}" ${linkAttrs(p)}><span class="desk-item-title">${esc(p.title)}</span><span class="meta">${esc(p.co.display)} · ${relHtml(p, true)}</span></a>`).join("")}
+</section>`;
+}
+function renderDesks() {
+  el.deskRow.innerHTML = DESKS.map(deskHtml).join("");
+}
+
+/* ---------- From The Chronicle (Model History) ---------- */
+// The newest models from /models/index.json, the same file the Model History explorer
+// reads. Fetched once, after the news is on screen; without it the band stays hidden.
+async function loadChronicle() {
+  if (state.chronicle !== undefined) return;
+  state.chronicle = null;
+  try {
+    const res = await fetch("/models/index.json");
+    if (!res.ok) return;
+    const j = await res.json();
+    const orgs = new Map((Array.isArray(j.organizations) ? j.organizations : []).filter(o => o && /^[a-z0-9-]+$/.test(o.id)).map(o => [o.id, String(o.name || o.id)]));
+    const models = (Array.isArray(j.models) ? j.models : []).filter(m => m && typeof m.id === "string" && /^[a-z0-9-]+$/.test(m.slug || "") &&
+      orgs.has(m.id.split(".")[0]) && m.date && /^\d{4}(-\d{2}){0,2}$/.test(m.date.v || ""));
+    if (!models.length) return;
+    // Newest first; a month without a day sorts after the dated models of that month.
+    const key = m => (m.date.v + "-00-00").slice(0, 10);
+    models.sort((a, b) => key(b).localeCompare(key(a)));
+    state.chronicle = { models: models.slice(0, CHRONICLE), total: j.models.length, orgs, first: models.reduce((y, m) => Math.min(y, +m.date.v.slice(0, 4)), 9999) };
+    renderChronicle();
+  } catch (e) { /* the band is an extra: no message when it cannot load */ }
+}
+function renderChronicle() {
+  const c = state.chronicle;
+  el.chronicle.hidden = !c;
+  if (!c) return;
+  el.chronicleLead.textContent = c.total + " models from " + c.orgs.size + " organisations since " + c.first + ": what was released, when, and how the models relate. Every fact links to its source.";
+  el.chronicleList.innerHTML = c.models.map(m => {
+    const org = m.id.split(".")[0], v = m.date.v;
+    const when = v.length === 10 ? +v.slice(8) + " " + MONTHS[+v.slice(5, 7) - 1].slice(0, 3) : v.length === 7 ? MONTHS[+v.slice(5, 7) - 1].slice(0, 3) + " " + v.slice(0, 4) : v;
+    const life = typeof m.life === "string" && /^[a-z-]+$/.test(m.life) ? " · " + m.life.replace(/-/g, " ") : "";
+    return `<li><a href="/models/${org}/${m.slug}/"><span class="chron-date">${when}</span><span class="chron-body"><span class="chron-name">${esc(m.name)}</span><span class="chron-meta">${esc(c.orgs.get(org))}${life}</span></span></a></li>`;
+  }).join("");
+}
+
+/* ---------- Results: the day-by-day list ---------- */
 function tlRowHtml(p) {
   const time = p.dateOnly ? "" : hhmm(p.t);
-  return `<div class="tl-row post${freshClass(p)}${coClass(p.co)}"${coStyle(p.co)}>
+  return `<div class="tl-row post${p.image ? "" : " no-media"}${freshClass(p)}">
     <span class="tl-time"${p.dateOnly ? ' title="No time given by the source"' : ""}>${time || "—"}</span>
-    <span class="tl-co">${postLogo(p, 24)}<span class="co-name">${esc(p.co.display)}</span>${time ? `<span class="tl-co-time">${time}</span>` : ""}</span>
     <div class="tl-body">
-      <a class="tl-title" href="${esc(p.link)}" target="_blank" rel="noopener">${esc(p.title)}</a>
+      <span class="tl-co">${postLogo(p, 16)}<span class="co-name">${esc(p.co.display)}</span><span class="tl-cat">${esc(catLabel(p))}</span></span>
+      <a class="tl-title" ${linkAttrs(p)}>${esc(p.title)}</a>
       ${p.desc ? `<p class="tl-desc">${esc(p.desc)}</p>` : ""}
-      <span class="meta meta-tl">${esc(catLabel(p))}${p.via ? " · " + esc(p.via) : ""}</span>
+      <span class="meta meta-tl">${esc(sourceOf(p))} · ${relHtml(p, true)}</span>
     </div>
-    ${mediaHtml(p, "media-tl", { link: true })}
+    ${p.image ? mediaHtml(p, "media-tl", { link: true }) : ""}
     ${saveHtml(p)}
   </div>`;
 }
@@ -754,13 +1012,13 @@ function renderTimeline(list) {
       if (day !== null) html += "</section>";
       day = k;
       const n = counts.get(k);
-      html += `<section class="day"><div class="day-head"><h3>${dayLabel(p.t)}</h3><span class="day-count">${n} ${n === 1 ? "post" : "posts"}</span></div>`;
+      html += `<section class="day"><div class="day-head"><h3>${dayLabel(p.t)}</h3><span class="day-count">${plural(n, "post", "posts")}</span></div>`;
     }
     html += tlRowHtml(p);
   }
   if (day !== null) html += "</section>";
   if (list.length > shown.length) {
-    html += `<div class="load-more"><button type="button" class="more-btn" data-loadmore>Load more</button><span class="load-count">Showing ${shown.length} of ${list.length}</span></div>`;
+    html += `<div class="load-more"><button type="button" class="btn btn-outline" data-loadmore>Load more</button><span class="load-count">Showing ${shown.length} of ${list.length}</span></div>`;
   }
   el.viewTimeline.innerHTML = html;
 }
@@ -773,42 +1031,76 @@ function loadMore() {
   if (row) row.querySelector(".tl-title").focus({ preventScroll: true });
 }
 
-/* ---------- Feed: dispatcher ---------- */
-// animate = the staggered entrance, only for chip, view and Saved changes.
-const filtering = () => !!(state.query.trim() || state.cat !== "all" || state.savedOnly || (state.view === "timeline" && state.company));
+/* ---------- Dispatcher ---------- */
+/* Three screens share the page: the front page, the radar and the results list. A search,
+   a category, a company or Saved always shows the list, so results start right under
+   the bar. */
+const filtering = () => !!(state.query.trim() || state.cat !== "all" || state.savedOnly || state.company);
+const mode = () => (filtering() || state.view === "timeline" ? "list" : state.view === "radar" ? "radar" : "front");
+function listTitle() {
+  const parts = [];
+  const co = COMPANY_BY_ID.get(state.company);
+  if (state.savedOnly) parts.push("Saved");
+  if (state.cat !== "all") parts.push(CAT_BY_KEY[state.cat].label);
+  if (co) parts.push(co.display);
+  if (state.query.trim()) parts.push("“" + state.query.trim() + "”");
+  return parts.length ? parts.join(" · ") : "All posts";
+}
+// animate = the staggered entrance, only for menu, chip and Saved changes.
 function render(animate) {
   if (!state.loaded) return;
-  const list = filtered(), company = state.view === "company";
-  const only = !company && COMPANY_BY_ID.get(state.company);
+  const m = mode();
+  el.front.hidden = m !== "front";
+  el.radarView.hidden = m !== "radar";
+  el.feed.hidden = m !== "list";
   el.feed.removeAttribute("aria-busy");
-  // The highlights sit between the filter bar and the results: while a search or filter is on
-  // they step aside, so the results start right under the bar.
-  el.hero.hidden = filtering();
-  // Status message for screen readers when a filter or search leaves nothing to show.
-  if (!list.length && el.empty.hidden) announce("Nothing matches these filters.");
-  el.empty.hidden = list.length > 0;
-  el.viewCompany.hidden = !company || !list.length;
-  el.viewTimeline.hidden = company || !list.length;
-  el.feedTitle.textContent = company ? "Posts by company" : only ? "Timeline: " + only.display : "Timeline";
-  el.coFilter.hidden = !only;
-  if (only) el.coFilter.innerHTML = `<span>Only <strong>${esc(only.display)}</strong> posts</span><button type="button" class="chip hit" data-clearco>Show all companies</button>`;
-  if (list.length) (company ? renderCompany : renderTimeline)(list);
-  syncControls();
-  if (animate && state.motion && list.length) {
-    const items = company ? el.viewCompany.children : el.viewTimeline.querySelectorAll(".tl-row");
-    [...items].forEach((n, i) => { n.style.setProperty("--i", Math.min(i, 14)); n.classList.add("enter"); });
+  el.feedTitle.classList.toggle("visually-hidden", m !== "list");
+  if (m === "front") {
+    el.feedTitle.textContent = "Front page";
+    renderStrip();
+    renderTop();
+    renderRadarFront();
+    renderLatest();
+    renderReleases();
+    renderCompany();
+    renderDesks();
+    if (state.chronicle === undefined) loadChronicle(); else renderChronicle();
+  } else if (m === "radar") {
+    el.feedTitle.textContent = "The Radar";
+    renderRadarView();
+  } else {
+    const list = filtered(), only = COMPANY_BY_ID.get(state.company);
+    el.feedTitle.innerHTML = esc(listTitle()) + ` <span class="feed-count">${plural(list.length, "post", "posts")}</span>`;
+    // Status message for screen readers when a filter or search leaves nothing to show.
+    if (!list.length && el.empty.hidden) announce("Nothing matches these filters.");
+    el.empty.hidden = list.length > 0;
+    el.viewTimeline.hidden = !list.length;
+    el.coFilter.hidden = !only;
+    if (only) el.coFilter.innerHTML = `<span>Only <strong>${esc(only.display)}</strong> posts</span><button type="button" class="chip" data-clearco>Show all companies</button>`;
+    if (list.length) renderTimeline(list);
   }
-}
-function renderAll() {
-  renderLatest();
-  renderCarousel();
-  render(false);
+  syncControls();
+  if (animate && state.motion) {
+    const items = m === "list" ? el.viewTimeline.querySelectorAll(".tl-row") : m === "front" ? el.front.querySelectorAll(".front-row > *, .story, .release") : [];
+    [...items].slice(0, 24).forEach((n, i) => { n.style.setProperty("--i", Math.min(i, 14)); n.classList.add("enter"); });
+  }
 }
 
 function syncControls() {
-  el.segButtons.forEach(b => b.setAttribute("aria-pressed", String(b.dataset.view === state.view)));
+  const m = mode();
   el.chipButtons.forEach(b => b.setAttribute("aria-pressed", String(b.dataset.cat === state.cat)));
   el.savedBtn.setAttribute("aria-pressed", String(state.savedOnly));
+  // Phones show the search field only while searching; from 768px it is always there.
+  root.classList.toggle("search-open", state.searchOpen || !!state.query.trim());
+  const cur = m === "front" ? "front" : m === "radar" ? "radar" : state.savedOnly ? "saved"
+    : state.query.trim() ? "search" : state.cat !== "all" ? "cat:" + state.cat : state.company ? "" : "timeline";
+  el.navLinks.forEach(a => {
+    const nav = a.dataset.nav, tab = a.classList.contains("tab");
+    // The tab bar has no tab per section: the news sections light up "Front page".
+    const on = nav === cur || (tab && nav === "front" && (cur === "timeline" || cur === "" || cur.startsWith("cat:"))) ||
+      (tab && nav === "search" && state.searchOpen && cur !== "saved");
+    if (on) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
+  });
   updateSavedBtn();
 }
 function updateSavedBtn() {
@@ -816,66 +1108,104 @@ function updateSavedBtn() {
   // until the data is in, no number rather than a wrong one.
   let n = 0;
   state.saved.forEach(id => { if (state.byId.has(id)) n++; });
-  el.savedBtn.textContent = state.loaded ? "Saved · " + n : "Saved";
+  el.savedBtn.innerHTML = BOOKMARK + "Saved" + (state.loaded ? ` <span class="saved-count">${n}</span>` : "");
+  el.savedBadge.textContent = state.loaded && n ? n : "";
+}
+// Chips carry the number of posts they lead to.
+function renderChipCounts() {
+  const counts = new Map();
+  for (const p of state.posts) for (const c of p.cats) counts.set(c, (counts.get(c) || 0) + 1);
+  el.chipButtons.forEach(b => {
+    const c = CAT_BY_KEY[b.dataset.cat];
+    if (c) b.innerHTML = esc(c.label) + ` <span class="chip-n">${c.key === "all" ? state.posts.length : counts.get(c.key) || 0}</span>`;
+  });
 }
 
-// View, category and the timeline's company live in the URL so filtered views can be shared.
+// The screen, the category, the company and Saved live in the URL so a view can be shared.
 const own = (o, k) => k != null && Object.prototype.hasOwnProperty.call(o, k);   // "?cat=constructor" is not a category
 function readUrl() {
   const q = new URLSearchParams(location.search);
-  if (q.get("view") === "timeline") state.view = "timeline";
+  const view = q.get("view");
+  if (view === "timeline" || view === "radar") state.view = view;
   const slug = q.get("cat");
   if (own(CAT_BY_SLUG, slug)) state.cat = CAT_BY_SLUG[slug].key;
   const co = q.get("company");
-  if (state.view === "timeline" && COMPANY_BY_ID.has(co)) state.company = co;
+  if (COMPANY_BY_ID.has(co)) state.company = co;
+  if (q.get("saved") === "1") state.savedOnly = true;
+  if (q.get("search") === "1") state.searchOpen = true;
 }
 function syncUrl() {
   const q = new URLSearchParams(location.search);
-  q.delete("view");
-  q.delete("cat");
-  q.delete("company");
-  if (state.view === "timeline") q.set("view", "timeline");
+  ["view", "cat", "company", "saved", "search"].forEach(k => q.delete(k));
+  if (state.view !== "front") q.set("view", state.view);
   if (CAT_BY_KEY[state.cat].slug) q.set("cat", CAT_BY_KEY[state.cat].slug);
   if (state.company) q.set("company", state.company);
+  if (state.savedOnly) q.set("saved", "1");
   const s = q.toString();
   history.replaceState(history.state, "", location.pathname + (s ? "?" + s : "") + location.hash);
 }
 
-function setView(v) {
-  if (v === state.view) return;
-  state.view = v;
-  state.company = "";          // the company filter belongs to one trip into the timeline
+// The section menu and the phone tab bar: links with data-nav change the screen in place.
+function clearFilters() {
+  state.cat = "all";
+  state.company = "";
+  state.savedOnly = false;
+  state.query = "";
+  el.search.value = "";
+  state.searchOpen = false;
   state.shown = TIMELINE_PAGE;
-  syncUrl();
-  render(true);
 }
+function go(nav) {
+  if (nav === "search") {
+    state.searchOpen = true;
+    syncControls();
+    scrollToFeed(true);
+    el.search.focus({ preventScroll: true });
+    return;
+  }
+  if (nav === "saved") { const on = !state.savedOnly; clearFilters(); state.savedOnly = on; }
+  else if (nav.startsWith("cat:")) { const k = nav.slice(4); if (!own(CAT_BY_KEY, k)) return; clearFilters(); state.cat = k; }
+  else if (nav === "front" || nav === "companies" || nav === "radar" || nav === "timeline") { clearFilters(); state.view = nav === "companies" ? "front" : nav; }
+  else return;
+  syncUrl();
+  render(true);
+  if (nav === "companies") {
+    const target = $("by-company");
+    if (target) target.scrollIntoView({ block: "start", behavior: state.motion ? "smooth" : "auto" });
+  } else if (nav === "front") window.scrollTo({ top: 0, behavior: state.motion ? "smooth" : "auto" });
+  else scrollToFeed();
+  if (state.loaded) announce(nav === "front" ? "Front page" : nav === "radar" ? "The Radar" : nav === "companies" ? "By company" : listTitle() + ", " + plural(filtered().length, "post", "posts"));
+}
+
 function setCat(c) {
-  if (c === state.cat || !own(CAT_BY_KEY, c)) return;
-  state.cat = c;
+  if (!own(CAT_BY_KEY, c)) return;
+  // "All" from the front page opens the full list; a pressed chip goes back to All.
+  state.cat = c === state.cat ? "all" : c;
+  if (c === "all" && mode() !== "list") state.view = "timeline";
   state.shown = TIMELINE_PAGE;
   syncUrl();
   render(true);
+  scrollToFeed();
 }
 function toggleSavedOnly() {
   state.savedOnly = !state.savedOnly;
   state.shown = TIMELINE_PAGE;
+  syncUrl();
   render(true);
+  scrollToFeed();
 }
-// "All N in Timeline →": exactly the card's N posts (same filters, one company) in the
-// timeline. The search the reader typed stays as it is.
+// One company's posts as a list (same category and search as now).
 function openInTimeline(id) {
   const co = COMPANY_BY_ID.get(id);
   if (!co) return;
-  state.view = "timeline";
   state.company = id;
   state.shown = TIMELINE_PAGE;
   syncUrl();
   render(true);
   scrollToFeed();
-  // The clicked button went away with the company view.
+  // The clicked button went away with the front page.
   el.feedTitle.focus({ preventScroll: true });
-  const n = filtered().length;
-  announce("Timeline: " + co.display + ", " + n + (n === 1 ? " post" : " posts"));
+  announce(co.display + ", " + plural(filtered().length, "post", "posts"));
 }
 function clearCompany() {
   state.company = "";
@@ -900,11 +1230,11 @@ function toggleSave(btn) {
   if (state.savedOnly && !on) {
     // The unsaved post leaves the Saved list. Keep keyboard focus nearby: on the next
     // bookmark (or the previous one when it was the last), else on the Saved button.
-    const view = () => [...(state.view === "company" ? el.viewCompany : el.viewTimeline).querySelectorAll("[data-save]")];
+    const view = () => [...el.viewTimeline.querySelectorAll("[data-save]")];
     const had = document.activeElement === btn, at = view().indexOf(btn);
     render(false);
     if (had) {
-      const left = el.empty.hidden ? view() : [];   // an empty list leaves the old view hidden
+      const left = el.empty.hidden ? view() : [];   // an empty list leaves the old rows hidden
       (left[Math.min(at, left.length - 1)] || el.savedBtn).focus();
     }
   }
@@ -917,17 +1247,16 @@ function syncSaveButtons(id) {
   });
 }
 
-// To the results: the highlights now sit between the filter bar and the feed, so aim at the
-// feed itself, minus the bar where it sticks to the top.
-function scrollToFeed() {
-  const bar = getComputedStyle(el.filterbar).position === "sticky" ? el.filterbar.offsetHeight : 0;
-  const top = (el.hero.hidden ? el.feedWrap : el.feed).getBoundingClientRect().top + window.scrollY - (el.hero.hidden ? 0 : bar);
-  window.scrollTo({ top, behavior: state.motion ? "smooth" : "auto" });
+// To the top of the content (the filter bar), but only when the reader is below it: a
+// click in the menu at the top of the page must not move the page. force = always.
+function scrollToFeed(force) {
+  const top = el.feedWrap.getBoundingClientRect().top + window.scrollY;
+  if (force || window.scrollY > top) window.scrollTo({ top, behavior: state.motion ? "smooth" : "auto" });
 }
 
-/* ---------- Skeletons (shown until data.json arrives) ---------- */
+/* ---------- Skeleton (the list, until data.json arrives) ---------- */
 function timelineSkeleton() {
-  const row = `<div class="tl-row sk-row" aria-hidden="true"><span class="sk sk-time"></span><span class="tl-co"><span class="logo logo-24 sk"></span><span class="sk sk-co"></span></span><div class="tl-body"><span class="sk sk-t"></span><span class="sk sk-t sk-short"></span><span class="sk sk-meta"></span></div><span class="media media-tl sk"></span><span></span></div>`;
+  const row = `<div class="tl-row sk-row" aria-hidden="true"><span class="sk sk-time"></span><div class="tl-body"><span class="sk sk-meta"></span><span class="sk sk-t"></span><span class="sk sk-t sk-short"></span></div><span class="media media-tl sk"></span><span></span></div>`;
   return `<div class="day-head sk-head" aria-hidden="true"><span class="sk sk-day"></span></div>` + row.repeat(6);
 }
 
@@ -956,18 +1285,16 @@ async function poll(manual) {
         state.pendingPosts = posts;
         state.pendingIds = ids;
         const n = ids.length;
-        el.newCount.textContent = n + (n === 1 ? " new post" : " new posts");
-        showPill();
-        announce(n + (n === 1 ? " new post available" : " new posts available"));
+        el.newCount.textContent = plural(n, "new post", "new posts");
+        el.newPill.hidden = false;
+        announce(plural(n, "new post", "new posts") + " available");
       } else {
-        // Nothing new: swap the data in. The hero redraws in place (fixed height); the
-        // feed only when the reader isn't inside it, so the page never jumps. Otherwise
-        // the next filter change redraws it.
+        // Nothing new: swap the data in. The page only redraws when the reader is at the
+        // top and not inside it, so nothing jumps; otherwise the next change of screen
+        // draws the new data.
         applyData(data, posts);
-        hidePill();
-        renderLatest();
-        renderCarousel();
-        if (el.feed.getBoundingClientRect().top >= 0 && !el.feed.contains(document.activeElement)) render(false);
+        el.newPill.hidden = true;
+        if (window.scrollY < 240 && !el.feedWrap.contains(document.activeElement)) render(false);
       }
       refreshDigest();
     }
@@ -978,28 +1305,14 @@ async function poll(manual) {
   }
 }
 
-// The pill takes its own row (as designed) while the top of the feed is in view; further
-// down it floats under the filter bar, so the text being read doesn't move.
-function showPill() {
-  const dock = el.newPill.parentElement;
-  // Strictly below the bar: then something above the feed is still in view, so scroll
-  // anchoring keeps that in place and the reserved row really appears above the cards.
-  if (el.newPill.hidden) dock.classList.toggle("is-reserved", el.feed.getBoundingClientRect().top > (parseFloat(getComputedStyle(dock).top) || 0) + 1);
-  el.newPill.hidden = false;
-}
-function hidePill() {
-  el.newPill.hidden = true;
-  el.newPill.parentElement.classList.remove("is-reserved");
-}
-
 function applyPending() {
   if (!state.pendingPosts) return;
   const ids = state.pendingIds;
   applyData(state.latest, state.pendingPosts);
-  hidePill();
+  el.newPill.hidden = true;
   state.fresh = new Set(ids);
-  renderAll();
-  scrollToFeed();
+  render(false);
+  scrollToFeed(true);
   el.feedTitle.focus({ preventScroll: true });
   setTimeout(() => state.fresh.clear(), FRESH_MS);
 }
@@ -1008,7 +1321,7 @@ async function refreshDigest() {
   const d = await fetchDigest(state.latest || state.data);
   if ((d && d.generated) !== (state.digest && state.digest.generated)) {
     state.digest = d;
-    if (state.loaded) renderCarousel();
+    if (state.loaded && mode() === "front") renderTop();
   }
 }
 
@@ -1042,7 +1355,7 @@ const root = document.documentElement;
 const mq = q => (window.matchMedia ? matchMedia(q) : { matches: false });
 const mqDark = mq("(prefers-color-scheme: dark)"), mqReduce = mq("(prefers-reduced-motion: reduce)");
 const onChange = (m, fn) => { if (m.addEventListener) m.addEventListener("change", fn); else if (m.addListener) m.addListener(fn); };
-const THEME_BG = { light: "#f7f6f2", dark: "#111215" };
+const THEME_BG = { light: "#fbf8f1", dark: "#14120f" };
 
 /* The reader's choices live in memory first and are written to storage as a bonus, so the
    buttons still work when localStorage is blocked (they then last until the page closes). */
@@ -1053,7 +1366,7 @@ function themeChoice() { return themeMem; }
 function applyTheme() {
   const choice = themeChoice(), theme = choice || (mqDark.matches ? "dark" : "light");
   root.setAttribute("data-theme", theme);
-  el.themeBtn.innerHTML = (theme === "dark" ? "Light" : "Dark") + '<span class="narrow-hide"> mode</span>';
+  el.themeButtons.forEach(b => { b.textContent = theme === "dark" ? "Light edition" : "Dark edition"; });
   // Browser UI colour: an explicit choice wins over the media-query defaults in <head>.
   document.querySelectorAll('meta[name="theme-color"]').forEach(m => {
     m.content = choice ? THEME_BG[choice] : m.media ? THEME_BG.dark : THEME_BG.light;
@@ -1070,10 +1383,11 @@ function applyMotion() {
   state.motion = v === "on" ? true : v === "off" ? false : !mqReduce.matches;
   root.setAttribute("data-motion", state.motion ? "on" : "off");
   // Stable name "Motion"; aria-pressed carries the state the visible text shows.
-  el.motionBtn.textContent = state.motion ? "Motion on" : "Motion off";
-  el.motionBtn.setAttribute("aria-pressed", String(state.motion));
-  el.motionBtn.title = state.motion ? "Turn animations off" : "Turn animations on";
-  syncCarousel();
+  el.motionButtons.forEach(b => {
+    b.textContent = state.motion ? "Motion on" : "Motion off";
+    b.setAttribute("aria-pressed", String(state.motion));
+    b.title = state.motion ? "Turn animations off" : "Turn animations on";
+  });
 }
 function toggleMotion() {
   motionMem = state.motion ? "off" : "on";
@@ -1085,53 +1399,24 @@ function toggleMotion() {
 function onClick(e) {
   const t = e.target.closest("button, a");
   if (!t) return;
-  const ds = t.dataset;
-  if (ds.save) toggleSave(t);
-  else if (ds.view) setView(ds.view);
+  const ds = t.dataset, plain = !(e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button);
+  // Links of the menu, the tab bar and the radar: in place on a plain click, a normal
+  // link otherwise (new tab, copy address).
+  if (ds.nav) { if (plain) { e.preventDefault(); go(ds.nav); } }
+  else if (ds.company) { if (plain) { e.preventDefault(); openInTimeline(ds.company); } }
+  else if (ds.save) toggleSave(t);
   else if (ds.cat) setCat(ds.cat);
+  else if (ds.range) setRange(ds.range);
   else if (ds.more) toggleCard(ds.more);
   else if (ds.tl) openInTimeline(ds.tl);
   else if ("clearco" in ds) clearCompany();
   else if ("loadmore" in ds) loadMore();
-  else if (ds.seg) goSlide(+ds.seg, true);
-  else if (ds.car) goSlide(car.index + (ds.car === "next" ? 1 : -1), true);
   else if ("retry" in ds) poll(true);
-  else if (t === el.carToggle) toggleRotation();
+  else if ("themeToggle" in ds) toggleTheme();
+  else if ("motionToggle" in ds) toggleMotion();
   else if (t === el.savedBtn) toggleSavedOnly();
   else if (t === el.newPill) applyPending();
   else if (t === el.loadRetry) initialLoad(true);
-  else if (t === el.themeBtn) toggleTheme();
-  else if (t === el.motionBtn) toggleMotion();
-}
-
-function bindCarousel() {
-  const c = el.carousel;
-  c.addEventListener("pointerenter", e => { if (e.pointerType === "mouse") { car.hover = true; syncCarousel(); } });
-  c.addEventListener("pointerleave", e => { if (e.pointerType === "mouse") { car.hover = false; syncCarousel(); } });
-  // Keyboard focus pauses; focus from a tap or click does not. On touch screens the tapped
-  // Pause/Play button keeps focus, so Play would otherwise seem to do nothing. Browsers
-  // without :focus-visible pause on any focus, as before.
-  const keyboardFocus = n => { try { return n.matches(":focus-visible"); } catch (e) { return true; } };
-  c.addEventListener("focusin", e => { car.focus = keyboardFocus(e.target); syncCarousel(); });
-  c.addEventListener("focusout", e => { if (!c.contains(e.relatedTarget)) { car.focus = false; syncCarousel(); } });
-  c.addEventListener("keydown", e => {
-    if (e.altKey || e.ctrlKey || e.metaKey || (e.key !== "ArrowLeft" && e.key !== "ArrowRight")) return;
-    e.preventDefault();
-    goSlide(car.index + (e.key === "ArrowRight" ? 1 : -1), true);
-  });
-  el.progress.addEventListener("animationend", e => {
-    if (e.target.classList.contains("seg-fill") && e.target.closest(".seg.is-active")) goSlide(car.index + 1, false);
-  });
-  // Touch swipe; touch-action: pan-y in CSS keeps vertical scrolling native.
-  let start = null;
-  el.slides.addEventListener("pointerdown", e => { if (e.pointerType !== "mouse") start = { x: e.clientX, y: e.clientY }; });
-  el.slides.addEventListener("pointercancel", () => { start = null; });
-  el.slides.addEventListener("pointerup", e => {
-    if (!start) return;
-    const dx = e.clientX - start.x, dy = e.clientY - start.y;
-    start = null;
-    if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy)) goSlide(car.index + (dx < 0 ? 1 : -1), true);
-  });
 }
 
 function bindEvents() {
@@ -1141,13 +1426,28 @@ function bindEvents() {
     state.shown = TIMELINE_PAGE;
     render(false);
   });
-  // "/" jumps to the search field (as before the redesign).
+  // Leaving an empty search field closes it again on phones.
+  el.search.addEventListener("blur", () => {
+    if (state.searchOpen && !state.query.trim()) { state.searchOpen = false; syncControls(); }
+  });
   document.addEventListener("keydown", e => {
+    if (e.key === "Escape" && document.activeElement === el.search && el.search.value) {
+      el.search.value = state.query = "";
+      render(false);
+      return;
+    }
+    // "/" jumps to the search field.
     if (e.key !== "/" || e.metaKey || e.ctrlKey || e.altKey) return;
     if (/^(INPUT|TEXTAREA|SELECT)$/.test((document.activeElement || {}).tagName || "")) return;
     e.preventDefault();
-    el.search.focus();
+    go("search");
   });
+  // The radar's dots say what they are under the pointer.
+  document.addEventListener("pointerover", e => {
+    const dot = e.target.closest && e.target.closest("[data-dot]");
+    if (dot) showTip(dot); else if (!el.radarTip.hidden) hideTip();
+  });
+  window.addEventListener("scroll", () => { if (!el.radarTip.hidden) hideTip(); }, { passive: true });
   // Broken images fall back to the logo block (error events don't bubble: capture them).
   document.addEventListener("error", e => {
     const img = e.target;
@@ -1158,7 +1458,6 @@ function bindEvents() {
     box.insertAdjacentHTML("beforeend", fallbackHtml(box.dataset.fb));
   }, true);
   document.addEventListener("visibilitychange", () => {
-    syncCarousel();
     if (!document.hidden && Date.now() - state.lastCheck > POLL_MS) poll();
   });
   onChange(mqDark, () => { if (!themeChoice()) applyTheme(); });
@@ -1175,32 +1474,30 @@ function bindEvents() {
       if (state.savedOnly) render(false);
     }
   });
-  // The pill floats just below the sticky filter bar, whatever height the bar wraps to.
-  const syncBarHeight = () => root.style.setProperty("--filterbar-h", el.filterbar.offsetHeight + "px");
-  syncBarHeight();
-  if (window.ResizeObserver) new ResizeObserver(syncBarHeight).observe(el.filterbar);
-  else window.addEventListener("resize", syncBarHeight);
-  bindCarousel();
 }
 
 /* ---------- Init ---------- */
 const el = {};
 function collectElements() {
-  ["hero", "carousel", "carouselTitle", "carouselDate", "carouselBadge", "carouselCtrl", "slideCount",
-    "slides", "progress", "latestList", "feedWrap", "filterbar", "search", "savedBtn", "newPill", "newCount",
-    "feed", "feedTitle", "viewCompany", "viewTimeline", "empty", "errorBar", "errorText", "loadError",
-    "loadRetry", "themeBtn", "motionBtn", "announcer", "countdown", "sources", "carToggle", "coFilter"].forEach(id => { el[id] = $(id); });
+  ["front", "leadStory", "secondRow", "latestList", "feedWrap", "filterbar", "search", "savedBtn", "savedBadge", "newPill", "newCount",
+    "feed", "feedTitle", "viewCompany", "viewTimeline", "empty", "errorBar", "errorText", "loadError", "loadRetry", "announcer",
+    "countdown", "sources", "coFilter", "coStrip", "scopeFront", "scopeTeaser", "scopeBig", "radarStats", "radarStatsBig", "radarNote",
+    "teaserLine", "catBars", "radarView", "contactList", "radarTip", "releases", "releaseList", "deskRow", "chronicle", "chronicleLead",
+    "chronicleList", "editionName", "editionText", "dateLong", "dateEdition", "mastStatus", "count24", "countModels"].forEach(id => { el[id] = $(id); });
   el.updated = $("updatedAt");
   el.live = $("liveState");
   el.liveLabel = $("liveLabel");
-  el.segButtons = [...document.querySelectorAll("[data-view]")];
-  el.chipButtons = [...document.querySelectorAll("[data-cat]")];
+  el.chipButtons = [...document.querySelectorAll(".chips [data-cat]")];
+  el.rangeButtons = [...document.querySelectorAll("[data-range]")];
+  el.navLinks = [...document.querySelectorAll(".section-nav [data-nav], .tabbar [data-nav]")];
+  el.themeButtons = [...document.querySelectorAll("[data-theme-toggle]")];
+  el.motionButtons = [...document.querySelectorAll("[data-motion-toggle]")];
 }
 
-/* A link to /#subscribe (the content pages' Subscribe button) arrives while the page is
-   still the short skeleton, so the browser's jump to the anchor ends up mid-feed once the
-   posts render above it. The first render repeats the jump, unless the reader has
-   already scrolled or pressed a key by then. */
+/* A link to /#subscribe (the content pages' Subscribe button) or /#by-company arrives while
+   the page is still the short skeleton, so the browser's jump to the anchor ends up
+   somewhere else once the posts render above it. The first render repeats the jump, unless
+   the reader has already scrolled or pressed a key by then. */
 let readerMoved = false;
 function watchReader() {
   ["wheel", "touchmove", "keydown", "pointerdown"].forEach(type =>
@@ -1227,24 +1524,27 @@ async function initialLoad(manual) {
   try {
     const data = await fetchData();
     const digestP = fetchDigest(data);
-    // Wait briefly for the digest so the carousel renders once; a slow digest follows later.
+    // Wait briefly for the digest so the lead story renders once; a slow digest follows later.
     const late = {};
     const digest = await Promise.race([digestP, new Promise(r => setTimeout(() => r(late), 1500))]);
     state.lastCheck = Date.now();
     state.digest = digest === late ? null : digest;
     const hadFocus = el.loadError.contains(document.activeElement), first = !state.loaded;
     el.loadError.hidden = true;
-    el.hero.hidden = el.feedWrap.hidden = false;
+    el.feedWrap.hidden = false;
     applyData(data, normalize(data));
     state.loaded = true;
     setOnline();
-    renderAll();
+    render(false);
     if (hadFocus) el.feedTitle.focus({ preventScroll: true });
-    if (first) scrollToHash();
-    if (digest === late) digestP.then(d => { if (d) { state.digest = d; renderCarousel(); } });
+    if (first) {
+      scrollToHash();
+      if (state.searchOpen) el.search.focus({ preventScroll: true });
+    }
+    if (digest === late) digestP.then(d => { if (d) { state.digest = d; if (mode() === "front") renderTop(); } });
   } catch (e) {
     // First load failed: a friendly message with Retry instead of empty skeletons.
-    el.hero.hidden = el.feedWrap.hidden = true;
+    el.feedWrap.hidden = true;
     el.loadError.hidden = false;
     state.failed = true;
     renderStatus();
@@ -1264,12 +1564,14 @@ function init() {
   readUrl();
   applyTheme();
   applyMotion();
-  el.carousel.style.setProperty("--slide-duration", SLIDE_SECONDS + "s");
   syncControls();
-  if (state.view === "timeline") {
-    el.viewCompany.hidden = true;
-    el.viewTimeline.hidden = false;
-    el.viewTimeline.innerHTML = timelineSkeleton();
+  // A shared link to a list or the radar: show that screen's frame while the data loads.
+  const m = mode();
+  if (m !== "front") {
+    el.front.hidden = true;
+    el.radarView.hidden = m !== "radar";
+    el.feed.hidden = m !== "list";
+    if (m === "list") el.viewTimeline.innerHTML = timelineSkeleton();
   }
   bindEvents();
   tick();
@@ -1280,7 +1582,7 @@ function init() {
 }
 
 // Debug hook (harmless in production): lets a console session trigger a refresh.
-window.__airadar = { poll, load: initialLoad, applyPending, goSlide, state };
+window.__airadar = { poll, load: initialLoad, applyPending, go, state };
 
 init();
 })();
