@@ -1117,6 +1117,75 @@
       "archivedAt": "2025-10-28",
       "notes": "NVIDIA Technical Blog post from GTC DC; the HTML title adds the suffix | NVIDIA Technical Blog; metadata shows a later modification on 2026-01-12. Introduces Nemotron Nano 2 VL and pre-announces NVIDIA Nemotron Nano 3 (32B MoE, 3.6B active, available soon). Checked on 2026-10-01 that the Internet Archive capture of 2025-10-28 already contains the Nemotron Nano 3 and Nemotron Nano 2 VL paragraphs.",
       "lastCheckedAt": "2026-10-05"
+    },
+    {
+      "id": "src.nvidia.nemotron-3-5-super-vl-blog",
+      "type": "blog-post",
+      "title": "Open From Data Center to Desktop: NVIDIA Expands Nemotron Family With Highest Efficiency Super VL and Bolt Models",
+      "url": "https://blogs.nvidia.com/blog/nemotron-3-5-super-vl/",
+      "publisher": "NVIDIA",
+      "publisherOrgId": "nvidia",
+      "provenance": "primary",
+      "availability": "active",
+      "publishedAt": {
+        "value": "2026-10-15"
+      },
+      "notes": "NVIDIA Blog launch post. The HTML title ends with the site suffix | NVIDIA Blog. Page metadata shows a modification on 2026-10-26. Says NVIDIA released Nemotron 3.5 Super VL that day, with availability on Hugging Face, OpenRouter, ModelScope and as an NVIDIA NIM; also announces the Nemotron 3.5 Bolt models.",
+      "lastCheckedAt": "2026-12-29"
+    },
+    {
+      "id": "src.nvidia.nemotron-3-5-super-vl-developer-blog",
+      "type": "blog-post",
+      "title": "NVIDIA Nemotron 3.5 Super VL Powers Specialized Agents with Multimodal Reasoning",
+      "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-super-vl-powers-specialized-agents-with-multimodal-reasoning/",
+      "publisher": "NVIDIA",
+      "publisherOrgId": "nvidia",
+      "provenance": "primary",
+      "availability": "active",
+      "publishedAt": {
+        "value": "2026-10-15"
+      },
+      "notes": "NVIDIA Technical Blog post. The HTML title ends with the site suffix | NVIDIA Technical Blog. Page metadata shows a modification on 2026-11-09. Describes the 120B-parameter mixture-of-experts design with 12B active parameters, the text, image, document and video understanding, distillation from Nemotron 3 Ultra, LiLiCorr speculative decoding and NVFP4 quantization.",
+      "lastCheckedAt": "2026-12-29"
+    },
+    {
+      "id": "src.nvidia.nemotron-3-5-super-vl-120b-a12b-bf16-model-card",
+      "type": "model-hub-page",
+      "title": "nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16",
+      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16",
+      "publisher": "NVIDIA",
+      "publisherOrgId": "nvidia",
+      "provenance": "primary",
+      "availability": "active",
+      "notes": "Hugging Face model card in the NVIDIA organisation; living page (last modified 2026-10-22). Release Date: Hugging Face 10/15/2026; 120B total and 12B active parameters; context up to 1M tokens; text, images and video in, text out; reasoning configurable via enable_thinking; OpenMDW License Agreement 1.1; language backbone initialised from Nemotron 3 Super Base and distilled from Nemotron 3 Ultra Base; C-RADIO vision encoder; model version v1.0 GA; links the NVFP4 release. HF API on 2026-12-29: repo created 2026-10-12, not gated, not disabled.",
+      "lastCheckedAt": "2026-12-29"
+    },
+    {
+      "id": "src.nvidia.nemotron-3-5-transcribe-30b-a4b-model-card",
+      "type": "model-hub-page",
+      "title": "nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B",
+      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B",
+      "publisher": "NVIDIA",
+      "publisherOrgId": "nvidia",
+      "provenance": "primary",
+      "availability": "active",
+      "notes": "Hugging Face model card in the NVIDIA organisation; living page (last modified 2026-12-04). Release Date 10/28/2026 (build.nvidia.com, GitHub, Hugging Face, NGC); 34B total and about 4.3B active parameters including the audio encoder; 65,536-token context and recordings up to 1 hour; audio and text in, text out; 40 languages; reasoning configurable via enable_thinking; OpenMDW License Agreement 1.1; base model NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16; FP8 and NVFP4 quantized variants. HF API on 2026-12-29: repo created 2026-10-07, not gated, not disabled.",
+      "lastCheckedAt": "2026-12-29"
+    },
+    {
+      "id": "src.nvidia.nemotron-3-5-transcribe-hf-blog",
+      "type": "blog-post",
+      "title": "NVIDIA Nemotron 3.5 Transcribe and Granary v2: Intelligent Multilingual Transcription You Can Prompt and Adapt",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-granary",
+      "publisher": "NVIDIA",
+      "publisherOrgId": "nvidia",
+      "provenance": "primary",
+      "availability": "active",
+      "publishedAt": {
+        "value": "2026-10-28"
+      },
+      "notes": "Article on the NVIDIA organisation blog space on Hugging Face (labelled Community Article), written by NVIDIA staff. Introduces the model with the Granary v2 dataset; says it is available on Hugging Face and ModelScope, transcribes 40 languages, translates 31 of them to or from English and attributes speakers in 13.",
+      "lastCheckedAt": "2026-12-29"
     }
   ]
 }

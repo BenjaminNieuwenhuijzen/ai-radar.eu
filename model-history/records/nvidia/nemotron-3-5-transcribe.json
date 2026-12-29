@@ -1,0 +1,208 @@
+{
+  "schemaVersion": 1,
+  "id": "nvidia.nemotron-3-5-transcribe",
+  "coverage": "full",
+  "lastReviewedAt": "2026-12-29",
+  "slug": "nemotron-3-5-transcribe",
+  "name": "Nemotron 3.5 Transcribe",
+  "aliases": [
+    {
+      "text": "Nemotron 3.5 Transcribe",
+      "match": "auto"
+    },
+    {
+      "text": "NVIDIA Nemotron 3.5 Transcribe",
+      "match": "auto"
+    },
+    {
+      "text": "Nemotron-3.5-Transcribe",
+      "match": "auto"
+    },
+    {
+      "text": "NVIDIA-Nemotron-3.5-Transcribe-30B-A4B",
+      "match": "auto"
+    },
+    {
+      "text": "NVIDIA-Nemotron-3.5-Transcribe-30B-A4B-FP8",
+      "match": "auto"
+    },
+    {
+      "text": "NVIDIA-Nemotron-3.5-Transcribe-30B-A4B-NVFP4",
+      "match": "auto"
+    }
+  ],
+  "organizations": [
+    {
+      "id": "nvidia",
+      "role": "developer",
+      "primary": true
+    }
+  ],
+  "familyId": "nvidia.nemotron",
+  "generation": "3.5",
+  "categories": [
+    "audio-speech"
+  ],
+  "prominence": "standard",
+  "lifecycle": {
+    "value": "available",
+    "sources": [
+      {
+        "id": "src.nvidia.nemotron-3-5-transcribe-30b-a4b-model-card"
+      }
+    ],
+    "note": "NVIDIA has no deprecation page for its open models; the weights were downloadable from the NVIDIA organisation on Hugging Face on 2026-12-29."
+  },
+  "dates": {
+    "announced": null,
+    "released": {
+      "value": "2026-10-28",
+      "sources": [
+        {
+          "id": "src.nvidia.nemotron-3-5-transcribe-30b-a4b-model-card",
+          "locator": "Release Date"
+        },
+        {
+          "id": "src.nvidia.nemotron-3-5-transcribe-hf-blog"
+        }
+      ]
+    },
+    "deprecated": null,
+    "retired": null
+  },
+  "relations": [
+    {
+      "type": "derived-from",
+      "target": "nvidia.nemotron-3-5-lightning",
+      "method": "other",
+      "basis": "sourced",
+      "sources": [
+        {
+          "id": "src.nvidia.nemotron-3-5-transcribe-30b-a4b-model-card",
+          "locator": "Model Architecture: Base model"
+        }
+      ],
+      "note": "Uses Nemotron 3.5 Lightning 30B-A3B as its language backbone, combined with a Transformer speech-recognition encoder and a speaker encoder."
+    }
+  ],
+  "summary": {
+    "text": "Nemotron 3.5 Transcribe is an open-weights speech and audio model from NVIDIA for recorded (not streaming) audio. It transcribes 40 languages and also handles speech translation, speaker-attributed transcription, timestamps, language identification and audio question answering, steered by text instructions. It is built on the Nemotron 3.5 Lightning language model and was released with the Granary v2 dataset.",
+    "sources": [
+      {
+        "id": "src.nvidia.nemotron-3-5-transcribe-30b-a4b-model-card",
+        "locator": "Description; Model Summary"
+      },
+      {
+        "id": "src.nvidia.nemotron-3-5-transcribe-hf-blog"
+      }
+    ]
+  },
+  "capabilities": {
+    "inputModalities": {
+      "value": [
+        "audio",
+        "text"
+      ],
+      "disclosure": "official",
+      "sources": [
+        {
+          "id": "src.nvidia.nemotron-3-5-transcribe-30b-a4b-model-card",
+          "locator": "Inputs"
+        }
+      ]
+    },
+    "outputModalities": {
+      "value": [
+        "text"
+      ],
+      "disclosure": "official",
+      "sources": [
+        {
+          "id": "src.nvidia.nemotron-3-5-transcribe-30b-a4b-model-card",
+          "locator": "Outputs"
+        }
+      ]
+    },
+    "features": [
+      {
+        "key": "multilingual",
+        "disclosure": "official",
+        "sources": [
+          {
+            "id": "src.nvidia.nemotron-3-5-transcribe-30b-a4b-model-card",
+            "locator": "Language Support Matrix"
+          },
+          {
+            "id": "src.nvidia.nemotron-3-5-transcribe-hf-blog"
+          }
+        ],
+        "note": "40 languages for transcription; translation to or from English for 31 of them."
+      },
+      {
+        "key": "reasoning-mode",
+        "disclosure": "official",
+        "sources": [
+          {
+            "id": "src.nvidia.nemotron-3-5-transcribe-30b-a4b-model-card",
+            "locator": "Model Summary: Reasoning Mode"
+          }
+        ],
+        "note": "Reasoning can be switched on or off through the chat template."
+      }
+    ],
+    "openWeights": {
+      "value": true,
+      "disclosure": "official",
+      "sources": [
+        {
+          "id": "src.nvidia.nemotron-3-5-transcribe-30b-a4b-model-card",
+          "locator": "License / Terms of Use"
+        }
+      ],
+      "note": "Released under the OpenMDW License Agreement, version 1.1."
+    },
+    "contextWindowTokens": {
+      "value": 65536,
+      "asStated": "65,536 tokens",
+      "qualifier": null,
+      "disclosure": "official",
+      "sources": [
+        {
+          "id": "src.nvidia.nemotron-3-5-transcribe-30b-a4b-model-card",
+          "locator": "Model Summary: Context Length"
+        }
+      ],
+      "note": "Recordings up to 1 hour."
+    },
+    "parameters": {
+      "value": 34000000000,
+      "asStated": "34B (4.3B active), including the audio encoder",
+      "qualifier": null,
+      "disclosure": "official",
+      "sources": [
+        {
+          "id": "src.nvidia.nemotron-3-5-transcribe-30b-a4b-model-card",
+          "locator": "Model Summary: Total Parameters"
+        }
+      ]
+    },
+    "access": {
+      "value": [
+        "open-weights-download",
+        "api"
+      ],
+      "disclosure": "official",
+      "sources": [
+        {
+          "id": "src.nvidia.nemotron-3-5-transcribe-30b-a4b-model-card",
+          "locator": "Release Date"
+        },
+        {
+          "id": "src.nvidia.nemotron-3-5-transcribe-hf-blog"
+        }
+      ],
+      "note": "Hugging Face and ModelScope downloads; the model card also lists build.nvidia.com, GitHub (NeMo Speech) and NGC."
+    }
+  },
+  "notes": "Added by the automatic routine from NVIDIA's model card and its article on Hugging Face. NVIDIA writes the name with its company prefix (NVIDIA Nemotron 3.5 Transcribe); the record name leaves it out. The checkpoint name says 30B-A4B while the model card counts 34B total parameters including the audio encoder. BF16, FP8 and NVFP4 checkpoints are recorded as aliases; a GGUF repository and a DFlash2 draft model also exist and are not listed. Technical report: https://research.nvidia.com/labs/nemotron/files/NVIDIA-Nemotron-3.5-Transcribe-Technical-Report.pdf."
+}
