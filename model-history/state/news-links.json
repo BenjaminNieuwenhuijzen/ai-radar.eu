@@ -3827,6 +3827,21 @@
       "firstSeenIn": "f0f46d1"
     },
     {
+      "modelId": "deepseek.deepseek-v4-1-flash",
+      "variantId": null,
+      "postId": "1kwk2hrxl5j",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVFY3Nmpub1RJbDREQkpwVDFvSVF5SU15c3ZLX2dWNEFqbFFkX2FKYXVSMlRJOVpCZGtrdzVsV2ViSUM2cW9LRUprd1h2cHh2MWM0M0N1SzZJbEE4VFhPc3JSX1lKU3VMaEJkaHlnNWxkTmo5VXJsRTVuX0Q5ZzE1NzU5Y29kRkk?oc=5",
+      "title": "DeepSeek Agent Arena Result Puts V4.1-Flash Second",
+      "publishedAt": "2026-12-29T06:28:02Z",
+      "dateOnly": false,
+      "company": "DeepSeek",
+      "source": "remio",
+      "method": "auto",
+      "alias": "v4.1-flash",
+      "firstSeenAt": "2026-12-29T12:34:54Z",
+      "firstSeenIn": "9e456ab"
+    },
+    {
       "modelId": "deepseek.deepseek-v4-flash-vision-exp",
       "variantId": null,
       "postId": "2878bgrt01m",
@@ -8865,6 +8880,36 @@
       "alias": "kimi k3.1 pro",
       "firstSeenAt": "2026-12-22T06:46:08Z",
       "firstSeenIn": "0de4d7b"
+    },
+    {
+      "modelId": "moonshot.kimi-k3-1-pro",
+      "variantId": null,
+      "postId": "ebr291h1a5",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVmV0MGdLU0hXMWZrcWFHR3FMTnhRNmNnaHJkWnE1TjJ5YWJhTlRldm03V1B0MGFLQVBpN19xYnpkMHJoMHc1WlN4ZW5fbElNUXhnLUVVOG9lT1dscG1kdU84YUtSVXBfeWk2TW1ObmJXUGViQU5qUWNJYkctQ3N5MU81WDlXMDhONzMwSDNyOWZQcTNzYU1xSHdid1V2QkVLeF9lMVc3b9IBrAFBVV95cUxPY0F0aXNOOEYxLVAxUUU5bHR3aVNXM2lJMmllVTh5OFJydjRnOGhicHFNbzRCMjk0cVo2ZXZ6Wk9nVVc3TldldGU3OGN1QTB1VFdvR0N5TXB2R2JCUlJaNWtKeUhUNDBfSUd3Mkk3R1FITnVmR1BRc25HeWhlaXQ5b3F0R2IteHRVSDlDZUpUOUlDU29UZFpZVFl0aTFQQXc2dS1TNlROcXRpSV9l?oc=5",
+      "title": "Moore Threads’ 256-GPU MTT C256 Super-Node, Built on the New MTT S6000, Posts 6% Higher Training Performance Than NVIDIA’s Blackwell NVL72 in Kimi K3.1 Pro",
+      "publishedAt": "2026-12-29T07:39:40Z",
+      "dateOnly": false,
+      "company": "Moonshot AI (Kimi)",
+      "source": "Wccftech",
+      "method": "auto",
+      "alias": "kimi k3.1 pro",
+      "firstSeenAt": "2026-12-29T12:34:54Z",
+      "firstSeenIn": "9e456ab"
+    },
+    {
+      "modelId": "moonshot.kimi-k3-1-pro",
+      "variantId": null,
+      "postId": "dde1sindoh",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5zNzQ3VGg2Q0xjcVYzd2FBbkVQQlhiNVYzN29paEk2VkdtV1ZlUWY2ejNZVmhjUm1ERnE5QzE0VHV1VF8xSjZ1dzZPVHhobElCWWpSYUpWZVJZam5nRm1Vd1ZjNldoNVBBd1pXLVFsVQ?oc=5",
+      "title": "LLaDA3.0-Live vs Kimi K3.1 Pro: Two Open Weights, Different Senses",
+      "publishedAt": "2026-12-29T09:35:22Z",
+      "dateOnly": false,
+      "company": "Moonshot AI (Kimi)",
+      "source": "OrcaRouter",
+      "method": "auto",
+      "alias": "kimi k3.1 pro",
+      "firstSeenAt": "2026-12-29T12:34:54Z",
+      "firstSeenIn": "9e456ab"
     },
     {
       "modelId": "nvidia.nemotron-3-5-lightning",
