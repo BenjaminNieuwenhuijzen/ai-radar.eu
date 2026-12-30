@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "id": "nvidia.nemotron-3-5-parse",
+  "coverage": "full",
+  "lastReviewedAt": "2026-12-30",
+  "slug": "nemotron-3-5-parse",
+  "name": "Nemotron 3.5 Parse",
+  "aliases": [
+    {
+      "text": "Nemotron 3.5 Parse",
+      "match": "auto"
+    },
+    {
+      "text": "NVIDIA Nemotron 3.5 Parse",
+      "match": "auto"
+    },
+    {
+      "text": "Nemotron-3.5-Parse",
+      "match": "auto"
+    }
+  ],
+  "organizations": [
+    {
+      "id": "nvidia",
+      "role": "developer",
+      "primary": true
+    }
+  ],
+  "familyId": "nvidia.nemotron",
+  "generation": "3.5",
+  "categories": [
+    "multimodal"
+  ],
+  "prominence": "standard",
+  "lifecycle": {
+    "value": "available",
+    "sources": [
+      {
+        "id": "src.nvidia.nemotron-3-5-parse-model-card"
+      }
+    ],
+    "note": "NVIDIA has no deprecation page for its open models; the weights were downloadable from the NVIDIA organisation on Hugging Face on 2026-12-30."
+  },
+  "dates": {
+    "announced": null,
+    "released": {
+      "value": "2026-10-17",
+      "sources": [
+        {
+          "id": "src.nvidia.nemotron-3-5-parse-model-card",
+          "locator": "Release Date"
+        }
+      ]
+    },
+    "deprecated": null,
+    "retired": null
+  },
+  "summary": {
+    "text": "Nemotron 3.5 Parse is an open-weights document-parsing model from NVIDIA. It takes page images (scans, rendered PDFs, slides, forms, reports) and returns text, tables, chart data, reading order, content classes and bounding boxes, which can be exported as Markdown, HTML or structured JSON. NVIDIA describes it as a compact document model for retrieval-augmented generation and agents.",
+    "sources": [
+      {
+        "id": "src.nvidia.nemotron-3-5-parse-model-card",
+        "locator": "Description"
+      },
+      {
+        "id": "src.nvidia.nemotron-3-5-parse-hf-blog"
+      }
+    ]
+  },
+  "capabilities": {
+    "inputModalities": {
+      "value": [
+        "image"
+      ],
+      "disclosure": "official",
+      "sources": [
+        {
+          "id": "src.nvidia.nemotron-3-5-parse-model-card",
+          "locator": "Description"
+        }
+      ]
+    },
+    "outputModalities": {
+      "value": [
+        "text"
+      ],
+      "disclosure": "official",
+      "sources": [
+        {
+          "id": "src.nvidia.nemotron-3-5-parse-model-card",
+          "locator": "Description"
+        }
+      ]
+    },
+    "openWeights": {
+      "value": true,
+      "disclosure": "official",
+      "sources": [
+        {
+          "id": "src.nvidia.nemotron-3-5-parse-model-card",
+          "locator": "License/Terms of Use"
+        }
+      ],
+      "note": "Released under the OpenMDW License Agreement, version 1.1."
+    },
+    "parameters": {
+      "value": 631000000,
+      "asStated": "0.631B (630,800,496 unique trainable parameters)",
+      "qualifier": null,
+      "disclosure": "official",
+      "sources": [
+        {
+          "id": "src.nvidia.nemotron-3-5-parse-model-card",
+          "locator": "Model Architecture: Number of Parameters"
+        }
+      ]
+    },
+    "access": {
+      "value": [
+        "open-weights-download",
+        "api"
+      ],
+      "disclosure": "official",
+      "sources": [
+        {
+          "id": "src.nvidia.nemotron-3-5-parse-model-card"
+        }
+      ],
+      "note": "Hugging Face download; the model card also links a hosted API on build.nvidia.com."
+    }
+  },
+  "notes": "Added by the automatic routine from NVIDIA's model card and its article on Hugging Face. NVIDIA writes the name with its company prefix in some places; the record name leaves it out. The release date is the one stated on the model card (Hugging Face, 10/17/2026); the Hugging Face repository itself was created on 2026-09-03. An earlier version, NVIDIA Nemotron-Parse 2.0, is mentioned on the card but has no record yet, so no relation is recorded. A DFlash2 speculative-decoding drafter is distributed in the same repository and is not listed separately."
+}

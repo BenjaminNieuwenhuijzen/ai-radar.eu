@@ -1186,6 +1186,33 @@
       },
       "notes": "Article on the NVIDIA organisation blog space on Hugging Face (labelled Community Article), written by NVIDIA staff. Introduces the model with the Granary v2 dataset; says it is available on Hugging Face and ModelScope, transcribes 40 languages, translates 31 of them to or from English and attributes speakers in 13.",
       "lastCheckedAt": "2026-12-29"
+    },
+    {
+      "id": "src.nvidia.nemotron-3-5-parse-model-card",
+      "type": "model-hub-page",
+      "title": "nvidia/Nemotron-3.5-Parse",
+      "url": "https://huggingface.co/nvidia/Nemotron-3.5-Parse",
+      "publisher": "NVIDIA",
+      "publisherOrgId": "nvidia",
+      "provenance": "primary",
+      "availability": "active",
+      "notes": "Hugging Face model card in the NVIDIA organisation; living page (last modified 2026-12-11). Release Date: Hugging Face 10/17/2026; 0.631B parameters; page images in, structured text out; OpenMDW License Agreement 1.1; not gated. HF API on 2026-12-30: repo created 2026-09-03.",
+      "lastCheckedAt": "2026-12-30"
+    },
+    {
+      "id": "src.nvidia.nemotron-3-5-parse-hf-blog",
+      "type": "blog-post",
+      "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
+      "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
+      "publisher": "NVIDIA",
+      "publisherOrgId": "nvidia",
+      "provenance": "primary",
+      "availability": "active",
+      "publishedAt": {
+        "value": "2026-11-26"
+      },
+      "notes": "Article on the NVIDIA organisation blog space on Hugging Face (labelled Community Article), written by NVIDIA staff. Says NVIDIA recently released Nemotron 3.5 Parse, a compact document model that turns page images into structured data, and adds synthetic training datasets, a fine-tuning recipe and a DFlash2 speculator.",
+      "lastCheckedAt": "2026-12-30"
     }
   ]
 }
