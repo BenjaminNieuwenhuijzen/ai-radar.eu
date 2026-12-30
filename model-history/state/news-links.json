@@ -1487,6 +1487,21 @@
       "firstSeenIn": "3f09037"
     },
     {
+      "modelId": "anthropic.claude-opus-5-6",
+      "variantId": null,
+      "postId": "u8gykrs0hp",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBIUC00UG1yMHlBLWFqc3p6RmszUW44Rlhaa1NRdkZkb1JoZGRJTXluUHpIdWRwSUx3VUwyX2R5dU9YOHZuTDRwVGxjYzR0RjVpek5yRVVhczVFVjRjaE9KVGhHcGZyUDBaSlhyaQ?oc=5",
+      "title": "Claude Opus 5.6 kontra Kimi K4: Co zamiast tego dostarcza Kimi",
+      "publishedAt": "2026-12-24T17:25:54Z",
+      "dateOnly": false,
+      "company": "Moonshot AI (Kimi)",
+      "source": "OrcaRouter",
+      "method": "auto",
+      "alias": "claude opus 5.6",
+      "firstSeenAt": "2026-12-30T02:42:40Z",
+      "firstSeenIn": "6811990"
+    },
+    {
       "modelId": "anthropic.claude-sonnet-4-6",
       "variantId": null,
       "postId": "1vrjdhknhjd",
@@ -6105,6 +6120,21 @@
       "alias": "kimi k3",
       "firstSeenAt": "2026-12-21T15:26:44Z",
       "firstSeenIn": "9a3d07d"
+    },
+    {
+      "modelId": "moonshot.kimi-k3",
+      "variantId": null,
+      "postId": "13hp231pzz8",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE93MzVIa1Uza1FZMlNTa0lYeWVTcmd0UEloYU9nSk94RURVaVN5M0cxanN1bXNuTl9ZLXlEdFhnd2J6ajBiTUh0UDBISjFqX21ja1FsRDZOTk1YOUI5VVlEcEJLUVFUaXNJZTVHag?oc=5",
+      "title": "Kimi K3.2 Flash vs Kimi K3: 10 volte più economico, non un successore",
+      "publishedAt": "2026-12-24T17:14:03Z",
+      "dateOnly": false,
+      "company": "Moonshot AI (Kimi)",
+      "source": "OrcaRouter",
+      "method": "auto",
+      "alias": "kimi k3",
+      "firstSeenAt": "2026-12-30T02:42:40Z",
+      "firstSeenIn": "6811990"
     },
     {
       "modelId": "moonshot.kimi-k3",
