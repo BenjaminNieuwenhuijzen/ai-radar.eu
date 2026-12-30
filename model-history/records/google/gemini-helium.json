@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "id": "google.gemini-helium",
+  "coverage": "full",
+  "lastReviewedAt": "2026-12-30",
+  "slug": "gemini-helium",
+  "name": "Gemini Helium",
+  "aliases": [
+    {
+      "text": "Gemini Helium",
+      "match": "auto"
+    },
+    {
+      "text": "Gemini 4 Helium",
+      "match": "candidate"
+    }
+  ],
+  "organizations": [
+    {
+      "id": "google",
+      "role": "developer",
+      "primary": true
+    }
+  ],
+  "familyId": "google.gemini",
+  "categories": [
+    "language",
+    "multimodal",
+    "reasoning"
+  ],
+  "prominence": "standard",
+  "lifecycle": {
+    "value": "available",
+    "sources": [
+      {
+        "id": "src.google.gemini-helium-announcement"
+      }
+    ]
+  },
+  "dates": {
+    "announced": null,
+    "released": {
+      "value": "2026-12-18",
+      "sources": [
+        {
+          "id": "src.google.gemini-helium-announcement"
+        }
+      ],
+      "note": "Date of the announcement post, which says the model is rolling out."
+    },
+    "deprecated": null,
+    "retired": null
+  },
+  "summary": {
+    "text": "Gemini Helium is a Gemini model that Google announced on 18 December 2026 and describes as built for speed and efficiency in high-volume workloads, parallel subagents and everyday tasks. Google says it rolls out in the Gemini API, Google AI Studio, Google Antigravity, Gemini for business and the Gemini app, and lists API pricing of $1.50 per million input tokens and $7.50 per million output tokens with a 1 million-token context window.",
+    "sources": [
+      {
+        "id": "src.google.gemini-helium-announcement"
+      }
+    ]
+  },
+  "notes": "Google's post uses the name Gemini Helium, not Gemini 4 Helium; the longer form appears only in third-party headlines and is kept as a candidate alias. The post compares Helium with Gemini Hydrogen but does not state its generation, so none is recorded."
+}

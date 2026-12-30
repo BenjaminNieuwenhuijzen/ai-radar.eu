@@ -1993,6 +1993,21 @@
       "provenance": "primary",
       "availability": "unknown",
       "notes": "Known only from Google's own news feed as listed on AI Radar (title, link and date). The page itself was not opened when the record was written, so the daily source check has to confirm it."
+    },
+    {
+      "id": "src.google.gemini-helium-announcement",
+      "type": "announcement",
+      "title": "Introducing Gemini Helium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "publisher": "Google",
+      "publisherOrgId": "google",
+      "publishedAt": {
+        "value": "2026-12-18"
+      },
+      "provenance": "primary",
+      "availability": "active",
+      "notes": "Headline as listed in Google's feed. The post names the model Gemini Helium, without the number 4; it was updated on 2026-12-23 to add a cyber-focused variant for approved accounts. A DeepMind page with the same title redirects here.",
+      "lastCheckedAt": "2026-12-30"
     }
   ]
 }
