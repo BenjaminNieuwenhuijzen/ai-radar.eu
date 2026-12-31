@@ -1213,6 +1213,21 @@
       },
       "notes": "Article on the NVIDIA organisation blog space on Hugging Face (labelled Community Article), written by NVIDIA staff. Says NVIDIA recently released Nemotron 3.5 Parse, a compact document model that turns page images into structured data, and adds synthetic training datasets, a fine-tuning recipe and a DFlash2 speculator.",
       "lastCheckedAt": "2026-12-30"
+    },
+    {
+      "id": "src.nvidia.nemotron-3-5-decision-developer-blog",
+      "type": "blog-post",
+      "title": "NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents",
+      "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+      "publisher": "NVIDIA",
+      "publisherOrgId": "nvidia",
+      "provenance": "primary",
+      "availability": "active",
+      "publishedAt": {
+        "value": "2026-12-15"
+      },
+      "notes": "NVIDIA Technical Blog post. The HTML title ends with the site suffix | NVIDIA Technical Blog. Says the open 8B model is available that day, with BF16 and NVFP4 weights on Hugging Face (repositories NVIDIA-Nemotron-3.5-Decision-8B-BF16 and -NVFP4). The Hugging Face model cards themselves were not opened.",
+      "lastCheckedAt": "2026-12-31"
     }
   ]
 }

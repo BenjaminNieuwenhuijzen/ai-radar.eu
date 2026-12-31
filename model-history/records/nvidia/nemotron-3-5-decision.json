@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "nvidia.nemotron-3-5-decision",
+  "coverage": "full",
+  "lastReviewedAt": "2026-12-31",
+  "slug": "nemotron-3-5-decision",
+  "name": "Nemotron 3.5 Decision",
+  "aliases": [
+    {
+      "text": "Nemotron 3.5 Decision",
+      "match": "auto"
+    },
+    {
+      "text": "NVIDIA Nemotron 3.5 Decision",
+      "match": "auto"
+    },
+    {
+      "text": "Nemotron-3.5-Decision",
+      "match": "auto"
+    }
+  ],
+  "organizations": [
+    {
+      "id": "nvidia",
+      "role": "developer",
+      "primary": true
+    }
+  ],
+  "familyId": "nvidia.nemotron",
+  "generation": "3.5",
+  "categories": [
+    "language"
+  ],
+  "prominence": "standard",
+  "lifecycle": {
+    "value": "available",
+    "sources": [
+      {
+        "id": "src.nvidia.nemotron-3-5-decision-developer-blog"
+      }
+    ]
+  },
+  "dates": {
+    "announced": null,
+    "released": {
+      "value": "2026-12-15",
+      "sources": [
+        {
+          "id": "src.nvidia.nemotron-3-5-decision-developer-blog",
+          "locator": "first paragraphs"
+        }
+      ]
+    },
+    "deprecated": null,
+    "retired": null
+  },
+  "summary": {
+    "text": "Nemotron 3.5 Decision is an open, customizable 8B model that NVIDIA calls its first decision model. Instead of writing text, it reads a state, a question and a list of options and returns a probability for each option, which NVIDIA positions for routine agent choices such as tool routing, security checks and triage. NVIDIA says it works in a fast and an accurate mode and can be post-trained on a team's own examples.",
+    "sources": [
+      {
+        "id": "src.nvidia.nemotron-3-5-decision-developer-blog"
+      }
+    ]
+  },
+  "capabilities": {
+    "openWeights": {
+      "value": true,
+      "disclosure": "official",
+      "sources": [
+        {
+          "id": "src.nvidia.nemotron-3-5-decision-developer-blog",
+          "locator": "Get started with Nemotron 3.5 Decision"
+        }
+      ],
+      "note": "NVIDIA describes the model as open; BF16 and NVFP4 weights are linked on Hugging Face."
+    },
+    "parameters": {
+      "value": 8000000000,
+      "asStated": "8B",
+      "qualifier": null,
+      "disclosure": "official",
+      "sources": [
+        {
+          "id": "src.nvidia.nemotron-3-5-decision-developer-blog",
+          "locator": "What is Nemotron 3.5 Decision?"
+        }
+      ]
+    }
+  },
+  "notes": "Added by the automatic routine from NVIDIA's developer blog launch post (Hugging Face model cards not opened). The post says the model is available today (2026-12-15); the release date is taken from it. Benchmark and partner claims in the post are not reproduced."
+}
