@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index, follow">
+<title>Mistral 5 Flash · Mistral AI · Model History · AI Radar</title>
+<meta name="description" content="Mistral 5 Flash is a mixture-of-experts open-weight model from Mistral AI with 422B total and 24B active parameters, previewed on 17 December 2026…">
+<link rel="canonical" href="https://ai-radar.eu/models/mistral/mistral-5-flash/">
+<meta name="theme-color" content="#fbf8f1" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14120f" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AI Radar">
+<meta property="og:title" content="Mistral 5 Flash · Mistral AI · Model History · AI Radar">
+<meta property="og:description" content="Mistral 5 Flash is a mixture-of-experts open-weight model from Mistral AI with 422B total and 24B active parameters, previewed on 17 December 2026…">
+<meta property="og:url" content="https://ai-radar.eu/models/mistral/mistral-5-flash/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Mistral 5 Flash · Mistral AI · Model History · AI Radar">
+<meta name="twitter:description" content="Mistral 5 Flash is a mixture-of-experts open-weight model from Mistral AI with 422B total and 24B active parameters, previewed on 17 December 2026…">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<script>
+  /* Apply the saved theme and motion choice before first paint, so there is
+     no flash. Same keys as the dashboard; without a saved choice the system
+     settings decide. */
+  (function () {
+    var d = document.documentElement, t = null, m = null;
+    try {
+      t = localStorage.getItem('airadar-theme');
+      m = localStorage.getItem('airadar-motion');
+    } catch (e) {}
+    try {
+      if (t !== 'light' && t !== 'dark') t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      if (m !== 'on' && m !== 'off') m = matchMedia('(prefers-reduced-motion: reduce)').matches ? 'off' : 'on';
+    } catch (e) {}
+    d.setAttribute('data-theme', t === 'dark' ? 'dark' : 'light');
+    if (m === 'on' || m === 'off') d.setAttribute('data-motion', m);
+  })();
+</script>
+<link rel="preload" href="/assets/fonts/playfair-display-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/tokens.css">
+<link rel="stylesheet" href="/assets/pages.css">
+<link rel="stylesheet" href="/assets/models.css">
+<script src="/assets/pages.js" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://ai-radar.eu/models/mistral/mistral-5-flash/","url":"https://ai-radar.eu/models/mistral/mistral-5-flash/","name":"Mistral 5 Flash · Mistral AI · Model History · AI Radar","description":"Mistral 5 Flash is a mixture-of-experts open-weight model from Mistral AI with 422B total and 24B active parameters, previewed on 17 December 2026…","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"AI Radar","url":"https://ai-radar.eu/"},"breadcrumb":{"@id":"https://ai-radar.eu/models/mistral/mistral-5-flash/#breadcrumb"}},{"@type":"BreadcrumbList","@id":"https://ai-radar.eu/models/mistral/mistral-5-flash/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"AI Radar","item":"https://ai-radar.eu/"},{"@type":"ListItem","position":2,"name":"Model History","item":"https://ai-radar.eu/models/"},{"@type":"ListItem","position":3,"name":"Mistral AI","item":"https://ai-radar.eu/models/mistral/"},{"@type":"ListItem","position":4,"name":"Mistral 5 Flash","item":"https://ai-radar.eu/models/mistral/mistral-5-flash/"}]}]}</script>
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="container">
+    <div class="util">
+      <p class="util-note">The latest from the leading AI companies, on one page</p>
+      <nav class="site-nav" aria-label="Main">
+        <a href="/about">About</a>
+        <a href="/feed.xml">RSS</a>
+        <button type="button" data-motion-toggle><span class="motion-is-on">Motion on</span><span class="motion-is-off">Motion off</span></button>
+        <button type="button" data-theme-toggle><span class="theme-to-dark">Dark edition</span><span class="theme-to-light">Light edition</span></button>
+        <a class="subscribe-btn" href="/#subscribe">Subscribe</a>
+      </nav>
+    </div>
+    <div class="masthead">
+      <a class="brand" href="/">AI <span class="radar" aria-hidden="true"><span class="radar-hand"></span><span class="radar-dot"></span></span> Radar</a>
+      <p class="masthead-note">Model History &middot; a source-based record</p>
+      <a class="subscribe-btn masthead-sub" href="/#subscribe">Subscribe</a>
+    </div>
+    <nav class="section-nav" aria-label="Sections">
+      <a href="/">Front page</a>
+      <a href="/?view=radar">The Radar</a>
+      <a href="/?cat=model-releases">Model releases</a>
+      <a href="/?cat=research">Research</a>
+      <a href="/?cat=business">Business</a>
+      <a href="/?cat=safety-policy">Safety &amp; policy</a>
+      <a href="/#by-company">By company</a>
+      <a href="/?view=timeline">All posts</a>
+      <a class="nav-models" href="/models/" aria-current="true">Model History</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="mh mh-model" style="--h:85" data-mh-view="model" data-mh-model="mistral.mistral-5-flash">
+<div class="mh-page-head mh-model-head container">
+<div class="mh-head-main">
+<nav class="mh-crumbs" aria-label="Breadcrumb"><ol><li><a href="/models/">Model History</a></li><li><a href="/models/mistral/"><span class="mh-co" style="--h:85">Mistral AI</span></a></li><li><a href="/models/mistral/#family-mistral.mistral-5">Mistral 5</a></li><li aria-current="page">Mistral 5 Flash</li></ol></nav>
+<h1 class="mh-title"><span class="mh-logo" aria-hidden="true"><svg viewBox="0 0 24 20" xmlns="http://www.w3.org/2000/svg"><g fill="#FFD800"><rect x="4" y="0" width="4" height="4"/><rect x="16" y="0" width="4" height="4"/></g><g fill="#FFAF00"><rect x="4" y="4" width="8" height="4"/><rect x="14" y="4" width="6" height="4"/></g><g fill="#FF8205"><rect x="4" y="8" width="16" height="4"/></g><g fill="#FA500F"><rect x="4" y="12" width="4" height="4"/><rect x="10" y="12" width="4" height="4"/><rect x="16" y="12" width="4" height="4"/></g><g fill="#E10500"><rect x="0" y="16" width="8" height="4"/><rect x="12" y="16" width="12" height="4"/></g></svg></span>Mistral 5 Flash</h1>
+<p class="mh-sub">Preview · Language, Multimodal, Reasoning · Milestone</p>
+<p id="summary" class="mh-summary mh-claim" data-mh-claim="summary" data-mh-evidence="primary-source">Mistral 5 Flash is a mixture-of-experts open-weight model from Mistral AI with 422B total and 24B active parameters, previewed on 17 December 2026. Mistral describes it as balancing intelligence, speed and cost for agentic and coding workloads. Mistral calls it a preview and developed it with NVIDIA. <span class="mh-refs"><a class="mh-ref" href="#source-src.mistral.mistral-5-announcement" aria-label="Source 1">[1]</a></span> <span class="mh-ev" data-mh-evidence="primary-source" title="Primary source available"><span class="mh-glyph" aria-hidden="true">●</span> Primary source</span></p>
+<p class="mh-actions"><a class="mh-btn-outline" href="/models/mistral/mistral-5-flash/timeline/">Timeline of Mistral 5 Flash →</a></p>
+</div>
+<aside id="evidence" class="mh-ev-card" aria-labelledby="mh-ev-title">
+<h2 class="mh-legend" id="mh-ev-title">Evidence for existence and release</h2>
+<p class="mh-ev-status"><span class="mh-ev mh-ev-long" data-mh-evidence="primary-source"><span class="mh-glyph" aria-hidden="true">●</span> Primary source available</span></p>
+
+<p class="mh-ev-counts">6 claims · <span data-mh-summary="primary-source">Primary source: 6</span></p>
+</aside>
+</div>
+<div class="mh-page-body container">
+<article class="mh-body-main">
+<section id="claims" aria-labelledby="mh-claims-title">
+<h2 class="mh-h2" id="mh-claims-title">Claims and evidence</h2>
+<ul id="dates" class="mh-claim-rows" aria-label="Dates">
+<li class="mh-claim" data-mh-claim="dates.released" data-mh-evidence="primary-source">
+<span class="mh-claim-label">Released</span>
+<span class="mh-claim-value"><time datetime="2026-12-17">17 December 2026</time></span>
+<span class="mh-claim-ev"><span class="mh-ev" data-mh-evidence="primary-source" title="Primary source available"><span class="mh-glyph" aria-hidden="true">●</span> Primary source</span><span class="mh-refs"><a class="mh-ref" href="#source-src.mistral.mistral-5-announcement" aria-label="Source 1, page date; Start building with NemoChonk">[1]</a><span class="mh-locator">page date; Start building with NemoChonk</span></span></span>
+</li>
+</ul>
+<ul id="lifecycle" class="mh-claim-rows" aria-label="Lifecycle">
+<li class="mh-claim" data-mh-claim="lifecycle" data-mh-evidence="primary-source">
+<span class="mh-claim-label">Status</span>
+<span class="mh-claim-value">Preview</span>
+<span class="mh-claim-ev"><span class="mh-ev" data-mh-evidence="primary-source" title="Primary source available"><span class="mh-glyph" aria-hidden="true">●</span> Primary source</span><span class="mh-refs"><a class="mh-ref" href="#source-src.mistral.mistral-5-announcement" aria-label="Source 1, Introducing the NemoChonks">[1]</a><span class="mh-locator">Introducing the NemoChonks</span></span></span>
+</li>
+</ul>
+<ul id="relations" class="mh-claim-rows" aria-label="Relations"></ul>
+<ul id="changes" class="mh-claim-rows" aria-label="Key changes"></ul>
+<ul id="capabilities" class="mh-claim-rows" aria-label="Capabilities">
+<li class="mh-claim" data-mh-claim="capabilities.openWeights" data-mh-evidence="primary-source">
+<span class="mh-claim-label">Open weights</span>
+<span class="mh-claim-value">Yes<span class="mh-note">Released as a preview under the Mistral Ecosystem Open-Weight 5 license, which Mistral describes as a modified MIT license.</span></span>
+<span class="mh-claim-ev"><span class="mh-ev" data-mh-evidence="primary-source" title="Primary source available"><span class="mh-glyph" aria-hidden="true">●</span> Primary source</span><span class="mh-refs"><a class="mh-ref" href="#source-src.mistral.mistral-5-announcement" aria-label="Source 1, Start building with NemoChonk">[1]</a><span class="mh-locator">Start building with NemoChonk</span></span></span>
+</li>
+<li class="mh-claim" data-mh-claim="capabilities.parameters" data-mh-evidence="primary-source">
+<span class="mh-claim-label">Parameters</span>
+<span class="mh-claim-value">422B total, 24B active<span class="mh-note">Mixture of experts; Mistral gives the active parameter count per token as stated.</span></span>
+<span class="mh-claim-ev"><span class="mh-ev" data-mh-evidence="primary-source" title="Primary source available"><span class="mh-glyph" aria-hidden="true">●</span> Primary source</span><span class="mh-refs"><a class="mh-ref" href="#source-src.mistral.mistral-5-announcement" aria-label="Source 1, Introducing the NemoChonks">[1]</a><span class="mh-locator">Introducing the NemoChonks</span></span></span>
+</li>
+<li class="mh-claim" data-mh-claim="capabilities.access" data-mh-evidence="primary-source">
+<span class="mh-claim-label">Access</span>
+<span class="mh-claim-value">API, Open-weights download, cloud partner<span class="mh-note">Weights on Hugging Face; also on OpenRouter, the Mistral platform and in Mistral Vibe for paid users.</span></span>
+<span class="mh-claim-ev"><span class="mh-ev" data-mh-evidence="primary-source" title="Primary source available"><span class="mh-glyph" aria-hidden="true">●</span> Primary source</span><span class="mh-refs"><a class="mh-ref" href="#source-src.mistral.mistral-5-announcement" aria-label="Source 1, Start building with NemoChonk">[1]</a><span class="mh-locator">Start building with NemoChonk</span></span></span>
+</li>
+</ul>
+</section>
+<section id="lineage">
+<h2 class="mh-h2">Lineage</h2>
+<div class="mh-lineage-grid">
+<div class="mh-lineage-group"><h3 class="mh-legend">Predecessors</h3>
+<p class="mh-none" data-mh-lineage="predecessors">No known predecessor.</p></div>
+<div class="mh-lineage-group"><h3 class="mh-legend">Successors</h3>
+<p class="mh-none" data-mh-lineage="successors">No known successor.</p></div>
+<div class="mh-lineage-group"><h3 class="mh-legend">Based on</h3>
+<p class="mh-none" data-mh-lineage="parents">Not derived from another model.</p></div>
+<div class="mh-lineage-group"><h3 class="mh-legend">Variants and derived</h3>
+<p class="mh-none" data-mh-lineage="children">None recorded.</p></div>
+<div class="mh-lineage-group"><h3 class="mh-legend">Siblings</h3>
+<p class="mh-none" data-mh-lineage="siblings">None recorded.</p></div>
+<div class="mh-lineage-group"><h3 class="mh-legend">All ancestors</h3>
+<p class="mh-none" data-mh-lineage="ancestors">None.</p></div>
+<div class="mh-lineage-group"><h3 class="mh-legend">All descendants</h3>
+<p class="mh-none" data-mh-lineage="descendants">None.</p></div>
+</div>
+</section>
+<section id="variants">
+<h2 class="mh-visually-hidden">Variants</h2>
+<p class="mh-visually-hidden">No variants recorded in this record.</p>
+</section>
+<section id="coverage">
+<h2 class="mh-h2">Related AI Radar coverage</h2>
+<ul class="mh-news">
+<li class="mh-news-item"><span class="mh-news-title"><a href="https://www.youtube.com/watch?v=vr3S79kNJ6o">Introducing Mistral 5 Flash &amp; Nano</a></span><span class="mh-kicker">Mistral AI · YouTube · <time datetime="2026-12-24T13:42:37Z">24 December 2026</time></span></li>
+</ul>
+<p class="mh-more"><a href="/?view=timeline&amp;cat=model-releases&amp;company=mistral">All model releases from Mistral AI on AI Radar →</a></p>
+</section>
+<nav class="mh-pager" aria-label="More models">
+<span></span>
+<a class="mh-pager-next" href="/models/mistral/mistral-5-nano/"><span class="mh-muted">Later in Mistral 5 →</span><span>Mistral 5 Nano</span></a>
+</nav>
+</article>
+<aside class="mh-body-side">
+<section id="identity" aria-label="Facts">
+<dl class="mh-facts">
+<div><dt>Organisation</dt><dd><span class="mh-logo" aria-hidden="true"><svg viewBox="0 0 24 20" xmlns="http://www.w3.org/2000/svg"><g fill="#FFD800"><rect x="4" y="0" width="4" height="4"/><rect x="16" y="0" width="4" height="4"/></g><g fill="#FFAF00"><rect x="4" y="4" width="8" height="4"/><rect x="14" y="4" width="6" height="4"/></g><g fill="#FF8205"><rect x="4" y="8" width="16" height="4"/></g><g fill="#FA500F"><rect x="4" y="12" width="4" height="4"/><rect x="10" y="12" width="4" height="4"/><rect x="16" y="12" width="4" height="4"/></g><g fill="#E10500"><rect x="0" y="16" width="8" height="4"/><rect x="12" y="16" width="12" height="4"/></g></svg></span><a href="/models/mistral/">Mistral AI</a></dd></div>
+<div><dt>Family</dt><dd><a href="/models/mistral/#family-mistral.mistral-5">Mistral 5</a></dd></div>
+<div><dt>Generation</dt><dd>5</dd></div>
+<div><dt>Timeline date</dt><dd><time datetime="2026-12-17">17 December 2026</time><br><span class="mh-muted">Released</span></dd></div>
+<div><dt>Prominence</dt><dd>Milestone <span class="mh-editorial">Editorial</span></dd></div>
+<div><dt>Also known as</dt><dd>Mistral 5.0 Flash, mistral-5-flash, Mistral 5, Mistral 5.0</dd></div>
+<div><dt>Record</dt><dd>Full record</dd></div>
+<div><dt>Last reviewed</dt><dd><time datetime="2026-12-31">31 December 2026</time></dd></div>
+</dl>
+</section>
+<section id="sources" aria-labelledby="mh-src-title">
+<h2 class="mh-legend" id="mh-src-title">Sources</h2>
+<ol class="mh-sources">
+<li id="source-src.mistral.mistral-5-announcement" class="mh-source" data-mh-availability="active" data-mh-provenance="primary">
+<p class="mh-source-title"><span class="mh-source-n">[1]</span> <cite>Mistral 5. Nano and Flash</cite></p>
+<p class="mh-kicker">Announcement · Mistral AI · published <time datetime="2026-12-17">17 December 2026</time></p>
+<dl class="mh-source-status">
+<dt>Provenance</dt><dd>Primary</dd>
+<dt>Availability</dt><dd class="mh-avail" data-mh-availability="active">Active</dd>
+<dt>Last checked</dt><dd><time datetime="2026-12-31">31 December 2026</time></dd>
+</dl>
+<div class="mh-source-links">
+<a href="https://mistral.ai/news/mistral-5/">Original ↗</a>
+<span class="mh-url">https://mistral.ai/news/mistral-5/</span>
+<span class="mh-note">Mistral AI news post (HTML title as shown), dated December 17, 2026. Announces the preview of the Mistral 5 family with Mistral 5 Nano and Mistral 5 Flash, developed with NVIDIA. Living page; content as seen on 2026-12-31.</span>
+</div>
+</li>
+</ol>
+</section>
+</aside>
+</div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <span>AI Radar &middot; Made by Benjamin Nieuwenhuijzen</span>
+    <nav class="footer-links" aria-label="Footer">
+      <a href="/">Front page</a>
+      <a href="/models/" aria-current="true">Model History</a>
+      <a href="/about">About</a>
+      <a href="/contact">Contact</a>
+      <a href="/privacy">Privacy</a>
+      <a href="/disclaimer">Disclaimer</a>
+      <a href="/feed.xml">RSS</a>
+    </nav>
+    <div class="footer-display">
+      <button type="button" data-theme-toggle><span class="theme-to-dark">Dark edition</span><span class="theme-to-light">Light edition</span></button>
+      <button type="button" data-motion-toggle><span class="motion-is-on">Motion on</span><span class="motion-is-off">Motion off</span></button>
+    </div>
+  </div>
+</footer>
+
+<nav class="tabbar" aria-label="Quick navigation">
+  <a class="tab tab-front" href="/">Front page</a>
+  <a class="tab tab-radar" href="/?view=radar">Radar</a>
+  <a class="tab tab-models" href="/models/" aria-current="true">Models</a>
+  <a class="tab tab-saved" href="/?saved=1">Saved</a>
+  <a class="tab tab-search" href="/?search=1">Search</a>
+</nav>
+
+</body>
+</html>
