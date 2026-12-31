@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "id": "moonshot.kimi-k3-2-flash",
+  "coverage": "full",
+  "lastReviewedAt": "2026-12-31",
+  "slug": "kimi-k3-2-flash",
+  "name": "Kimi K3.2 Flash",
+  "aliases": [
+    {
+      "text": "Kimi K3.2 Flash",
+      "match": "auto"
+    },
+    {
+      "text": "Kimi-K3.2-Flash",
+      "match": "auto"
+    },
+    {
+      "text": "kimi-k3.2-flash",
+      "match": "auto"
+    },
+    {
+      "text": "Kimi K3.2",
+      "match": "candidate"
+    }
+  ],
+  "organizations": [
+    {
+      "id": "moonshot",
+      "role": "developer",
+      "primary": true
+    }
+  ],
+  "familyId": "moonshot.kimi-k",
+  "generation": "3.2",
+  "categories": [
+    "multimodal",
+    "agentic",
+    "code",
+    "reasoning"
+  ],
+  "prominence": "standard",
+  "lifecycle": {
+    "value": "available",
+    "sources": [
+      {
+        "id": "src.moonshot.kimi-k3-2-flash-blog"
+      }
+    ]
+  },
+  "dates": {
+    "announced": null,
+    "released": {
+      "value": "2026-12-22",
+      "sources": [
+        {
+          "id": "src.moonshot.kimi-k3-2-flash-blog"
+        }
+      ]
+    },
+    "deprecated": null,
+    "retired": null
+  },
+  "summary": {
+    "text": "Kimi K3.2 Flash is described by Moonshot AI as its first Flash model, a smaller model aimed at speed and cost efficiency for everyday work. It was introduced on 2026-12-22 in Kimi Work, Kimi Code, Kimi.com and the Kimi app, with a 1M-token context window and image and video input. Moonshot AI says API access and open weights would follow in the coming weeks, and that Kimi K3.1 Pro remains stronger on more demanding tasks.",
+    "sources": [
+      {
+        "id": "src.moonshot.kimi-k3-2-flash-blog"
+      }
+    ]
+  },
+  "capabilities": {
+    "inputModalities": {
+      "value": [
+        "text",
+        "image",
+        "video"
+      ],
+      "disclosure": "official",
+      "sources": [
+        {
+          "id": "src.moonshot.kimi-k3-2-flash-blog"
+        }
+      ],
+      "note": "The post states native image and video input; text input is assumed for a language model."
+    },
+    "contextWindowTokens": {
+      "value": 1000000,
+      "asStated": "1M",
+      "qualifier": null,
+      "disclosure": "official",
+      "sources": [
+        {
+          "id": "src.moonshot.kimi-k3-2-flash-blog"
+        }
+      ]
+    },
+    "access": {
+      "value": [
+        "consumer-app"
+      ],
+      "disclosure": "official",
+      "sources": [
+        {
+          "id": "src.moonshot.kimi-k3-2-flash-blog"
+        }
+      ],
+      "note": "API access and open weights were announced as coming in the following weeks."
+    }
+  },
+  "notes": "Chip optimisation (including Huawei Ascend and T-Head Zhenwu) is stated by Moonshot AI. API availability and open weights were not yet confirmed in the launch post; update when they are."
+}

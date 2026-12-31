@@ -536,6 +536,21 @@
       "provenance": "secondary",
       "availability": "unknown",
       "notes": "Found by web search on 2026-10-27; the authoring environment could not open the page, so availability is left to the daily source-health check."
+    },
+    {
+      "id": "src.moonshot.kimi-k3-2-flash-blog",
+      "type": "blog-post",
+      "title": "Kimi K3.2 Flash Tech Blog: Cost-Efficient and Fast AI Products",
+      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "publisher": "Moonshot AI",
+      "publisherOrgId": "moonshot",
+      "publishedAt": {
+        "value": "2026-12-22"
+      },
+      "provenance": "primary",
+      "availability": "active",
+      "lastCheckedAt": "2026-12-31",
+      "notes": "Launch post, opened on 2026-12-31 through the equivalent page on kimi.com/en/blog (canonical URL kimi.ai)."
     }
   ]
 }
