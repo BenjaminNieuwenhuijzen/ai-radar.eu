@@ -1471,6 +1471,21 @@
       "provenance": "primary",
       "availability": "unknown",
       "notes": "Known only from Mistral AI's own news feed as listed on AI Radar (title, link and date). The page itself was not opened when the record was written, so the daily source check has to confirm it."
+    },
+    {
+      "id": "src.mistral.mistral-5-announcement",
+      "type": "announcement",
+      "title": "Mistral 5. Nano and Flash",
+      "url": "https://mistral.ai/news/mistral-5/",
+      "publisher": "Mistral AI",
+      "publisherOrgId": "mistral",
+      "publishedAt": {
+        "value": "2026-12-17"
+      },
+      "provenance": "primary",
+      "availability": "active",
+      "notes": "Mistral AI news post (HTML title as shown), dated December 17, 2026. Announces the preview of the Mistral 5 family with Mistral 5 Nano and Mistral 5 Flash, developed with NVIDIA. Living page; content as seen on 2026-12-31.",
+      "lastCheckedAt": "2026-12-31"
     }
   ]
 }

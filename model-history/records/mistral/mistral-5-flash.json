@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "id": "mistral.mistral-5-flash",
+  "coverage": "full",
+  "lastReviewedAt": "2026-12-31",
+  "slug": "mistral-5-flash",
+  "name": "Mistral 5 Flash",
+  "aliases": [
+    {
+      "text": "Mistral 5 Flash",
+      "match": "auto"
+    },
+    {
+      "text": "Mistral 5.0 Flash",
+      "match": "candidate"
+    },
+    {
+      "text": "mistral-5-flash",
+      "match": "auto"
+    },
+    {
+      "text": "Mistral 5",
+      "match": "never"
+    },
+    {
+      "text": "Mistral 5.0",
+      "match": "never"
+    }
+  ],
+  "organizations": [
+    {
+      "id": "mistral",
+      "role": "developer",
+      "primary": true
+    }
+  ],
+  "familyId": "mistral.mistral-5",
+  "generation": "5",
+  "categories": [
+    "language",
+    "multimodal",
+    "reasoning"
+  ],
+  "prominence": "milestone",
+  "lifecycle": {
+    "value": "preview",
+    "sources": [
+      {
+        "id": "src.mistral.mistral-5-announcement",
+        "locator": "Introducing the NemoChonks"
+      }
+    ]
+  },
+  "dates": {
+    "announced": null,
+    "released": {
+      "value": "2026-12-17",
+      "sources": [
+        {
+          "id": "src.mistral.mistral-5-announcement",
+          "locator": "page date; Start building with NemoChonk"
+        }
+      ]
+    },
+    "deprecated": null,
+    "retired": null
+  },
+  "summary": {
+    "text": "Mistral 5 Flash is a mixture-of-experts open-weight model from Mistral AI with 422B total and 24B active parameters, previewed on 17 December 2026. Mistral describes it as balancing intelligence, speed and cost for agentic and coding workloads. Mistral calls it a preview and developed it with NVIDIA.",
+    "sources": [
+      {
+        "id": "src.mistral.mistral-5-announcement"
+      }
+    ]
+  },
+  "capabilities": {
+    "parameters": {
+      "value": 422000000000,
+      "asStated": "422B total, 24B active",
+      "qualifier": null,
+      "disclosure": "official",
+      "sources": [
+        {
+          "id": "src.mistral.mistral-5-announcement",
+          "locator": "Introducing the NemoChonks"
+        }
+      ],
+      "note": "Mixture of experts; Mistral gives the active parameter count per token as stated."
+    },
+    "openWeights": {
+      "value": true,
+      "disclosure": "official",
+      "sources": [
+        {
+          "id": "src.mistral.mistral-5-announcement",
+          "locator": "Start building with NemoChonk"
+        }
+      ],
+      "note": "Released as a preview under the Mistral Ecosystem Open-Weight 5 license, which Mistral describes as a modified MIT license."
+    },
+    "access": {
+      "value": [
+        "api",
+        "open-weights-download",
+        "cloud-partner"
+      ],
+      "disclosure": "official",
+      "sources": [
+        {
+          "id": "src.mistral.mistral-5-announcement",
+          "locator": "Start building with NemoChonk"
+        }
+      ],
+      "note": "Weights on Hugging Face; also on OpenRouter, the Mistral platform and in Mistral Vibe for paid users."
+    }
+  },
+  "notes": "Benchmark claims in the announcement are Mistral's own and are not recorded here. The API name given on the announcement page is mistral-5-flash. \"Mistral 5\" and \"Mistral 5.0\" are family-level names for the two models and carry no match."
+}

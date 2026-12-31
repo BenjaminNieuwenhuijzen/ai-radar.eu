@@ -164,6 +164,12 @@
       "parentId": "mistral.mistral"
     },
     {
+      "id": "mistral.mistral-5",
+      "organizationId": "mistral",
+      "name": "Mistral 5",
+      "parentId": "mistral.mistral"
+    },
+    {
       "id": "huggingface.hugging-face-models",
       "organizationId": "huggingface",
       "name": "Hugging Face models",
