@@ -3947,6 +3947,36 @@
       "firstSeenIn": "f25cb07"
     },
     {
+      "modelId": "deepseek.deepseek-v4-1-flash",
+      "variantId": null,
+      "postId": "1fd4hcevqr3",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE04NVF0bExGRjlZUzhqQ3o0YzNYRHE4MEdadkV3N3NKLUg3REZEdGplbktXVi15ejFxdl9DaUhoQkpraUZob293VGpMT1dpNXJPSnVQNnJ4ZmE4YmU5ZVU3bmF1SmNrUldPNmU3SExtblc3ME9mcExpeUlR?oc=5",
+      "title": "Xing4.1-Flash vs DeepSeek V4.1 Flash: The 1017 Problem",
+      "publishedAt": "2026-12-31T11:44:58Z",
+      "dateOnly": false,
+      "company": "DeepSeek",
+      "source": "OrcaRouter",
+      "method": "auto",
+      "alias": "deepseek v4.1 flash",
+      "firstSeenAt": "2026-12-31T17:55:38Z",
+      "firstSeenIn": "54aa161"
+    },
+    {
+      "modelId": "deepseek.deepseek-v4-1-flash",
+      "variantId": null,
+      "postId": "1j7lm7vjszw",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSEpkdGZFLVJ2ZDVhNHdKaE01eUc1ZXVGY3RtcGY4RDFzazROVjJVcjdPYzFFVlUzNVVvS3oteS0wWWdJaDUtRHd2LU9iYl9fN1RXZ0wwN28zUG1uQTVLMG9lMTdudVROUGRNUGhVTHd1dkFnV0lad0wxN3prVlhJN0ItV0NLMVdPN0l1cDJ3cXVvSTFjX2hBTHhvZG5NSV82?oc=5",
+      "title": "Uncensored DeepSeek V4.1 Flash 1214 Cost Math: $240.00 Per 100M Blended Tokens",
+      "publishedAt": "2026-12-31T12:29:15Z",
+      "dateOnly": false,
+      "company": "DeepSeek",
+      "source": "LEADERSHIP Newspapers",
+      "method": "auto",
+      "alias": "deepseek v4.1 flash",
+      "firstSeenAt": "2026-12-31T17:55:38Z",
+      "firstSeenIn": "54aa161"
+    },
+    {
       "modelId": "deepseek.deepseek-v4-flash-vision-exp",
       "variantId": null,
       "postId": "2878bgrt01m",
@@ -9619,6 +9649,21 @@
     {
       "modelId": "moonshot.kimi-k3-2-flash",
       "variantId": null,
+      "postId": "1k289wtf9oc",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5mcUljYjdCdHRMeXVsSExsX0F6TW5UM1hoVXM1dGRtTDFrYlRSY1NrbjQxM1pYQ2JrSnNFSlN6R2ozSjVHNk9KclpWMnlHY0FSVHU4cEM4OFVneTdnU0dOMExzQ0xIdFdSUExQajJaQnVOMWhCdEV2Zkl3?oc=5",
+      "title": "Kimi K3.2 Flash 335B: What the Unconfirmed Leak Says",
+      "publishedAt": "2026-12-30T23:32:04Z",
+      "dateOnly": false,
+      "company": "Moonshot AI (Kimi)",
+      "source": "OrcaRouter",
+      "method": "auto",
+      "alias": "kimi k3.2 flash",
+      "firstSeenAt": "2026-12-31T17:55:38Z",
+      "firstSeenIn": "54aa161"
+    },
+    {
+      "modelId": "moonshot.kimi-k3-2-flash",
+      "variantId": null,
       "postId": "1thvuxa118b",
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9Uc2tadUFjbGVtb21aMU1iQ2xrV3l1bWZpcm9JNkhaRklCNngzMWlJR0ttczZjb1ZwdTdpMTlzWXZCdjA3RW9sTFFvWFNNMUtJWGZTay1tQ1pJNjY5bk9KcUR2RGNueTR6YS10MDVaelhPQ1VHVXF3VHhB?oc=5",
       "title": "Kimi K3.2 Flash 335B: What the Unconfirmed Leak Says",
@@ -9660,6 +9705,21 @@
       "alias": "kimi k3.2 flash",
       "firstSeenAt": "2026-12-31T09:27:13Z",
       "firstSeenIn": "f25cb07"
+    },
+    {
+      "modelId": "moonshot.kimi-k3-2-flash",
+      "variantId": null,
+      "postId": "1vi3a5bb5ri",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4ycGx4VjV1RVdVVHRTd2gxbmcxZFlNRjg2aE5nd2t3YXVxV3E1Yi1oaVVuRXFZNDNuSk85MHV1Q0UxRmlfcGxxQkZBWXl2VlgtZUFzTmhWeDJSQXhoQUlYcmJXam5RTElVZk45Y1dvX1pUeDJw?oc=5",
+      "title": "Xing4.1-Flash vs Kimi K3.2 Flash: 44 vs 33, Open vs Closed",
+      "publishedAt": "2026-12-31T11:49:53Z",
+      "dateOnly": false,
+      "company": "Moonshot AI (Kimi)",
+      "source": "OrcaRouter",
+      "method": "auto",
+      "alias": "kimi k3.2 flash",
+      "firstSeenAt": "2026-12-31T17:55:38Z",
+      "firstSeenIn": "54aa161"
     },
     {
       "modelId": "nvidia.nemotron-3-5-lightning",
