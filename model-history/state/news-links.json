@@ -1489,6 +1489,21 @@
     {
       "modelId": "anthropic.claude-opus-5-6",
       "variantId": null,
+      "postId": "fqv6mruufd",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9rX1hIY3kxT0djVmdveUExQjFSV0d0X0loMWRDWFlkNzhGX19fQ0pqRkFHVDVSXy1yQTRtSnF5NG9ZY1hkanFtdjUwMWZhLVpNeEc1bGMxS01CZWRVN2pOOTMzZ0JXWVJrazg4OV9kMW5NenE4Znc?oc=5",
+      "title": "Claude Opus 5.6 vs DeepSeek V4.1 Pro: No Model Card",
+      "publishedAt": "2026-12-24T17:19:51Z",
+      "dateOnly": false,
+      "company": "DeepSeek",
+      "source": "OrcaRouter",
+      "method": "auto",
+      "alias": "claude opus 5.6",
+      "firstSeenAt": "2026-12-31T01:03:46Z",
+      "firstSeenIn": "72f5081"
+    },
+    {
+      "modelId": "anthropic.claude-opus-5-6",
+      "variantId": null,
       "postId": "kslbyzg71i",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBMaUMtVUZyTEhLUVlfNkZpME8tNEtrVWVpMXJUMkQ3bi11RFVmNlhxMng2T3RIZGNjUm1pa3BjV1lEbmJtSlRYc3JscUY3NXJLcFFyb1RlaVVOUXVmcXZHV3FfQWpNNkNP?oc=5",
       "title": "Claude Opus 5.6 vs Kimi K4: What Kimi Ships Instead",
@@ -4200,6 +4215,21 @@
       "alias": "gemini 3.8 flash",
       "firstSeenAt": "2026-11-16T18:34:33Z",
       "firstSeenIn": "c4b82d5"
+    },
+    {
+      "modelId": "google.gemini-3-8-flash",
+      "variantId": null,
+      "postId": "c1ieq66p5l",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAySWNBVWpHdDFHVGhNb3hmLTY3T1JpRmJzenlEbkUxZGV2Q0RMRXlQemhKcTZmSzdOTXJJTWVnU3ZGRjdVcEZXRDlhSi01U0d3OGZRQXRZRU9OUm5XRWxvVFo2cE1FR1lTejhrdzFxb3p5dzZFN05zaw?oc=5",
+      "title": "Kimi K3.2 Flash vs Gemini 3.8 Flash: Price and Speed Gap",
+      "publishedAt": "2026-12-30T19:35:27Z",
+      "dateOnly": false,
+      "company": "Moonshot AI (Kimi)",
+      "source": "OrcaRouter",
+      "method": "auto",
+      "alias": "gemini 3.8 flash",
+      "firstSeenAt": "2026-12-31T01:03:46Z",
+      "firstSeenIn": "72f5081"
     },
     {
       "modelId": "google.gemini-3-8-live",
