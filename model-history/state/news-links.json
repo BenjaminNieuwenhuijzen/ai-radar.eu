@@ -3977,6 +3977,21 @@
       "firstSeenIn": "54aa161"
     },
     {
+      "modelId": "deepseek.deepseek-v4-1-flash",
+      "variantId": null,
+      "postId": "1t4x8eesgkh",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPY1F2UTRBdXoyYWhaT0hKTV9WOHdBVkV1ZGJ1bEZPaFBCSjM0enliZFZpNVJUY3I5dk9yT1pzS3cxWXpoMENpYkE1QTV4SWJZOXppUVo4WWlEeGFuV3hoWnh1U0hMX0pIVFNoR2VxMkZUZjg0UEZuWDBnQkRHaXhNTl9YY1lGakg4SjhhRVRRUUdEQQ?oc=5",
+      "title": "Huawei Says Atlas 650E Pushes DeepSeek-V4.1-Flash Decode Throughput Past 5,000 Tokens/s",
+      "publishedAt": "2027-01-01T13:23:00Z",
+      "dateOnly": false,
+      "company": "DeepSeek",
+      "source": "Pandaily",
+      "method": "auto",
+      "alias": "deepseek-v4.1-flash",
+      "firstSeenAt": "2027-01-01T16:43:11Z",
+      "firstSeenIn": "aedbf9b"
+    },
+    {
       "modelId": "deepseek.deepseek-v4-flash-vision-exp",
       "variantId": null,
       "postId": "2878bgrt01m",
@@ -9199,6 +9214,21 @@
     {
       "modelId": "moonshot.kimi-k3-2-flash",
       "variantId": null,
+      "postId": "iw309iiv8y",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNXzRSM1RnU0JCSFE3bDlCNF9EV2h2akxnTko5eVYtcWx4ZlpUUDBxdzFMZm9iNmhlVEhva0pMTjVubWxlR0sxRjVlNDZ6bUUwWE1LZ0NuaGdIbFA1Sms2MWNtclBOdk5McXFvSDJ2emNaUUtGcXY5dmc0TUh0aHZWdjc1dF91LTdNaUhHMjdELU9EUHIyQ3lPY1pFMmQ5aVphNFhMSzJ2bU1CWnplTV93Tg?oc=5",
+      "title": "Moonshot AI launches Kimi K3.2 Flash with support for Huawei and Alibaba chips",
+      "publishedAt": "2026-12-22T08:00:00Z",
+      "dateOnly": false,
+      "company": "Moonshot AI (Kimi)",
+      "source": "TechNode",
+      "method": "auto",
+      "alias": "kimi k3.2 flash",
+      "firstSeenAt": "2027-01-01T16:43:11Z",
+      "firstSeenIn": "aedbf9b"
+    },
+    {
+      "modelId": "moonshot.kimi-k3-2-flash",
+      "variantId": null,
       "postId": "qt0z196270",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYnIwQ3FobGQ0RjlHdE1DaGkwYVQxdm1ZM3RoeXJnMVNwdmJ5TTRFM1p4MzNETWJTcXBBSEgxRjNDZldUYVNJeC1ybzJVeEFORFZROTZqeXFiN3A5cUsyaHFjZXZzdmQwa3dTQjQ3ano5QmV5bnRTSzEzbDNMS1VuSkh4VWxTYi1IVllWdTZ6QUprSmFiVVppSUlaTnNsT0RvaDBrQkxnT2NzSkdra0hn?oc=5",
       "title": "Moonshot's Kimi K3.2 Flash matches Pro in benchmarks but burns through far more tokens",
@@ -9750,6 +9780,21 @@
       "alias": "kimi k3.2 flash",
       "firstSeenAt": "2026-12-31T17:55:38Z",
       "firstSeenIn": "54aa161"
+    },
+    {
+      "modelId": "moonshot.kimi-k3-2-flash",
+      "variantId": null,
+      "postId": "2agplk00fcu",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0xdWpLTkNodTdBWmNmYTdvc1ZsUEM2UTlfeHRSb0RtMFFjdmc0LU9JNmd1bzl4RU1PRjIxdlZ1WVgtZ2dkWkhtMTRTVnZ6dlJ0ZU9UNDVKSTJSTjBLUThmMG1FOG1FRnAzYjUyTk9jcnhZaFJQ?oc=5",
+      "title": "Xing4.1-Flash vs Kimi K3.2 Flash: 44 vs 33, Open vs Closed",
+      "publishedAt": "2026-12-31T11:49:53Z",
+      "dateOnly": false,
+      "company": "Moonshot AI (Kimi)",
+      "source": "OrcaRouter",
+      "method": "auto",
+      "alias": "kimi k3.2 flash",
+      "firstSeenAt": "2027-01-01T16:43:11Z",
+      "firstSeenIn": "aedbf9b"
     },
     {
       "modelId": "moonshot.kimi-k3-2-flash",
