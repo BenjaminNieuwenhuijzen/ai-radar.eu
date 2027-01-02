@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T11:50:13Z",
+  "generated": "2027-01-02T10:49:00Z",
   "schemaVersion": 1,
   "sources": {
     "src.anthropic.100k-context-windows-announcement": {
@@ -20,14 +20,14 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 142871,
         "title": "Introducing 100K context windows \\ Anthropic",
         "truncated": false
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-02T10:02:38Z",
@@ -51,14 +51,14 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
-        "bytes": 163110,
+        "bytes": 162994,
         "title": "Computer use, Claude 3.5 Sonnet, and Claude 3.5 Haiku \\ Anthropic",
         "truncated": false
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-02T10:02:38Z",
@@ -82,14 +82,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "Claude Platform release notes - Claude Platform Docs",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-02T10:02:38Z",
@@ -113,14 +113,14 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 156786,
         "title": "Introducing Claude \\ Anthropic",
         "truncated": false
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-02T10:02:38Z",
@@ -144,14 +144,14 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 155766,
         "title": "Introducing Claude 2.1 \\ Anthropic",
         "truncated": false
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-02T10:02:38Z",
@@ -175,7 +175,7 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
       "lastDefinitiveAt": "2026-10-02T10:02:38Z",
       "lastFingerprint": {
         "bytes": 262144,
@@ -206,14 +206,14 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 154224,
         "title": "Claude 2 \\ Anthropic",
         "truncated": false
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-02T10:02:38Z",
@@ -229,7 +229,7 @@
       "firstFailureAt": null,
       "firstFingerprint": null,
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
       "lastDefinitiveAt": null,
       "lastFingerprint": {
         "bytes": 262144,
@@ -260,7 +260,7 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
       "lastDefinitiveAt": "2026-11-13T11:31:59Z",
       "lastFingerprint": {
         "bytes": 262144,
@@ -9224,14 +9224,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "Introducing Gemini 4 Neon",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-11-19T12:07:59Z",
@@ -22294,14 +22294,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "Build Enterprise AI Agents with Advanced Open NVIDIA Llama Nemotron Reasoning Models | NVIDIA Technical Blog",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-06T10:46:31Z",
@@ -22325,14 +22325,14 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 82245,
         "title": "NVIDIA Launches Family of Open Reasoning AI Models for Developers and Enterprises to Build Agentic AI Platforms | NVIDIA Newsroom",
         "truncated": false
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -22356,14 +22356,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "Build More Accurate and Efficient AI Agents with the New NVIDIA Llama Nemotron Super v1.5 | NVIDIA Technical Blog",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -22387,14 +22387,14 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 65525,
         "title": "[2505.00949] Llama-Nemotron: Efficient Reasoning Models",
         "truncated": false
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -22418,14 +22418,14 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 111461,
         "title": "Mistral AI and NVIDIA Unveil Mistral NeMo 12B, a Cutting-Edge Enterprise AI Model | NVIDIA Blog",
         "truncated": false
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -22480,14 +22480,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-Base-BF16 · Hugging Face",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -22511,14 +22511,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16 · Hugging Face",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -22542,14 +22542,14 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 127074,
         "title": "NVIDIA Nemotron 3.5 Lightning and NeMo Switchyard Deliver Faster, Smarter, More Efficient Agentic AI | NVIDIA Blog",
         "truncated": false
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -22573,14 +22573,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "NVIDIA Nemotron 3.5 Lightning Delivers Fast, Accurate Specialized Task Execution for Long-Running Agents | NVIDIA Technical Blog",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -22813,14 +22813,14 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
-        "bytes": 186362,
+        "bytes": 186396,
         "title": "nvidia/nemotron-3-8b-base-4k · Hugging Face",
         "truncated": false
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -22844,14 +22844,14 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
-        "bytes": 190121,
+        "bytes": 190155,
         "title": "nvidia/nemotron-3-8b-chat-4k-rlhf · Hugging Face",
         "truncated": false
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -22875,14 +22875,14 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
-        "bytes": 190887,
+        "bytes": 190921,
         "title": "nvidia/nemotron-3-8b-chat-4k-sft · Hugging Face",
         "truncated": false
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -22906,14 +22906,14 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
-        "bytes": 200039,
+        "bytes": 200073,
         "title": "nvidia/nemotron-3-8b-chat-4k-steerlm · Hugging Face",
         "truncated": false
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -22937,14 +22937,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "NVIDIA AI Foundation Models: Build Custom Enterprise Chatbots and Co-Pilots with Production-Ready LLMs | NVIDIA Technical Blog",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -22968,14 +22968,14 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
-        "bytes": 189752,
+        "bytes": 189786,
         "title": "nvidia/nemotron-3-8b-qa-4k · Hugging Face",
         "truncated": false
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -22999,14 +22999,14 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 83420,
         "title": "NVIDIA Debuts Nemotron 3 Family of Open Models | NVIDIA Newsroom",
         "truncated": false
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -23030,14 +23030,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-Base-BF16 · Hugging Face",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -23061,14 +23061,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16 · Hugging Face",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -23092,14 +23092,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "nvidia/NVIDIA-Nemotron-3-Nano-4B-BF16 · Hugging Face",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -23123,14 +23123,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "Nemotron 3 Nano 4B: A Compact Hybrid Model for Efficient Local AI",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -23154,14 +23154,14 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 124374,
         "title": "NVIDIA Launches Nemotron 3 Nano Omni Model, Unifying Vision, Audio and Language for up to 9x More Efficient AI Agents | NVIDIA Blog",
         "truncated": false
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -23185,14 +23185,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "NVIDIA Nemotron 3 Nano Omni Powers Multimodal Agent Reasoning in a Single Efficient Open Model | NVIDIA Technical Blog",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -23216,14 +23216,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "nvidia/Nemotron-3-Nano-Omni-30B-A3B-Reasoning-BF16 · Hugging Face",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -23247,14 +23247,14 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 93483,
         "title": "[2512.20848] Nemotron 3 Nano: Open, Efficient Mixture-of-Experts Hybrid Mamba-Transformer Model for Agentic Reasoning",
         "truncated": false
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -23278,14 +23278,14 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 83420,
         "title": "NVIDIA Debuts Nemotron 3 Family of Open Models | NVIDIA Newsroom",
         "truncated": false
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -23309,14 +23309,14 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 19218,
         "title": "NVIDIA Nemotron 3 Family of Models - NVIDIA Nemotron",
         "truncated": false
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -23340,14 +23340,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-BF16 · Hugging Face",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -23371,14 +23371,14 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 121901,
         "title": "New NVIDIA Nemotron 3 Super Delivers 5x Higher Throughput for Agentic AI | NVIDIA Blog",
         "truncated": false
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -23402,14 +23402,14 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 15584,
         "title": "NVIDIA Nemotron 3 Super - NVIDIA Nemotron",
         "truncated": false
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -23433,14 +23433,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16 · Hugging Face",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -23464,14 +23464,14 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 16124,
         "title": "NVIDIA Nemotron 3 Ultra - NVIDIA Nemotron",
         "truncated": false
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -23495,14 +23495,14 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 101343,
         "title": "[2512.20856] NVIDIA Nemotron 3: Efficient and Open Intelligence",
         "truncated": false
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -23526,14 +23526,14 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 43869,
         "title": "[2402.16819] Nemotron-4 15B Technical Report",
         "truncated": false
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -23557,14 +23557,14 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 117251,
         "title": "NVIDIA Releases Open Synthetic Data Generation Pipeline for Training Large Language Models | NVIDIA Blog",
         "truncated": false
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -23588,14 +23588,14 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
-        "bytes": 158125,
+        "bytes": 158167,
         "title": "nvidia/Nemotron-4-340B-Base · Hugging Face",
         "truncated": false
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -23619,14 +23619,14 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 92519,
         "title": "nemotron-4-340b-instruct Model by NVIDIA | NVIDIA NIM",
         "truncated": false
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -23650,14 +23650,14 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
-        "bytes": 194996,
+        "bytes": 195000,
         "title": "nvidia/Nemotron-4-340B-Instruct · Hugging Face",
         "truncated": false
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -23681,14 +23681,14 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 53351,
         "title": "[2406.11704] Nemotron-4 340B Technical Report",
         "truncated": false
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -23712,14 +23712,14 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 243616,
         "title": "Deploy the First On-Device Small Language Model for Improved Game Character Roleplay | NVIDIA Technical Blog",
         "truncated": false
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -23743,14 +23743,14 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
-        "bytes": 234095,
+        "bytes": 234190,
         "title": "nvidia/Nemotron-H-47B-Base-8K · Hugging Face",
         "truncated": false
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -23774,14 +23774,14 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
-        "bytes": 253663,
+        "bytes": 253696,
         "title": "nvidia/Nemotron-H-47B-Reasoning-128K · Hugging Face",
         "truncated": false
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -23805,14 +23805,14 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
-        "bytes": 240633,
+        "bytes": 240734,
         "title": "nvidia/Nemotron-H-4B-Base-8K · Hugging Face",
         "truncated": false
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -23836,14 +23836,14 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
-        "bytes": 245805,
+        "bytes": 245904,
         "title": "nvidia/Nemotron-H-4B-Instruct-128K · Hugging Face",
         "truncated": false
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -23867,14 +23867,14 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
-        "bytes": 237999,
+        "bytes": 238128,
         "title": "nvidia/Nemotron-H-56B-Base-8K · Hugging Face",
         "truncated": false
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -23898,14 +23898,14 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
-        "bytes": 251024,
+        "bytes": 251127,
         "title": "nvidia/Nemotron-H-8B-Base-8K · Hugging Face",
         "truncated": false
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -23929,14 +23929,14 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
-        "bytes": 256454,
+        "bytes": 256549,
         "title": "nvidia/Nemotron-H-8B-Reasoning-128K · Hugging Face",
         "truncated": false
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -23954,7 +23954,7 @@
           "truncated": false
         },
         "httpStatus": 429,
-        "lastCheckedAt": "2026-12-27T10:42:40Z",
+        "lastCheckedAt": "2027-01-02T10:49:00Z",
         "lastDefinitiveAt": "2026-12-08T14:54:04Z",
         "lastFingerprint": {
           "bytes": 1869,
@@ -23978,14 +23978,14 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 58078,
         "title": "Nemotron-H: A Family of Accurate, Efficient Hybrid Mamba-Transformer Models - NVIDIA ADLR",
         "truncated": false
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -24009,14 +24009,14 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 76204,
         "title": "[2504.03624] Nemotron-H: A Family of Accurate and Efficient Hybrid Mamba-Transformer Models",
         "truncated": false
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -24040,14 +24040,14 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 97993,
         "title": "nemotron-mini-4b-instruct Model by NVIDIA | NVIDIA NIM",
         "truncated": false
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -24071,14 +24071,14 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
-        "bytes": 244274,
+        "bytes": 244396,
         "title": "nvidia/Nemotron-Mini-4B-Instruct · Hugging Face",
         "truncated": false
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -24102,14 +24102,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "nvidia/NVIDIA-Nemotron-Nano-12B-v2-Base · Hugging Face",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -24133,14 +24133,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "nvidia/NVIDIA-Nemotron-Nano-12B-v2 · Hugging Face",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -24164,14 +24164,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "nvidia/NVIDIA-Nemotron-Nano-12B-v2-VL-BF16 · Hugging Face",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -24195,14 +24195,14 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 20588,
         "title": "NVIDIA Nemotron Nano 2 and the Nemotron Pretraining Dataset v1 - NVIDIA ADLR",
         "truncated": false
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -24226,14 +24226,14 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
-        "bytes": 80261,
+        "bytes": 79675,
         "title": "[2508.14444] NVIDIA Nemotron Nano 2: An Accurate and Efficient Hybrid Mamba-Transformer Reasoning Model",
         "truncated": false
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -24257,14 +24257,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "nvidia/NVIDIA-Nemotron-Nano-9B-v2-Base · Hugging Face",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -24288,14 +24288,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "nvidia/NVIDIA-Nemotron-Nano-9B-v2 · Hugging Face",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -24319,14 +24319,14 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 61460,
         "title": "[2511.03929] NVIDIA Nemotron Nano V2 VL",
         "truncated": false
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -24350,14 +24350,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "Build Agentic AI with Multimodal Foundation Models | NVIDIA Nemotron",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -24375,7 +24375,7 @@
           "truncated": true
         },
         "httpStatus": 429,
-        "lastCheckedAt": "2026-12-27T10:42:40Z",
+        "lastCheckedAt": "2027-01-02T10:49:00Z",
         "lastDefinitiveAt": "2026-12-08T14:54:04Z",
         "lastFingerprint": {
           "bytes": 1869,
@@ -24399,14 +24399,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "Develop Specialized AI Agents with New NVIDIA Nemotron Vision, RAG, and Guardrail Models | NVIDIA Technical Blog",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -24430,14 +24430,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": null,
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -24461,14 +24461,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "OpenAI on Amazon Bedrock",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -24492,14 +24492,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "Updates | OpenAI API",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -24523,14 +24523,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "Deprecations | OpenAI API",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -24554,14 +24554,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "GPT-5.1 Model | OpenAI API",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -24585,14 +24585,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "GPT-5.2 Model | OpenAI API",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -24616,14 +24616,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "GPT-5.2 Pro Model | OpenAI API",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -24647,14 +24647,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "GPT-5.3 Chat Model | OpenAI API",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -24678,14 +24678,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "GPT-5.4 Model | OpenAI API",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -24709,14 +24709,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "GPT-5.4 mini Model | OpenAI API",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -24740,14 +24740,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "GPT-5.4 nano Model | OpenAI API",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -24771,14 +24771,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "GPT-5.4 Pro Model | OpenAI API",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -24802,14 +24802,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "GPT-5.5 Model | OpenAI API",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -24833,14 +24833,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "GPT-5.5 Pro Model | OpenAI API",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -24864,14 +24864,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "Models | OpenAI API",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -24889,7 +24889,7 @@
           "truncated": false
         },
         "httpStatus": 429,
-        "lastCheckedAt": "2026-12-27T10:42:40Z",
+        "lastCheckedAt": "2027-01-02T10:49:00Z",
         "lastDefinitiveAt": "2026-12-08T14:54:04Z",
         "lastFingerprint": {
           "bytes": 1869,
@@ -24913,14 +24913,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "Introducing ChatGPT and Whisper APIs | OpenAI",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-11-25T13:29:11Z",
@@ -24944,14 +24944,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "Introducing ChatGPT | OpenAI",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-11-25T13:29:11Z",
@@ -24975,14 +24975,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "ChatGPT & Codex changelog | ChatGPT Learn",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -25006,14 +25006,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "Models | ChatGPT Learn",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -25037,14 +25037,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "Introducing ChatGPT Pro | OpenAI",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-11-25T13:29:11Z",
@@ -25068,14 +25068,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "ChatGPT release notes | OpenAI Help Center",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-11-25T13:29:11Z",
@@ -25099,14 +25099,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "What's new | ChatGPT Learn",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -25130,14 +25130,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "Deprecations | OpenAI API",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -25161,14 +25161,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "New models and developer products announced at DevDay | OpenAI",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-11-25T13:29:11Z",
@@ -25192,14 +25192,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
-        "bytes": 219566,
+        "bytes": 219457,
         "title": "GitHub - openai/finetune-transformer-lm: Code and model for the paper \"Improving Language Understanding by Generative Pre-Training\" · GitHub",
         "truncated": false
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -25223,14 +25223,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "Function calling and other API updates | OpenAI",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-11-25T13:29:11Z",
@@ -25254,14 +25254,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": null,
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -25285,14 +25285,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "GPT-2: 1.5B release | OpenAI",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-11-25T13:29:11Z",
@@ -25316,14 +25316,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "GPT-2: 6-month follow-up | OpenAI",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-11-25T13:29:11Z",
@@ -25347,14 +25347,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "Better language models and their implications | OpenAI",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-11-25T13:29:11Z",
@@ -25378,14 +25378,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
-        "bytes": 221594,
+        "bytes": 221498,
         "title": "gpt-2/model_card.md at master · openai/gpt-2 · GitHub",
         "truncated": false
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -25409,14 +25409,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": null,
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -25440,14 +25440,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
-        "bytes": 246206,
+        "bytes": 246105,
         "title": "GitHub - openai/gpt-2: Code for the paper \"Language Models are Unsupervised Multitask Learners\" · GitHub",
         "truncated": false
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -25471,14 +25471,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "GPT-3.5 Turbo Model | OpenAI API",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -25502,14 +25502,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "GPT-3.5 Turbo fine-tuning and API updates | OpenAI",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-11-25T13:29:11Z",
@@ -25533,14 +25533,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "gpt-3.5-turbo-instruct Model | OpenAI API",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -25564,14 +25564,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "Language models are few-shot learners | OpenAI",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-11-25T13:29:11Z",
@@ -25595,14 +25595,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "New GPT-3 capabilities: Edit & insert | OpenAI",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-11-25T13:29:11Z",
@@ -25626,14 +25626,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
-        "bytes": 230364,
+        "bytes": 230262,
         "title": "gpt-3/model-card.md at master · openai/gpt-3 · GitHub",
         "truncated": false
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -25657,14 +25657,14 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 48472,
         "title": "[2005.14165] Language Models are Few-Shot Learners",
         "truncated": false
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -25682,7 +25682,7 @@
           "truncated": true
         },
         "httpStatus": 429,
-        "lastCheckedAt": "2026-12-27T10:42:40Z",
+        "lastCheckedAt": "2027-01-02T10:49:00Z",
         "lastDefinitiveAt": "2026-12-08T14:54:04Z",
         "lastFingerprint": {
           "bytes": 1869,
@@ -25706,14 +25706,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "Introducing GPT-4.1 in the API | OpenAI",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-11-25T13:29:11Z",
@@ -25737,14 +25737,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "GPT-4.1 Model | OpenAI API",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -25768,14 +25768,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "GPT-4.1 mini Model | OpenAI API",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -25799,14 +25799,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "GPT-4.1 nano Model | OpenAI API",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -25830,14 +25830,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "Introducing GPT-4.5 | OpenAI",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-11-25T13:29:11Z",
@@ -25861,14 +25861,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "GPT-4.5 Preview Model | OpenAI API",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -25892,14 +25892,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": null,
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -25923,14 +25923,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "GPT-4 API general availability and deprecation of older models in the Completions API | OpenAI",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-11-25T13:29:11Z",
@@ -25954,14 +25954,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "GPT-4 Model | OpenAI API",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -25985,14 +25985,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "GPT-4 | OpenAI",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-11-25T13:29:11Z",
@@ -26016,14 +26016,14 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
-        "bytes": 88414,
+        "bytes": 87841,
         "title": "[2303.08774] GPT-4 Technical Report",
         "truncated": false
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -26047,14 +26047,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "GPT-4 Turbo Model | OpenAI API",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -26078,14 +26078,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "GPT-4o Model | OpenAI API",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -26109,14 +26109,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "GPT-4o mini: advancing cost-efficient intelligence | OpenAI",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-11-25T13:29:11Z",
@@ -26140,14 +26140,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "GPT-4o mini Model | OpenAI API",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -26171,14 +26171,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "GPT-4o System Card | OpenAI",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-11-25T13:29:11Z",
@@ -26202,14 +26202,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "GPT-4V(ision) system card | OpenAI",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-11-25T13:29:11Z",
@@ -26233,14 +26233,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "GPT-5.1: A smarter, more conversational ChatGPT | OpenAI",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-11-25T13:29:11Z",
@@ -26264,14 +26264,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "Introducing GPT-5.1 for developers | OpenAI",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-11-25T13:29:11Z",
@@ -26295,14 +26295,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "GPT-5.1 Instant and GPT-5.1 Thinking System Card Addendum | OpenAI",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-11-25T13:29:11Z",
@@ -26326,14 +26326,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "Update to GPT-5 System Card: GPT-5.2 | OpenAI",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-11-25T13:29:11Z",
@@ -26357,14 +26357,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "GPT-5.3 Instant: Smoother, more useful everyday conversations | OpenAI",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-11-25T13:29:11Z",
@@ -26388,14 +26388,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "GPT-5.3 Instant System Card | OpenAI",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-11-25T13:29:11Z",
@@ -26419,14 +26419,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "GPT-5.4 mini Model | OpenAI API",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -26450,14 +26450,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "GPT-5.4 nano Model | OpenAI API",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -26481,14 +26481,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "GPT-5.4 Thinking System Card | OpenAI",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-11-25T13:29:11Z",
@@ -26512,14 +26512,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "GPT-5.5 Model | OpenAI API",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -26543,14 +26543,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "GPT-5.5 Instant: smarter, clearer, and more personalized | OpenAI",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-11-25T13:29:11Z",
@@ -26574,14 +26574,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "GPT-5.5 Instant System Card | OpenAI",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-11-25T13:29:11Z",
@@ -26605,14 +26605,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "GPT-5.5 System Card | OpenAI",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-11-25T13:29:11Z",
@@ -26636,14 +26636,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "GPT-5.6 — August Updates - OpenAI Deployment Safety Hub",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -26661,7 +26661,7 @@
           "truncated": true
         },
         "httpStatus": 429,
-        "lastCheckedAt": "2026-12-27T10:42:40Z",
+        "lastCheckedAt": "2027-01-02T10:49:00Z",
         "lastDefinitiveAt": "2026-12-08T14:54:04Z",
         "lastFingerprint": {
           "bytes": 1869,
@@ -26685,14 +26685,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "GPT-5.6: Frontier intelligence that scales with your ambition | OpenAI",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-11-25T13:29:11Z",
@@ -26716,14 +26716,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "GPT-5.6 Luna Model | OpenAI API",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -26747,14 +26747,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "GPT-5.6 Preview System Card - OpenAI Deployment Safety Hub",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -26778,14 +26778,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "GPT-5.6 Sol Model | OpenAI API",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -26809,14 +26809,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "GPT-5.6 System Card - OpenAI Deployment Safety Hub",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -26840,14 +26840,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "GPT-5.6 Terra Model | OpenAI API",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -26865,7 +26865,7 @@
           "truncated": true
         },
         "httpStatus": 429,
-        "lastCheckedAt": "2026-12-27T10:42:40Z",
+        "lastCheckedAt": "2027-01-02T10:49:00Z",
         "lastDefinitiveAt": "2026-12-01T21:56:53Z",
         "lastFingerprint": {
           "bytes": 1869,
@@ -26889,14 +26889,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "Introducing GPT-5 | OpenAI",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-11-25T13:29:11Z",
@@ -26920,14 +26920,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "Introducing GPT-5 for developers | OpenAI",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-11-25T13:29:11Z",
@@ -26951,14 +26951,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "GPT-5 Model | OpenAI API",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -26982,14 +26982,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "GPT-5 mini Model | OpenAI API",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -27013,14 +27013,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "GPT-5 nano Model | OpenAI API",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -27044,14 +27044,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "GPT-5 pro Model | OpenAI API",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -27075,14 +27075,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": null,
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -27106,14 +27106,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "GPT-6.1 Sol Model | OpenAI API",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -27131,7 +27131,7 @@
           "truncated": true
         },
         "httpStatus": 429,
-        "lastCheckedAt": "2026-12-27T10:42:40Z",
+        "lastCheckedAt": "2027-01-02T10:49:00Z",
         "lastDefinitiveAt": "2026-11-13T11:31:59Z",
         "lastFingerprint": {
           "bytes": 1869,
@@ -27155,14 +27155,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "Introducing GPT-6.1 Sol | OpenAI",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-11-25T13:29:11Z",
@@ -27186,14 +27186,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "Addendum to GPT-6 Astra System Card: GPT-6.1 Sol - OpenAI Deployment Safety Hub",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -27341,14 +27341,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "GPT-6 Astra Model | OpenAI API",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -27362,7 +27362,7 @@
         "firstFailureAt": null,
         "firstFingerprint": null,
         "httpStatus": 429,
-        "lastCheckedAt": "2026-12-27T10:42:40Z",
+        "lastCheckedAt": "2027-01-02T10:49:00Z",
         "lastDefinitiveAt": null,
         "lastFingerprint": {
           "bytes": 1869,
@@ -27386,14 +27386,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "GPT-6 Astra: A new generation of intelligence | OpenAI",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-11-25T13:29:11Z",
@@ -27417,14 +27417,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "GPT-6 Astra System Card - OpenAI Deployment Safety Hub",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -27479,14 +27479,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "GPT-6 Luna Model | OpenAI API",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -27510,14 +27510,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "GPT-6 Sol Model | OpenAI API",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -27531,7 +27531,7 @@
         "firstFailureAt": null,
         "firstFingerprint": null,
         "httpStatus": 429,
-        "lastCheckedAt": "2026-12-27T10:42:40Z",
+        "lastCheckedAt": "2027-01-02T10:49:00Z",
         "lastDefinitiveAt": null,
         "lastFingerprint": {
           "bytes": 1869,
@@ -27555,14 +27555,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "Introducing GPT-6 Sol and Luna | OpenAI",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-11-25T13:29:11Z",
@@ -27586,14 +27586,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "gpt-oss-120b Model | OpenAI API",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -27617,14 +27617,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "openai/gpt-oss-120b · Hugging Face",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -27648,14 +27648,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "gpt-oss-20b Model | OpenAI API",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -27679,14 +27679,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "openai/gpt-oss-20b · Hugging Face",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -27700,7 +27700,7 @@
         "firstFailureAt": null,
         "firstFingerprint": null,
         "httpStatus": 429,
-        "lastCheckedAt": "2026-12-27T10:42:40Z",
+        "lastCheckedAt": "2027-01-02T10:49:00Z",
         "lastDefinitiveAt": null,
         "lastFingerprint": {
           "bytes": 1869,
@@ -27724,14 +27724,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "Introducing gpt-oss | OpenAI",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-11-25T13:29:11Z",
@@ -27755,14 +27755,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": null,
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -27786,14 +27786,14 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 60661,
         "title": "[2508.10925] gpt-oss-120b & gpt-oss-20b Model Card",
         "truncated": false
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -27817,14 +27817,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "Hello GPT-4o | OpenAI",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-11-25T13:29:11Z",
@@ -27848,14 +27848,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "ChatGPT release notes | OpenAI Help Center",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-11-25T13:29:11Z",
@@ -27879,14 +27879,14 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
-        "bytes": 210681,
+        "bytes": 210679,
         "title": "Model Release Notes | OpenAI Help Center",
         "truncated": false
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-11-25T13:29:11Z",
@@ -27904,7 +27904,7 @@
           "truncated": true
         },
         "httpStatus": 429,
-        "lastCheckedAt": "2026-12-27T10:42:40Z",
+        "lastCheckedAt": "2027-01-02T10:49:00Z",
         "lastDefinitiveAt": "2026-12-08T14:54:04Z",
         "lastFingerprint": {
           "bytes": 1869,
@@ -27928,14 +27928,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "Improving GPT‑5.6 Sol in ChatGPT—and expanding access to GPT-5.6 Luna for free users | OpenAI",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-11-25T13:29:11Z",
@@ -27959,14 +27959,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "Aligning language models to follow instructions | OpenAI",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-11-25T13:29:11Z",
@@ -27990,14 +27990,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
-        "bytes": 232983,
+        "bytes": 232886,
         "title": "following-instructions-human-feedback/model-card.md at main · openai/following-instructions-human-feedback · GitHub",
         "truncated": false
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -28021,14 +28021,14 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 44290,
         "title": "[2203.02155] Training language models to follow instructions with human feedback",
         "truncated": false
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -28052,14 +28052,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "Introducing GPT-5.2 | OpenAI",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-11-25T13:29:11Z",
@@ -28083,14 +28083,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "Introducing GPT-5.4 | OpenAI",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-11-25T13:29:11Z",
@@ -28114,14 +28114,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "Introducing GPT-5.4 mini and nano | OpenAI",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-11-25T13:29:11Z",
@@ -28145,14 +28145,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "Introducing GPT-5.5 | OpenAI",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-11-25T13:29:11Z",
@@ -28166,7 +28166,7 @@
         "firstFailureAt": null,
         "firstFingerprint": null,
         "httpStatus": 429,
-        "lastCheckedAt": "2026-12-27T10:42:40Z",
+        "lastCheckedAt": "2027-01-02T10:49:00Z",
         "lastDefinitiveAt": null,
         "lastFingerprint": {
           "bytes": 1869,
@@ -28190,14 +28190,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "Introducing OpenAI | OpenAI",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-11-25T13:29:11Z",
@@ -28221,14 +28221,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "Improving language understanding with unsupervised learning | OpenAI",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-11-25T13:29:11Z",
@@ -28252,14 +28252,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "Learning to reason with LLMs | OpenAI",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-11-25T13:29:11Z",
@@ -28273,7 +28273,7 @@
         "firstFailureAt": null,
         "firstFingerprint": null,
         "httpStatus": 429,
-        "lastCheckedAt": "2026-12-27T10:42:40Z",
+        "lastCheckedAt": "2027-01-02T10:49:00Z",
         "lastDefinitiveAt": null,
         "lastFingerprint": {
           "bytes": 1869,
@@ -28320,14 +28320,14 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
-        "bytes": 210681,
+        "bytes": 210679,
         "title": "Model Release Notes | OpenAI Help Center",
         "truncated": false
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-11-25T13:29:11Z",
@@ -28351,14 +28351,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "New embedding models and API updates | OpenAI",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-11-25T13:29:11Z",
@@ -28382,14 +28382,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "OpenAI o1 and new tools for developers | OpenAI",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-11-25T13:29:11Z",
@@ -28413,14 +28413,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "o1 Model | OpenAI API",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -28444,14 +28444,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "OpenAI o1-mini | OpenAI",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-11-25T13:29:11Z",
@@ -28475,14 +28475,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "o1-mini Model | OpenAI API",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -28506,14 +28506,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "Introducing OpenAI o1 | OpenAI",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-11-25T13:29:11Z",
@@ -28537,14 +28537,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "o1-preview Model | OpenAI API",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -28568,14 +28568,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "o1-pro Model | OpenAI API",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -28599,14 +28599,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "OpenAI o1 System Card | OpenAI",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-11-25T13:29:11Z",
@@ -28630,14 +28630,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "o3 Model | OpenAI API",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -28651,7 +28651,7 @@
         "firstFailureAt": null,
         "firstFingerprint": null,
         "httpStatus": 429,
-        "lastCheckedAt": "2026-12-27T10:42:40Z",
+        "lastCheckedAt": "2027-01-02T10:49:00Z",
         "lastDefinitiveAt": null,
         "lastFingerprint": {
           "bytes": 1869,
@@ -28675,14 +28675,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "OpenAI o3-mini | OpenAI",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-11-25T13:29:11Z",
@@ -28706,14 +28706,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "o3-mini Model | OpenAI API",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -28737,14 +28737,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": null,
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -28758,7 +28758,7 @@
         "firstFailureAt": null,
         "firstFingerprint": null,
         "httpStatus": 429,
-        "lastCheckedAt": "2026-12-27T10:42:40Z",
+        "lastCheckedAt": "2027-01-02T10:49:00Z",
         "lastDefinitiveAt": null,
         "lastFingerprint": {
           "bytes": 1869,
@@ -28782,14 +28782,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "Introducing OpenAI o3 and o4-mini | OpenAI",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-11-25T13:29:11Z",
@@ -28813,14 +28813,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": null,
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -28844,14 +28844,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "o3-pro Model | OpenAI API",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -28875,14 +28875,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "o4-mini Model | OpenAI API",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -28906,14 +28906,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "OpenAI API | OpenAI",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-11-25T13:29:11Z",
@@ -28927,7 +28927,7 @@
         "firstFailureAt": null,
         "firstFingerprint": null,
         "httpStatus": 429,
-        "lastCheckedAt": "2026-12-27T10:42:40Z",
+        "lastCheckedAt": "2027-01-02T10:49:00Z",
         "lastDefinitiveAt": null,
         "lastFingerprint": {
           "bytes": 1869,
@@ -28951,14 +28951,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "Path to Astra: critical capabilities and frontier safeguards | OpenAI",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-11-25T13:29:11Z",
@@ -28972,7 +28972,7 @@
         "firstFailureAt": null,
         "firstFingerprint": null,
         "httpStatus": 429,
-        "lastCheckedAt": "2026-12-27T10:42:40Z",
+        "lastCheckedAt": "2027-01-02T10:49:00Z",
         "lastDefinitiveAt": null,
         "lastFingerprint": {
           "bytes": 1869,
@@ -28996,14 +28996,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "Planning for AGI and beyond | OpenAI",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-11-25T13:29:11Z",
@@ -29021,7 +29021,7 @@
           "truncated": true
         },
         "httpStatus": 429,
-        "lastCheckedAt": "2026-12-27T10:42:40Z",
+        "lastCheckedAt": "2027-01-02T10:49:00Z",
         "lastDefinitiveAt": "2026-12-08T14:54:04Z",
         "lastFingerprint": {
           "bytes": 1869,
@@ -29045,14 +29045,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "Previewing GPT-5.6 Sol: a next-generation model | OpenAI",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-11-25T13:29:11Z",
@@ -29070,7 +29070,7 @@
           "truncated": true
         },
         "httpStatus": 429,
-        "lastCheckedAt": "2026-12-27T10:42:40Z",
+        "lastCheckedAt": "2027-01-02T10:49:00Z",
         "lastDefinitiveAt": "2026-12-08T14:54:04Z",
         "lastFingerprint": {
           "bytes": 1869,
@@ -29094,14 +29094,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "Responding to the next frontier of critical cyber capabilities | OpenAI",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-11-25T13:29:11Z",
@@ -29125,14 +29125,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "Introducing Structured Outputs in the API | OpenAI",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-11-25T13:29:11Z",
@@ -29156,14 +29156,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "Using GPT-6.3 | OpenAI API",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -29187,14 +29187,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "Agent API Models - Perplexity",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -29218,14 +29218,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "Changelog - Perplexity",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -29243,7 +29243,7 @@
           "truncated": false
         },
         "httpStatus": null,
-        "lastCheckedAt": "2026-12-27T10:42:40Z",
+        "lastCheckedAt": "2027-01-02T10:49:00Z",
         "lastDefinitiveAt": "2026-12-08T14:54:04Z",
         "lastFingerprint": {
           "bytes": 98119,
@@ -29263,7 +29263,7 @@
       "firstFailureAt": null,
       "firstFingerprint": null,
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
       "lastDefinitiveAt": null,
       "lastFingerprint": {
         "bytes": 262144,
@@ -29288,7 +29288,7 @@
           "truncated": false
         },
         "httpStatus": null,
-        "lastCheckedAt": "2026-12-27T10:42:40Z",
+        "lastCheckedAt": "2027-01-02T10:49:00Z",
         "lastDefinitiveAt": "2026-11-25T13:29:11Z",
         "lastFingerprint": {
           "bytes": 116739,
@@ -29308,7 +29308,7 @@
       "firstFailureAt": null,
       "firstFingerprint": null,
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
       "lastDefinitiveAt": null,
       "lastFingerprint": {
         "bytes": 262144,
@@ -29333,7 +29333,7 @@
           "truncated": false
         },
         "httpStatus": null,
-        "lastCheckedAt": "2026-12-27T10:42:40Z",
+        "lastCheckedAt": "2027-01-02T10:49:00Z",
         "lastDefinitiveAt": "2026-12-08T14:54:04Z",
         "lastFingerprint": {
           "bytes": 110525,
@@ -29378,7 +29378,7 @@
           "truncated": false
         },
         "httpStatus": null,
-        "lastCheckedAt": "2026-12-27T10:42:40Z",
+        "lastCheckedAt": "2027-01-02T10:49:00Z",
         "lastDefinitiveAt": "2026-12-01T21:56:53Z",
         "lastFingerprint": {
           "bytes": 119220,
@@ -29423,7 +29423,7 @@
           "truncated": false
         },
         "httpStatus": null,
-        "lastCheckedAt": "2026-12-27T10:42:40Z",
+        "lastCheckedAt": "2027-01-02T10:49:00Z",
         "lastDefinitiveAt": "2026-12-08T14:54:04Z",
         "lastFingerprint": {
           "bytes": 99195,
@@ -29468,7 +29468,7 @@
           "truncated": true
         },
         "httpStatus": null,
-        "lastCheckedAt": "2026-12-27T10:42:40Z",
+        "lastCheckedAt": "2027-01-02T10:49:00Z",
         "lastDefinitiveAt": "2026-12-01T21:56:53Z",
         "lastFingerprint": {
           "bytes": 262144,
@@ -29488,7 +29488,7 @@
       "firstFailureAt": null,
       "firstFingerprint": null,
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
       "lastDefinitiveAt": null,
       "lastFingerprint": {
         "bytes": 262144,
@@ -29513,7 +29513,7 @@
           "truncated": false
         },
         "httpStatus": null,
-        "lastCheckedAt": "2026-12-27T10:42:40Z",
+        "lastCheckedAt": "2027-01-02T10:49:00Z",
         "lastDefinitiveAt": "2026-12-01T21:56:53Z",
         "lastFingerprint": {
           "bytes": 100881,
@@ -29537,14 +29537,14 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
-        "bytes": 154037,
+        "bytes": 154010,
         "title": "Introducing PPLX Online LLMs",
         "truncated": false
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-13T11:05:14Z",
@@ -29562,7 +29562,7 @@
           "truncated": false
         },
         "httpStatus": null,
-        "lastCheckedAt": "2026-12-27T10:42:40Z",
+        "lastCheckedAt": "2027-01-02T10:49:00Z",
         "lastDefinitiveAt": "2026-12-08T14:54:04Z",
         "lastFingerprint": {
           "bytes": 150517,
@@ -29586,14 +29586,14 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
-        "bytes": 191030,
+        "bytes": 191003,
         "title": "A Local-First Agent for Private Knowledge Work",
         "truncated": false
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-13T11:05:14Z",
@@ -29611,7 +29611,7 @@
           "truncated": false
         },
         "httpStatus": null,
-        "lastCheckedAt": "2026-12-27T10:42:40Z",
+        "lastCheckedAt": "2027-01-02T10:49:00Z",
         "lastDefinitiveAt": "2026-12-01T21:56:53Z",
         "lastFingerprint": {
           "bytes": 83337,
@@ -29635,14 +29635,14 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
-        "bytes": 126126,
+        "bytes": 126099,
         "title": "Meet New Sonar: A Blazing Fast Model Optimized for Perplexity Search",
         "truncated": false
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-13T11:05:14Z",
@@ -29666,14 +29666,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": "Migrate from Sonar to the Agent API - Perplexity",
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -29691,7 +29691,7 @@
           "truncated": false
         },
         "httpStatus": null,
-        "lastCheckedAt": "2026-12-27T10:42:40Z",
+        "lastCheckedAt": "2027-01-02T10:49:00Z",
         "lastDefinitiveAt": "2026-12-08T14:54:04Z",
         "lastFingerprint": {
           "bytes": 121781,
@@ -29736,7 +29736,7 @@
           "truncated": false
         },
         "httpStatus": null,
-        "lastCheckedAt": "2026-12-27T10:42:40Z",
+        "lastCheckedAt": "2027-01-02T10:49:00Z",
         "lastDefinitiveAt": "2026-12-08T14:54:04Z",
         "lastFingerprint": {
           "bytes": 121015,
@@ -29781,7 +29781,7 @@
           "truncated": false
         },
         "httpStatus": null,
-        "lastCheckedAt": "2026-12-27T10:42:40Z",
+        "lastCheckedAt": "2027-01-02T10:49:00Z",
         "lastDefinitiveAt": "2026-12-08T14:54:04Z",
         "lastFingerprint": {
           "bytes": 124139,
@@ -29826,7 +29826,7 @@
           "truncated": false
         },
         "httpStatus": null,
-        "lastCheckedAt": "2026-12-27T10:42:40Z",
+        "lastCheckedAt": "2027-01-02T10:49:00Z",
         "lastDefinitiveAt": "2026-12-01T21:56:53Z",
         "lastFingerprint": {
           "bytes": 128469,
@@ -29870,8 +29870,8 @@
           "title": "Supported Models",
           "truncated": false
         },
-        "httpStatus": 429,
-        "lastCheckedAt": "2026-12-27T10:42:40Z",
+        "httpStatus": null,
+        "lastCheckedAt": "2027-01-02T10:49:00Z",
         "lastDefinitiveAt": "2026-12-01T21:56:53Z",
         "lastFingerprint": {
           "bytes": 1869,
@@ -29879,7 +29879,7 @@
           "truncated": false
         },
         "lastOkAt": "2026-12-01T21:56:53Z",
-        "lastResult": "blocked",
+        "lastResult": "error",
         "stateSince": "2026-10-13T11:05:14Z",
         "url": "https://web.archive.org/web/20240819235315/https://docs.perplexity.ai/docs/model-cards"
       },
@@ -29915,8 +29915,8 @@
           "title": "Supported Models - Perplexity",
           "truncated": false
         },
-        "httpStatus": 429,
-        "lastCheckedAt": "2026-12-27T10:42:40Z",
+        "httpStatus": null,
+        "lastCheckedAt": "2027-01-02T10:49:00Z",
         "lastDefinitiveAt": "2026-12-01T21:56:53Z",
         "lastFingerprint": {
           "bytes": 1869,
@@ -29924,7 +29924,7 @@
           "truncated": false
         },
         "lastOkAt": "2026-12-01T21:56:53Z",
-        "lastResult": "blocked",
+        "lastResult": "error",
         "stateSince": "2026-10-13T11:05:14Z",
         "url": "https://web.archive.org/web/20241118181209/https://docs.perplexity.ai/guides/model-cards"
       },
@@ -29936,7 +29936,7 @@
       "firstFailureAt": null,
       "firstFingerprint": null,
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
       "lastDefinitiveAt": null,
       "lastFingerprint": {
         "bytes": 262144,
@@ -29961,7 +29961,7 @@
           "truncated": false
         },
         "httpStatus": 429,
-        "lastCheckedAt": "2026-12-27T10:42:40Z",
+        "lastCheckedAt": "2027-01-02T10:49:00Z",
         "lastDefinitiveAt": "2026-12-01T21:56:53Z",
         "lastFingerprint": {
           "bytes": 1869,
@@ -29981,7 +29981,7 @@
       "firstFailureAt": null,
       "firstFingerprint": null,
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
       "lastDefinitiveAt": null,
       "lastFingerprint": {
         "bytes": 262144,
@@ -30006,7 +30006,7 @@
           "truncated": false
         },
         "httpStatus": 429,
-        "lastCheckedAt": "2026-12-27T10:42:40Z",
+        "lastCheckedAt": "2027-01-02T10:49:00Z",
         "lastDefinitiveAt": "2026-12-01T21:56:53Z",
         "lastFingerprint": {
           "bytes": 1869,
@@ -30026,7 +30026,7 @@
       "firstFailureAt": null,
       "firstFingerprint": null,
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
       "lastDefinitiveAt": null,
       "lastFingerprint": {
         "bytes": 262144,
@@ -30051,7 +30051,7 @@
           "truncated": false
         },
         "httpStatus": 429,
-        "lastCheckedAt": "2026-12-27T10:42:40Z",
+        "lastCheckedAt": "2027-01-02T10:49:00Z",
         "lastDefinitiveAt": "2026-12-01T21:56:53Z",
         "lastFingerprint": {
           "bytes": 1869,
@@ -30071,7 +30071,7 @@
       "firstFailureAt": null,
       "firstFingerprint": null,
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
       "lastDefinitiveAt": null,
       "lastFingerprint": {
         "bytes": 262144,
@@ -30096,7 +30096,7 @@
           "truncated": false
         },
         "httpStatus": 429,
-        "lastCheckedAt": "2026-12-27T10:42:40Z",
+        "lastCheckedAt": "2027-01-02T10:49:00Z",
         "lastDefinitiveAt": "2026-12-01T21:56:53Z",
         "lastFingerprint": {
           "bytes": 1869,
@@ -30116,7 +30116,7 @@
       "firstFailureAt": null,
       "firstFingerprint": null,
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
       "lastDefinitiveAt": null,
       "lastFingerprint": {
         "bytes": 262144,
@@ -30141,7 +30141,7 @@
           "truncated": false
         },
         "httpStatus": 429,
-        "lastCheckedAt": "2026-12-27T10:42:40Z",
+        "lastCheckedAt": "2027-01-02T10:49:00Z",
         "lastDefinitiveAt": "2026-12-01T21:56:53Z",
         "lastFingerprint": {
           "bytes": 1869,
@@ -30161,7 +30161,7 @@
       "firstFailureAt": null,
       "firstFingerprint": null,
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
       "lastDefinitiveAt": null,
       "lastFingerprint": {
         "bytes": 262144,
@@ -30186,7 +30186,7 @@
           "truncated": false
         },
         "httpStatus": 429,
-        "lastCheckedAt": "2026-12-27T10:42:40Z",
+        "lastCheckedAt": "2027-01-02T10:49:00Z",
         "lastDefinitiveAt": "2026-12-01T21:56:53Z",
         "lastFingerprint": {
           "bytes": 1869,
@@ -30206,7 +30206,7 @@
       "firstFailureAt": null,
       "firstFingerprint": null,
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
       "lastDefinitiveAt": null,
       "lastFingerprint": {
         "bytes": 262144,
@@ -30231,7 +30231,7 @@
           "truncated": false
         },
         "httpStatus": 429,
-        "lastCheckedAt": "2026-12-27T10:42:40Z",
+        "lastCheckedAt": "2027-01-02T10:49:00Z",
         "lastDefinitiveAt": "2026-12-01T21:56:53Z",
         "lastFingerprint": {
           "bytes": 1869,
@@ -30251,7 +30251,7 @@
       "firstFailureAt": null,
       "firstFingerprint": null,
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
       "lastDefinitiveAt": null,
       "lastFingerprint": {
         "bytes": 262144,
@@ -30276,7 +30276,7 @@
           "truncated": false
         },
         "httpStatus": 429,
-        "lastCheckedAt": "2026-12-27T10:42:40Z",
+        "lastCheckedAt": "2027-01-02T10:49:00Z",
         "lastDefinitiveAt": "2026-12-01T21:56:53Z",
         "lastFingerprint": {
           "bytes": 1869,
@@ -30296,7 +30296,7 @@
       "firstFailureAt": null,
       "firstFingerprint": null,
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
       "lastDefinitiveAt": null,
       "lastFingerprint": {
         "bytes": 262144,
@@ -30321,7 +30321,7 @@
           "truncated": false
         },
         "httpStatus": 429,
-        "lastCheckedAt": "2026-12-27T10:42:40Z",
+        "lastCheckedAt": "2027-01-02T10:49:00Z",
         "lastDefinitiveAt": "2026-11-07T10:40:22Z",
         "lastFingerprint": {
           "bytes": 1869,
@@ -30341,7 +30341,7 @@
       "firstFailureAt": null,
       "firstFingerprint": null,
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
       "lastDefinitiveAt": null,
       "lastFingerprint": {
         "bytes": 262144,
@@ -30366,7 +30366,7 @@
           "truncated": true
         },
         "httpStatus": 429,
-        "lastCheckedAt": "2026-12-27T10:42:40Z",
+        "lastCheckedAt": "2027-01-02T10:49:00Z",
         "lastDefinitiveAt": "2026-12-08T14:54:04Z",
         "lastFingerprint": {
           "bytes": 1869,
@@ -30411,7 +30411,7 @@
           "truncated": false
         },
         "httpStatus": 429,
-        "lastCheckedAt": "2026-12-27T10:42:40Z",
+        "lastCheckedAt": "2027-01-02T10:49:00Z",
         "lastDefinitiveAt": "2026-12-08T14:54:04Z",
         "lastFingerprint": {
           "bytes": 1869,
@@ -30435,14 +30435,14 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
-        "bytes": 109770,
+        "bytes": 109608,
         "title": "Introducing Portable Computer",
         "truncated": false
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-13T11:05:14Z",
@@ -30460,7 +30460,7 @@
           "truncated": false
         },
         "httpStatus": 429,
-        "lastCheckedAt": "2026-12-27T10:42:40Z",
+        "lastCheckedAt": "2027-01-02T10:49:00Z",
         "lastDefinitiveAt": "2026-12-08T14:54:04Z",
         "lastFingerprint": {
           "bytes": 1869,
@@ -30480,10 +30480,10 @@
       "firstFailureAt": null,
       "firstFingerprint": null,
       "httpStatus": 401,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
       "lastDefinitiveAt": null,
       "lastFingerprint": {
-        "bytes": 59563,
+        "bytes": 59591,
         "title": "404 – Hugging Face",
         "truncated": false
       },
@@ -30505,7 +30505,7 @@
           "truncated": false
         },
         "httpStatus": 429,
-        "lastCheckedAt": "2026-12-27T10:42:40Z",
+        "lastCheckedAt": "2027-01-02T10:49:00Z",
         "lastDefinitiveAt": "2026-12-08T14:54:04Z",
         "lastFingerprint": {
           "bytes": 1869,
@@ -30525,10 +30525,10 @@
       "firstFailureAt": null,
       "firstFingerprint": null,
       "httpStatus": 401,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
       "lastDefinitiveAt": null,
       "lastFingerprint": {
-        "bytes": 59527,
+        "bytes": 59555,
         "title": "404 – Hugging Face",
         "truncated": false
       },
@@ -30550,7 +30550,7 @@
           "truncated": false
         },
         "httpStatus": 429,
-        "lastCheckedAt": "2026-12-27T10:42:40Z",
+        "lastCheckedAt": "2027-01-02T10:49:00Z",
         "lastDefinitiveAt": "2026-12-08T14:54:04Z",
         "lastFingerprint": {
           "bytes": 1869,
@@ -30595,7 +30595,7 @@
           "truncated": false
         },
         "httpStatus": 429,
-        "lastCheckedAt": "2026-12-27T10:42:40Z",
+        "lastCheckedAt": "2027-01-02T10:49:00Z",
         "lastDefinitiveAt": "2026-12-08T14:54:04Z",
         "lastFingerprint": {
           "bytes": 1869,
@@ -30640,7 +30640,7 @@
           "truncated": false
         },
         "httpStatus": 429,
-        "lastCheckedAt": "2026-12-27T10:42:40Z",
+        "lastCheckedAt": "2027-01-02T10:49:00Z",
         "lastDefinitiveAt": "2026-12-08T14:54:04Z",
         "lastFingerprint": {
           "bytes": 1869,
@@ -30685,7 +30685,7 @@
           "truncated": true
         },
         "httpStatus": 429,
-        "lastCheckedAt": "2026-12-27T10:42:40Z",
+        "lastCheckedAt": "2027-01-02T10:49:00Z",
         "lastDefinitiveAt": "2026-12-08T14:54:04Z",
         "lastFingerprint": {
           "bytes": 1869,
@@ -30709,14 +30709,14 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
-        "bytes": 97269,
+        "bytes": 97242,
         "title": "Introducing the Sonar Pro API by Perplexity",
         "truncated": false
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-13T11:05:14Z",
@@ -30734,7 +30734,7 @@
           "truncated": false
         },
         "httpStatus": 429,
-        "lastCheckedAt": "2026-12-27T10:42:40Z",
+        "lastCheckedAt": "2027-01-02T10:49:00Z",
         "lastDefinitiveAt": "2026-12-08T14:54:04Z",
         "lastFingerprint": {
           "bytes": 1869,
@@ -30779,7 +30779,7 @@
           "truncated": false
         },
         "httpStatus": null,
-        "lastCheckedAt": "2026-12-27T10:42:40Z",
+        "lastCheckedAt": "2027-01-02T10:49:00Z",
         "lastDefinitiveAt": "2026-12-08T14:54:04Z",
         "lastFingerprint": {
           "bytes": 1869,
@@ -30824,7 +30824,7 @@
           "truncated": false
         },
         "httpStatus": null,
-        "lastCheckedAt": "2026-12-27T10:42:40Z",
+        "lastCheckedAt": "2027-01-02T10:49:00Z",
         "lastDefinitiveAt": "2026-12-08T14:54:04Z",
         "lastFingerprint": {
           "bytes": 1869,
@@ -30875,10 +30875,10 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
       "lastDefinitiveAt": "2026-11-25T13:29:11Z",
       "lastFingerprint": {
-        "bytes": 152103,
+        "bytes": 151959,
         "title": "API Public Beta | SpaceX Super Intelligence",
         "truncated": false
       },
@@ -30906,7 +30906,7 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
       "lastDefinitiveAt": "2026-11-25T13:29:11Z",
       "lastFingerprint": {
         "bytes": 262144,
@@ -30933,10 +30933,10 @@
       "firstFailureAt": null,
       "firstFingerprint": null,
       "httpStatus": 403,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
       "lastDefinitiveAt": null,
       "lastFingerprint": {
-        "bytes": 6014,
+        "bytes": 6015,
         "title": "Attention Required! | Cloudflare",
         "truncated": false
       },
@@ -30960,10 +30960,10 @@
       "firstFailureAt": null,
       "firstFingerprint": null,
       "httpStatus": 403,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
       "lastDefinitiveAt": null,
       "lastFingerprint": {
-        "bytes": 6014,
+        "bytes": 6015,
         "title": "Attention Required! | Cloudflare",
         "truncated": false
       },
@@ -30991,7 +30991,7 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
       "lastDefinitiveAt": "2026-11-25T13:29:11Z",
       "lastFingerprint": {
         "bytes": 262144,
@@ -31022,10 +31022,10 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
       "lastDefinitiveAt": "2026-11-25T13:29:11Z",
       "lastFingerprint": {
-        "bytes": 248135,
+        "bytes": 247991,
         "title": "Announcing Grok-1.5 | SpaceX Super Intelligence",
         "truncated": false
       },
@@ -31053,10 +31053,10 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
       "lastDefinitiveAt": "2026-11-25T13:29:11Z",
       "lastFingerprint": {
-        "bytes": 225807,
+        "bytes": 225718,
         "title": "Grok-1.5 Vision Preview | SpaceX Super Intelligence",
         "truncated": false
       },
@@ -31084,14 +31084,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
-        "bytes": 236892,
+        "bytes": 236786,
         "title": "GitHub - xai-org/grok-1: Grok open release · GitHub",
         "truncated": false
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -31115,14 +31115,14 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
-        "bytes": 140825,
+        "bytes": 140847,
         "title": "xai-org/grok-1 · Hugging Face",
         "truncated": false
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -31146,10 +31146,10 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
       "lastDefinitiveAt": "2026-11-25T13:29:11Z",
       "lastFingerprint": {
-        "bytes": 150784,
+        "bytes": 150640,
         "title": "Grok-1 Model Card | SpaceX Super Intelligence",
         "truncated": false
       },
@@ -31177,10 +31177,10 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
       "lastDefinitiveAt": "2026-11-25T13:29:11Z",
       "lastFingerprint": {
-        "bytes": 148869,
+        "bytes": 148725,
         "title": "Open Release of Grok-1 | SpaceX Super Intelligence",
         "truncated": false
       },
@@ -31208,10 +31208,10 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
       "lastDefinitiveAt": "2026-11-25T13:29:11Z",
       "lastFingerprint": {
-        "bytes": 243322,
+        "bytes": 246605,
         "title": "Bringing Grok to Everyone | Grok",
         "truncated": false
       },
@@ -31239,10 +31239,10 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
       "lastDefinitiveAt": "2026-11-25T13:29:11Z",
       "lastFingerprint": {
-        "bytes": 248467,
+        "bytes": 248371,
         "title": "Grok-2 Beta Release | SpaceX Super Intelligence",
         "truncated": false
       },
@@ -31270,14 +31270,14 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
-        "bytes": 117127,
+        "bytes": 117174,
         "title": "xai-org/grok-2 · Hugging Face",
         "truncated": false
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -31301,7 +31301,7 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
       "lastDefinitiveAt": "2026-11-25T13:29:11Z",
       "lastFingerprint": {
         "bytes": 262144,
@@ -31325,8 +31325,8 @@
           "title": "Welcome to the xAI documentation",
           "truncated": false
         },
-        "httpStatus": null,
-        "lastCheckedAt": "2026-12-27T10:42:40Z",
+        "httpStatus": 429,
+        "lastCheckedAt": "2027-01-02T10:49:00Z",
         "lastDefinitiveAt": "2026-12-08T14:54:04Z",
         "lastFingerprint": {
           "bytes": 1869,
@@ -31334,7 +31334,7 @@
           "truncated": false
         },
         "lastOkAt": "2026-12-08T14:54:04Z",
-        "lastResult": "error",
+        "lastResult": "blocked",
         "stateSince": "2026-10-07T10:34:22Z",
         "url": "https://web.archive.org/web/20250815030325/https://docs.x.ai/docs/models/grok-3"
       },
@@ -31346,10 +31346,10 @@
       "firstFailureAt": null,
       "firstFingerprint": null,
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
       "lastDefinitiveAt": null,
       "lastFingerprint": {
-        "bytes": 231572,
+        "bytes": 233258,
         "title": "Grok models & pricing | SpaceXSI Docs",
         "truncated": false
       },
@@ -31377,7 +31377,7 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
       "lastDefinitiveAt": "2026-11-25T13:29:11Z",
       "lastFingerprint": {
         "bytes": 262144,
@@ -31408,7 +31408,7 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
       "lastDefinitiveAt": "2026-11-25T13:29:11Z",
       "lastFingerprint": {
         "bytes": 262144,
@@ -31439,14 +31439,14 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 205866,
         "title": null,
         "truncated": false
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -31470,7 +31470,7 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
       "lastDefinitiveAt": "2026-11-25T13:29:11Z",
       "lastFingerprint": {
         "bytes": 262144,
@@ -31501,10 +31501,10 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
       "lastDefinitiveAt": "2026-11-25T13:29:11Z",
       "lastFingerprint": {
-        "bytes": 222083,
+        "bytes": 221735,
         "title": "Grok 4.20 Multi Agent | SpaceXSI Docs",
         "truncated": false
       },
@@ -31532,14 +31532,14 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 244687,
         "title": null,
         "truncated": false
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -31563,10 +31563,10 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
       "lastDefinitiveAt": "2026-11-25T13:29:11Z",
       "lastFingerprint": {
-        "bytes": 158954,
+        "bytes": 158724,
         "title": "Grok on Amazon Bedrock | SpaceX Super Intelligence",
         "truncated": false
       },
@@ -31594,10 +31594,10 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
       "lastDefinitiveAt": "2026-11-25T13:29:11Z",
       "lastFingerprint": {
-        "bytes": 197606,
+        "bytes": 197307,
         "title": "Grok 4.3 | SpaceXSI Docs",
         "truncated": false
       },
@@ -31625,10 +31625,10 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
       "lastDefinitiveAt": "2026-11-25T13:29:11Z",
       "lastFingerprint": {
-        "bytes": 226392,
+        "bytes": 226334,
         "title": "Introducing Grok 4.5 | SpaceX Super Intelligence",
         "truncated": false
       },
@@ -31656,10 +31656,10 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
       "lastDefinitiveAt": "2026-11-25T13:29:11Z",
       "lastFingerprint": {
-        "bytes": 202434,
+        "bytes": 202281,
         "title": "Grok 4.5 | SpaceXSI Docs",
         "truncated": false
       },
@@ -31687,10 +31687,10 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
       "lastDefinitiveAt": "2026-11-25T13:29:11Z",
       "lastFingerprint": {
-        "bytes": 162764,
+        "bytes": 166047,
         "title": "Bringing Grok 4.5 to iOS, Android, Web, and X | Grok",
         "truncated": false
       },
@@ -31718,14 +31718,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": null,
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -31749,10 +31749,10 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
       "lastDefinitiveAt": "2026-11-25T13:29:11Z",
       "lastFingerprint": {
-        "bytes": 148678,
+        "bytes": 148534,
         "title": "Grok 4.6 on Amazon Bedrock | SpaceX Super Intelligence",
         "truncated": false
       },
@@ -31780,10 +31780,10 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
       "lastDefinitiveAt": "2026-11-25T13:29:11Z",
       "lastFingerprint": {
-        "bytes": 218725,
+        "bytes": 218641,
         "title": "Introducing Grok 4.6 | SpaceX Super Intelligence",
         "truncated": false
       },
@@ -31811,10 +31811,10 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
       "lastDefinitiveAt": "2026-11-25T13:29:11Z",
       "lastFingerprint": {
-        "bytes": 197987,
+        "bytes": 197881,
         "title": "Grok 4.6 | SpaceXSI Docs",
         "truncated": false
       },
@@ -31842,10 +31842,10 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
       "lastDefinitiveAt": "2026-11-25T13:29:11Z",
       "lastFingerprint": {
-        "bytes": 149011,
+        "bytes": 148847,
         "title": "Grok 4.6 on Microsoft Foundry | SpaceX Super Intelligence",
         "truncated": false
       },
@@ -31873,14 +31873,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": null,
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -31904,10 +31904,10 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
       "lastDefinitiveAt": "2026-11-25T13:29:11Z",
       "lastFingerprint": {
-        "bytes": 149614,
+        "bytes": 149470,
         "title": "Grok 4.6 on Gemini Enterprise Agent Platform | SpaceX Super Intelligence",
         "truncated": false
       },
@@ -31935,10 +31935,10 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
       "lastDefinitiveAt": "2026-11-25T13:29:11Z",
       "lastFingerprint": {
-        "bytes": 238757,
+        "bytes": 239977,
         "title": "Introducing Grok 4.7 | SpaceX Super Intelligence",
         "truncated": false
       },
@@ -31966,10 +31966,10 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
       "lastDefinitiveAt": "2026-11-25T13:29:11Z",
       "lastFingerprint": {
-        "bytes": 197987,
+        "bytes": 197883,
         "title": "Grok 4.7 | SpaceXSI Docs",
         "truncated": false
       },
@@ -31997,14 +31997,14 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 262144,
         "title": null,
         "truncated": true
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -32019,7 +32019,7 @@
         "via": "wayback-cdx-api"
       },
       "consecutiveFailures": 0,
-      "finalUrl": "https://docs.grok.com/developers/grok-4-7",
+      "finalUrl": "https://docs.grok.com/developers/grok-5-beta",
       "firstCheckedAt": "2026-10-07T10:34:22Z",
       "firstFailureAt": null,
       "firstFingerprint": {
@@ -32028,11 +32028,11 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
       "lastDefinitiveAt": "2026-11-25T13:29:11Z",
       "lastFingerprint": {
         "bytes": 262144,
-        "title": "Grok 4.7 developer guide | SpaceXSI Docs",
+        "title": "Grok 5 Beta | SpaceXSI Docs",
         "truncated": true
       },
       "lastOkAt": "2026-11-25T13:29:11Z",
@@ -32059,7 +32059,7 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
       "lastDefinitiveAt": "2026-11-25T13:29:11Z",
       "lastFingerprint": {
         "bytes": 262144,
@@ -32090,7 +32090,7 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
       "lastDefinitiveAt": "2026-11-25T13:29:11Z",
       "lastFingerprint": {
         "bytes": 262144,
@@ -32121,14 +32121,14 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 250855,
         "title": null,
         "truncated": false
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -32152,14 +32152,14 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 252686,
         "title": null,
         "truncated": false
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -32183,10 +32183,10 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
       "lastDefinitiveAt": "2026-11-25T13:29:11Z",
       "lastFingerprint": {
-        "bytes": 197204,
+        "bytes": 197060,
         "title": "Announcing Grok | SpaceX Super Intelligence",
         "truncated": false
       },
@@ -32214,10 +32214,10 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
       "lastDefinitiveAt": "2026-11-25T13:29:11Z",
       "lastFingerprint": {
-        "bytes": 173682,
+        "bytes": 176965,
         "title": "Grok Build 0.1 on API | Grok",
         "truncated": false
       },
@@ -32245,10 +32245,10 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
       "lastDefinitiveAt": "2026-11-19T12:07:59Z",
       "lastFingerprint": {
-        "bytes": 231619,
+        "bytes": 233258,
         "title": "Grok models & pricing | SpaceXSI Docs",
         "truncated": false
       },
@@ -32276,10 +32276,10 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
       "lastDefinitiveAt": "2026-11-25T13:29:11Z",
       "lastFingerprint": {
-        "bytes": 214791,
+        "bytes": 214647,
         "title": "Grok Code Fast 1 | SpaceX Super Intelligence",
         "truncated": false
       },
@@ -32307,14 +32307,14 @@
         "truncated": false
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
-      "lastDefinitiveAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
+      "lastDefinitiveAt": "2027-01-02T10:49:00Z",
       "lastFingerprint": {
         "bytes": 237327,
         "title": null,
         "truncated": false
       },
-      "lastOkAt": "2026-12-27T10:42:40Z",
+      "lastOkAt": "2027-01-02T10:49:00Z",
       "lastResult": "ok",
       "state": "active",
       "stateSince": "2026-10-07T10:34:22Z",
@@ -32338,10 +32338,10 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
       "lastDefinitiveAt": "2026-12-14T19:59:59Z",
       "lastFingerprint": {
-        "bytes": 246181,
+        "bytes": 249728,
         "title": "Grok changelog | Grok",
         "truncated": false
       },
@@ -32369,10 +32369,10 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
       "lastDefinitiveAt": "2026-12-14T19:59:59Z",
       "lastFingerprint": {
-        "bytes": 246181,
+        "bytes": 249728,
         "title": "Grok changelog | Grok",
         "truncated": false
       },
@@ -32400,10 +32400,10 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
       "lastDefinitiveAt": "2026-11-25T13:29:11Z",
       "lastFingerprint": {
-        "bytes": 230278,
+        "bytes": 230436,
         "title": "May 15, 2026 model retirement | SpaceXSI Docs",
         "truncated": false
       },
@@ -32431,10 +32431,10 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
       "lastDefinitiveAt": "2026-11-25T13:29:11Z",
       "lastFingerprint": {
-        "bytes": 230253,
+        "bytes": 230437,
         "title": "May 15, 2026 model retirement | SpaceXSI Docs",
         "truncated": false
       },
@@ -32462,10 +32462,10 @@
         "truncated": true
       },
       "httpStatus": 200,
-      "lastCheckedAt": "2026-12-27T10:42:40Z",
+      "lastCheckedAt": "2027-01-02T10:49:00Z",
       "lastDefinitiveAt": "2026-11-25T13:29:11Z",
       "lastFingerprint": {
-        "bytes": 231572,
+        "bytes": 233258,
         "title": "Grok models & pricing | SpaceXSI Docs",
         "truncated": false
       },
